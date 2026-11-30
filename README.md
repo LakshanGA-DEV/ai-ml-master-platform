@@ -1,38 +1,110 @@
-# Adaptive AI/ML Learning & Engineering Platform
+# AI/ML Mastery Platform
 
-I started this project with a simple idea: instead of keeping my AI/ML notes, practice questions, progress and projects in different places, why not bring them together in one local workspace? What began as a mini-project gradually turned into a much larger learning platform.
+I started this project with a simple idea: instead of keeping my AI/ML notes, practice questions, progress and projects in different places, why not bring them together in one local workspace? What began as a mini-project gradually turned into a larger learning and engineering platform.
 
-The goal is to learn concepts, apply them through code, understand where I need more practice, and track my own progress over time. I developed this project with AI assistance and use it as a way to explore machine learning, mathematics, system design and software engineering.
+My goal is to learn concepts, apply them through code, understand where I need more practice, and track my progress over time. I developed the project with AI assistance while exploring machine learning, mathematics, system design and reliable software engineering.
 
-> Repository setup: the verified source distribution is prepared. The full source, screenshots and detailed setup instructions will appear here after the one-time source import completes.
+> **Source publication:** the 829-file source archive is prepared and checksum-verified, but its import into this repository is pending. The instructions below apply once the source has been imported.
 
-## What it does
+## What's inside
 
-- A searchable 400-topic curriculum covering mathematics, machine learning, deep learning, Python/ML systems and agentic AI.
-- 1,310 questions with separate solutions, objective grading and human-review rubrics for open-ended answers.
-- 40 downloadable coding labs and 12 capstone project specifications.
-- Learning history, notes, revision suggestions, progress analytics and an independent project workspace.
-- A machine learning experimentation pipeline with calibration, leakage-aware evaluation and reproducible synthetic data.
-- Local SQLite persistence, backups, recovery and versioned Academy updates.
-- A responsive navy interface with locally rendered mathematical notation.
+| Learning resources | Inventory |
+|---|---:|
+| Curriculum topics and lessons | 400 |
+| Assessment questions | 1,310 |
+| Downloadable coding labs | 40 |
+| Capstone project specifications | 12 |
+
+- An offline-first learning dashboard with Navy UI, topic reader, assessments and progress analytics.
+- Evidence-based study recommendations, notes, revision and a project workspace.
+- Local SQLite persistence, versioned educational content, backup and recovery.
+- A reproducible synthetic ML benchmark with calibration and leakage-aware evaluation.
+- Research dossiers and worked mathematical examples.
+
+## Interface
+
+<!-- SOURCE_MEDIA_START -->
+Actual Navy Edition screenshots (dashboard, lesson reader, assessment, projects and mobile) are included in the verified archive. They will be displayed here once the source import succeeds. The screenshots use a disposable demonstration profile, not personal records.
+<!-- SOURCE_MEDIA_END -->
+
+## System architecture
+
+```mermaid
+flowchart LR
+    UI["Browser UI · Navy workspace"] --> API["Loopback Flask API"]
+    API --> DB["SQLite · learning, progress, projects"]
+    API --> AC["Versioned Academy content"]
+    AC --> DB
+    DB --> REC["Evidence-based recommendations"]
+    REC --> UI
+    API --> W["Isolated ML experiment worker"]
+    D["Curriculum and synthetic events"] --> W
+    W --> E["Evaluation and calibration"]
+    E --> DB
+    DB --> B["Local backups and recovery"]
+```
 
 ## Technology stack
 
-| Layer | Technologies |
-| --- | --- |
+| Layer | Tools |
+|---|---|
 | Backend | Python, Flask |
-| Frontend | JavaScript, HTML, CSS |
-| Data & ML | NumPy, Pandas, SciPy; logistic regression, gradient boosting, Platt and isotonic calibration |
-| Database | SQLite |
-| Visualization | Matplotlib, local MathJax, browser charts |
-| Verification | unittest, pytest, JSON Schema; optional browser test harness |
+| Frontend | HTML, CSS, JavaScript, local MathJax |
+| Persistence | SQLite |
+| ML | NumPy, Pandas, SciPy, logistic regression, gradient boosting, calibration |
+| Visualization | Matplotlib and browser charts |
+| Verification | unittest, pytest, JSON Schema, GitHub Actions |
 
-## What I learned and what is still open
+## Run locally after source import
 
-Building this helped me explore how a learning application can combine ML evaluation, prerequisite graphs, database migrations, local APIs, UI design and automated testing. I want to use the platform to build genuine understanding, not just finish a checklist of topics.
+Use Python 3.11 or newer. On macOS and Linux:
 
-The Navy Edition's recorded Linux regression run passed 79 tests. The UI interaction harness passed 18 checks using a test bridge; native macOS/Safari acceptance of this exact release remains pending. The ML benchmark uses synthetic data, not evidence of real-student predictive accuracy. Numerical checks are not formal proof verification or independent educational review. Some examples require optional PyTorch, and open-ended answers require human or self-review. Labs run outside the web server; capstones are build specifications, not finished applications.
+```bash
+git clone https://github.com/LakshanGA-DEV/ai-ml-master-platform.git
+cd ai-ml-master-platform
+python3 -m venv .venv
+.venv/bin/python -m pip install -e .
+.venv/bin/python -m pip check
+bash Launch.command
+```
 
-## Repository notes
+Open the loopback URL printed in Terminal. Press Ctrl+C to stop the server. Initial installation requires internet access; the application is designed to work locally afterward.
 
-This is intended to be a source distribution. Prebuilt executables, bundled Python wheels, generated model pickles, raw test logs and personal workspace data are excluded. The full project is designed to run locally without a paid API or cloud account.
+For a new workspace, go to **Settings and Backups → Neon academy → Import bundled Academy content**, using package `neon.academy` and version 1. Back up an existing profile before importing a newer version.
+
+For a disposable preview without touching your own progress:
+
+```bash
+bash Launch.command --home "$(mktemp -d)"
+```
+
+## Repository layout after source import
+
+```text
+src/adaptive_ml_lab/      Python ML pipeline and local application
+academy_content/          Lessons, questions, labs and capstones
+research_package_v1_2/    Research dossiers and source registry
+data/                     Curriculum and synthetic benchmark data
+tests/                    Automated regression checks
+verification/             Selected test evidence and UI screenshots
+docs/                     Architecture and release documentation
+.github/workflows/        Source import, testing and visual evidence
+```
+
+## Tests and evidence
+
+After installation:
+
+```bash
+.venv/bin/python -m pip install -e '.[dev]' jsonschema
+PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  .venv/bin/python -m unittest discover -s tests -v
+```
+
+The recorded Navy Edition Linux regression run passed 79 tests and its browser interaction harness passed 18 checks. These are prior release results, not a claim of a passing GitHub Actions run. See [Actions](https://github.com/LakshanGA-DEV/ai-ml-master-platform/actions) for current workflow status.
+
+Native macOS/Safari acceptance remains pending. Synthetic ML evaluation does not establish accuracy for real learners; numerical checks are not formal proof or independent educational review. Open-ended questions require human or self-review. Labs run outside the web server, and capstones are project specifications rather than completed applications.
+
+## License
+
+Original project code is MIT-licensed; see [LICENSE](LICENSE). Third-party components retain their own licenses. Prebuilt executables, dependency wheels, personal databases, credentials and generated model pickles are excluded from the source distribution.

@@ -45,11 +45,25 @@ jobs:
               if len(entries) != 829:
                   raise ValueError("Unexpected file inventory")
               for member, rel in entries:
+                  if str(rel) in {'README.md', '.gitignore', 'LICENSE'}:
+                      continue
                   dest = root.joinpath(*rel.parts)
                   dest.parent.mkdir(parents=True, exist_ok=True)
                   dest.write_bytes(z.read(member))
                   if member.external_attr >> 16 & 0o111:
                       dest.chmod(0o755)
+          readme = root / "README.md"
+          original = readme.read_text(encoding="utf-8")
+          start = "<!-- SOURCE_MEDIA_START -->"
+          end = "<!-- SOURCE_MEDIA_END -->"
+          left, sep, rest = original.partition(start)
+          if not sep or end not in rest:
+              raise ValueError("README screenshot markers missing")
+          tail = rest.split(end, 1)[1]
+          updated = left + "<!-- SOURCE_MEDIA_START -->\n![Navy dashboard](verification/ui_navy/dashboard.png)\n\n| Lesson reader | Assessments |\n| --- | --- |\n| ![Lesson](verification/ui_navy/lesson.png) | ![Assessment](verification/ui_navy/assessment.png) |\n\n![Projects workspace](verification/ui_navy/projects.png)\n\n[Mobile interface](verification/ui_navy/mobile.png) · [Visual evidence and demo recording](docs/media/)\n\nScreenshots were captured with a disposable demonstration profile using the recorded browser-rendering harness; native browser acceptance is separate.\n<!-- SOURCE_MEDIA_END -->" + tail
+          updated = updated.replace("> **Source publication:** the 829-file source archive is prepared and checksum-verified, but its import into this repository is pending. The instructions below apply once the source has been imported.", "> **Source publication:** the checksum-verified source distribution has been imported. See the current Actions results for fresh verification.")
+          updated = updated.replace("after source import", "from source").replace("After source import", "From source").replace("after source import", "from source")
+          readme.write_text(updated, encoding="utf-8")
           PY
       - name: Publish source on main
         run: |
