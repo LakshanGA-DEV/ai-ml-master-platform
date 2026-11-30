@@ -1,0 +1,44 @@
+# Local Python environments and build files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+
+# Never commit secrets or personal learning records
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+*.pem
+*.key
+*.p12
+*.pfx
+workspace.json
+backups/
+profiles/
+
+# Distribution binaries and generated artifacts
+*.exe
+*.msi
+*.dmg
+*.app/
+*.whl
+*.pkl
+*.pickle
+*.pstats
+*.zip
+*.log
+/offline/
+/outputs/models/
