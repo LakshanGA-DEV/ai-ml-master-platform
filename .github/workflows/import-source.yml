@@ -1,0 +1,64 @@
+name: Import verified source archive
+on:
+  release:
+    types: [published]
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.event.release.tag_name == 'source-import-v1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and verify the exact prepared source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download source-import-v1 --repo "$GITHUB_REPOSITORY" --pattern AI_ML_Mastery_Platform_GitHub_Source.zip --dir "$RUNNER_TEMP"
+          echo "d33ed0ab7b416da6b532008d483d88b9103fcf00ff8c785c689488df5696d4f1  $RUNNER_TEMP/AI_ML_Mastery_Platform_GitHub_Source.zip" | sha256sum -c -
+      - name: Extract clean project sources
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, stat, zipfile
+          root = pathlib.Path.cwd()
+          archive = pathlib.Path(os.environ["RUNNER_TEMP"]) / "AI_ML_Mastery_Platform_GitHub_Source.zip"
+          with zipfile.ZipFile(archive) as z:
+              entries = []
+              seen = set()
+              for member in z.infolist():
+                  p = pathlib.PurePosixPath(member.filename)
+                  if p.is_absolute() or ".." in p.parts or not p.parts or p.parts[0] != "ai-ml-mastery-platform" or "\\" in member.filename:
+                      raise ValueError("Invalid archive path")
+                  if member.is_dir():
+                      continue
+                  rel = pathlib.PurePosixPath(*p.parts[1:])
+                  if not rel.parts or any(part in {".git", ".github", ".venv", "__pycache__"} for part in rel.parts):
+                      raise ValueError("Forbidden archive path")
+                  if rel.suffix.lower() in {".exe", ".msi", ".dmg", ".db", ".sqlite", ".sqlite3", ".whl", ".pkl", ".pickle", ".zip", ".pem", ".key"} or stat.S_ISLNK(member.external_attr >> 16):
+                      raise ValueError("Forbidden archive member")
+                  if rel in seen:
+                      raise ValueError("Duplicate path")
+                  seen.add(rel)
+                  entries.append((member, rel))
+              if len(entries) != 829:
+                  raise ValueError("Unexpected file inventory")
+              for member, rel in entries:
+                  dest = root.joinpath(*rel.parts)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(z.read(member))
+                  if member.external_attr >> 16 & 0o111:
+                      dest.chmod(0o755)
+          PY
+      - name: Publish source on main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Source already imported."
+          else
+            git commit -m "Import verified AI/ML Mastery Platform source"
+            git push origin HEAD:main
+          fi
