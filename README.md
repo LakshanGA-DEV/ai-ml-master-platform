@@ -1,5 +1,7 @@
 # AI/ML Mastery Platform
 
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 I started this project with a simple idea: instead of keeping my AI/ML notes, practice questions, progress and projects in different places, why not bring them together in one local workspace? What began as a mini-project gradually turned into a larger learning and engineering platform.
 
 My goal is to learn concepts, apply them through code, understand where I need more practice, and track my progress over time. I developed the project with AI assistance while exploring machine learning, mathematics, system design and reliable software engineering.
