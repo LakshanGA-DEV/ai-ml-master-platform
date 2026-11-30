@@ -40,8 +40,9 @@ with tempfile.TemporaryDirectory(prefix="mastery-demo-") as temp:
                 ]:
                     if route:
                         page.evaluate("(hash) => { location.hash = hash; }", route)
-                    page.locator("main[data-page]").wait_for(timeout=30000)
-                    page.locator("h1.page-title").get_by_text(label, exact=True).wait_for(timeout=30000)
+                    title = page.locator(f'main[data-page="{label}"] h1.page-title')
+                    title.wait_for(timeout=30000)
+                    assert title.inner_text() == label
                     page.wait_for_timeout(2000)
                     page.screenshot(path=str(OUT / filename), animations="disabled")
                 assert not errors, errors
