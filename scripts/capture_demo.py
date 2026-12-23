@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory(prefix="mastery-demo-") as temp:
                 browser = p.chromium.launch()
                 context = browser.new_context(
                     viewport={"width": 1440, "height": 900},
-                    record_video_dir=str(OUT / "_recording"),
+                    record_video_dir=str(home / "recording"),
                     record_video_size={"width": 1440, "height": 900},
                 )
                 page = context.new_page()

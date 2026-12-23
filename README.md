@@ -6,7 +6,7 @@ I started this project with a simple idea: instead of keeping my AI/ML notes, pr
 
 My goal is to learn concepts, apply them through code, understand where I need more practice, and track my progress over time. I developed the project while exploring machine learning, mathematics, system design and reliable software engineering.
 
-> **Source publication:** the 829-file source archive is prepared and checksum-verified, but its import into this repository is pending. The instructions below apply once the source has been imported.
+> **Status:** the application source is not in this repository yet. What you see here is the project overview, the CI checks and the screenshot script. The inventory, layout and run steps below describe the local version and apply once the source is pushed.
 
 ## What's inside
 
@@ -25,9 +25,7 @@ My goal is to learn concepts, apply them through code, understand where I need m
 
 ## Interface
 
-<!-- SOURCE_MEDIA_START -->
-Actual Navy Edition screenshots (dashboard, lesson reader, assessment, projects and mobile) are included in the verified archive. They will be displayed here once the source import succeeds. The screenshots use a disposable demonstration profile, not personal records.
-<!-- SOURCE_MEDIA_END -->
+Screenshots of the dashboard, lesson reader, assessments and projects will be added with the source. They are captured from the running app by [`scripts/capture_demo.py`](scripts/capture_demo.py), using a temporary demo profile and never personal records.
 
 ## System architecture
 
@@ -57,7 +55,7 @@ flowchart LR
 | Visualization | Matplotlib and browser charts |
 | Verification | unittest, pytest, JSON Schema, GitHub Actions |
 
-## Run locally after source import
+## Run locally (once the source is here)
 
 Use Python 3.11 or newer. On macOS and Linux:
 
@@ -80,7 +78,7 @@ For a disposable preview without touching your own progress:
 bash Launch.command --home "$(mktemp -d)"
 ```
 
-## Repository layout after source import
+## Repository layout (once the source is here)
 
 ```text
 src/adaptive_ml_lab/      Python ML pipeline and local application
@@ -90,7 +88,8 @@ data/                     Curriculum and synthetic benchmark data
 tests/                    Automated regression checks
 verification/             Selected test evidence and UI screenshots
 docs/                     Architecture and release documentation
-.github/workflows/        Source import, testing and visual evidence
+scripts/                  Screenshot and demo recording
+.github/workflows/        Tests, secret guard and screenshot capture
 ```
 
 ## Tests and evidence
@@ -103,7 +102,7 @@ PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
   .venv/bin/python -m unittest discover -s tests -v
 ```
 
-The recorded Navy Edition Linux regression run passed 79 tests and its browser interaction harness passed 18 checks. These are prior release results, not a claim of a passing GitHub Actions run. See [Actions](https://github.com/LakshanGA-DEV/ai-ml-master-platform/actions) for current workflow status.
+The recorded Navy Edition Linux regression run passed 79 tests and its browser interaction harness passed 18 checks. These are earlier release results, not from GitHub Actions; the tests have not run in this repository yet. See [Actions](https://github.com/LakshanGA-DEV/ai-ml-master-platform/actions) for current workflow status.
 
 Native macOS/Safari acceptance remains pending. Synthetic ML evaluation does not establish accuracy for real learners; numerical checks are not formal proof or independent educational review. Open-ended questions require human or self-review. Labs run outside the web server, and capstones are project specifications rather than completed applications.
 
