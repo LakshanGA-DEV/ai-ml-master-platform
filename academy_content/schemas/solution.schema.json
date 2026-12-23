@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SeparatedSolution",
+  "type": "object",
+  "required": [
+    "schema_version", "question_id", "topic_id", "grading_mode",
+    "correct_answer", "step_by_step_solution", "common_mistakes"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "question_id": {"type": "string", "pattern": "^Q-[MDXEA][0-9]{3}-[0-9]{2}$"},
+    "topic_id": {"type": "string", "pattern": "^[MDXEA][0-9]{3}$"},
+    "grading_mode": {"type": "string", "enum": ["objective_auto", "rubric_human_review"]},
+    "correct_answer": {"type": ["string", "number", "object"]},
+    "numeric_tolerance": {"type": ["number", "null"]},
+    "evaluation_criteria": {"type": ["array", "null"], "items": {"type": "string"}},
+    "step_by_step_solution": {"type": "string", "minLength": 40},
+    "common_mistakes": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+  }
+}

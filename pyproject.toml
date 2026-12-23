@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-ml-lab"
+version = "2.3.0"
+description = "Offline-first Adaptive AI Learning & ML Engineering Lab"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.1,<4",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4","scikit-learn>=1.4","jsonschema>=4.20","ruff>=0.6"]
+
+[project.scripts]
+adaptive-ml-lab = "adaptive_ml_lab.cli:main"
+adaptive-workspace = "adaptive_ml_lab.personal.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"adaptive_ml_lab.personal" = ["static/*","migrations/*.sql"]
+
+[tool.setuptools.data-files]
+"share/adaptive-ml-lab/data" = ["data/*.csv","data/DATA_DICTIONARY.md"]
+"share/adaptive-ml-lab/docs" = ["docs/LEARNING_GUIDE.md","docs/MODEL_REPORT.md"]
+"share/adaptive-ml-lab/outputs/reports" = ["outputs/reports/benchmark.json"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["academy_content/laboratories", "research"]
+
+[tool.ruff.lint]
+select = ["E9", "F"]

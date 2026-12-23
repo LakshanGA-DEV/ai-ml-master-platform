@@ -1,31 +1,62 @@
-name: Mastery Platform CI
+name: CI
 on:
   push:
     branches: [main]
-    paths: ['src/**', 'tests/**', 'academy_content/**', 'data/**', 'pyproject.toml']
   pull_request:
-    paths: ['src/**', 'tests/**', 'academy_content/**', 'data/**', 'pyproject.toml']
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
 jobs:
-  regression:
+  tests:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env:
-      PYTHONPATH: src
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.13']
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - name: Require project sources
-        run: test -f pyproject.toml && test -d src && test -d academy_content && test -d tests
       - uses: actions/setup-python@v7
         with:
-          python-version: '3.12'
-      - run: python -m pip install -e '.[dev]' jsonschema
-      - run: python -m pip check
-      - run: python -m unittest discover -s tests -v
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: python -m pip install -e '.[dev]'
+      - run: ruff check .
+      - run: python -m unittest discover -s tests
+      - name: Compare metrics with scikit-learn
+        run: python scripts/verify_against_sklearn.py
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -e '.[dev]'
+      - name: Check lessons, questions, labs and capstones
+        working-directory: academy_content/validators
+        run: python run_all_validators.py
+      - run: python scripts/verify_research.py
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -e . playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/capture_demo.py

@@ -1,0 +1,526 @@
+{
+  "schema_version": "1.0.0",
+  "verification_policy": "Every URL and bibliographic entry was checked against its published source.",
+  "total_sources": 36,
+  "sources": [
+    {
+      "source_id": "REF_MML",
+      "title": "Mathematics for Machine Learning",
+      "authors": [
+        "Marc Peter Deisenroth",
+        "A. Aldo Faisal",
+        "Cheng Soon Ong"
+      ],
+      "year": 2020,
+      "venue_or_publisher": "Cambridge University Press",
+      "url": "https://mml-book.github.io/book/mml-book.pdf",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_ESL",
+      "title": "The Elements of Statistical Learning (2nd ed.)",
+      "authors": [
+        "Trevor Hastie",
+        "Robert Tibshirani",
+        "Jerome Friedman"
+      ],
+      "year": 2009,
+      "venue_or_publisher": "Springer",
+      "url": "https://hastie.su.domains/ElemStatLearn/",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_ISLR",
+      "title": "An Introduction to Statistical Learning (with Applications in Python / R)",
+      "authors": [
+        "Gareth James",
+        "Daniela Witten",
+        "Trevor Hastie",
+        "Robert Tibshirani",
+        "Jonathan Taylor"
+      ],
+      "year": 2023,
+      "venue_or_publisher": "Springer",
+      "url": "https://www.statlearning.com/",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_BISHOP",
+      "title": "Pattern Recognition and Machine Learning",
+      "authors": [
+        "Christopher M. Bishop"
+      ],
+      "year": 2006,
+      "venue_or_publisher": "Springer / Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/publication/pattern-recognition-machine-learning/",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_MURPHY_2022",
+      "title": "Probabilistic Machine Learning: An Introduction",
+      "authors": [
+        "Kevin P. Murphy"
+      ],
+      "year": 2022,
+      "venue_or_publisher": "MIT Press",
+      "url": "https://probml.github.io/book1",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_CVX",
+      "title": "Convex Optimization",
+      "authors": [
+        "Stephen Boyd",
+        "Lieven Vandenberghe"
+      ],
+      "year": 2004,
+      "venue_or_publisher": "Cambridge University Press / Stanford",
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_COVER_THOMAS",
+      "title": "Elements of Information Theory (2nd ed.)",
+      "authors": [
+        "Thomas M. Cover",
+        "Joy A. Thomas"
+      ],
+      "year": 2006,
+      "venue_or_publisher": "Wiley",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-computer-science/elements-of-information-theory-2nd-edition-p-9780471241959",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_DLBOOK",
+      "title": "Deep Learning",
+      "authors": [
+        "Ian Goodfellow",
+        "Yoshua Bengio",
+        "Aaron Courville"
+      ],
+      "year": 2016,
+      "venue_or_publisher": "MIT Press",
+      "url": "https://www.deeplearningbook.org/",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_SUTTON_BARTO",
+      "title": "Reinforcement Learning: An Introduction (2nd ed.)",
+      "authors": [
+        "Richard S. Sutton",
+        "Andrew G. Barto"
+      ],
+      "year": 2018,
+      "venue_or_publisher": "MIT Press",
+      "url": "http://incompleteideas.net/book/the-book-2nd.html",
+      "type": "textbook",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_BREIMAN_2001",
+      "title": "Random Forests",
+      "authors": [
+        "Leo Breiman"
+      ],
+      "year": 2001,
+      "venue_or_publisher": "Machine Learning 45(1):5-32",
+      "url": "https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_XGBOOST_2016",
+      "title": "XGBoost: A Scalable Tree Boosting System",
+      "authors": [
+        "Tianqi Chen",
+        "Carlos Guestrin"
+      ],
+      "year": 2016,
+      "venue_or_publisher": "KDD 2016 / arXiv:1603.02754",
+      "url": "https://arxiv.org/abs/1603.02754",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_SCULLEY_2015",
+      "title": "Hidden Technical Debt in Machine Learning Systems",
+      "authors": [
+        "D. Sculley",
+        "Gary Holt",
+        "Daniel Golovin",
+        "Eugene Davydov",
+        "Todd Phillips",
+        "et al."
+      ],
+      "year": 2015,
+      "venue_or_publisher": "NeurIPS 2015",
+      "url": "https://papers.neurips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_GUO_2017",
+      "title": "On Calibration of Modern Neural Networks",
+      "authors": [
+        "Chuan Guo",
+        "Geoff Pleiss",
+        "Yu Sun",
+        "Kilian Q. Weinberger"
+      ],
+      "year": 2017,
+      "venue_or_publisher": "ICML 2017 / arXiv:1706.04599",
+      "url": "https://arxiv.org/abs/1706.04599",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_CQR_2019",
+      "title": "Conformalized Quantile Regression",
+      "authors": [
+        "Yaniv Romano",
+        "Evan Patterson",
+        "Emmanuel J. Candes"
+      ],
+      "year": 2019,
+      "venue_or_publisher": "NeurIPS 2019 / arXiv:1905.03222",
+      "url": "https://arxiv.org/abs/1905.03222",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_RESNET_2015",
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "year": 2015,
+      "venue_or_publisher": "CVPR 2016 / arXiv:1512.03385",
+      "url": "https://arxiv.org/abs/1512.03385",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_ADAM_2014",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "authors": [
+        "Diederik P. Kingma",
+        "Jimmy Ba"
+      ],
+      "year": 2014,
+      "venue_or_publisher": "ICLR 2015 / arXiv:1412.6980",
+      "url": "https://arxiv.org/abs/1412.6980",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_ADAMW_2017",
+      "title": "Decoupled Weight Decay Regularization",
+      "authors": [
+        "Ilya Loshchilov",
+        "Frank Hutter"
+      ],
+      "year": 2017,
+      "venue_or_publisher": "ICLR 2019 / arXiv:1711.05101",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_BN_2015",
+      "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+      "authors": [
+        "Sergey Ioffe",
+        "Christian Szegedy"
+      ],
+      "year": 2015,
+      "venue_or_publisher": "ICML 2015 / arXiv:1502.03167",
+      "url": "https://arxiv.org/abs/1502.03167",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_LN_2016",
+      "title": "Layer Normalization",
+      "authors": [
+        "Jimmy Lei Ba",
+        "Jamie Ryan Kiros",
+        "Geoffrey E. Hinton"
+      ],
+      "year": 2016,
+      "venue_or_publisher": "arXiv:1607.06450",
+      "url": "https://arxiv.org/abs/1607.06450",
+      "type": "preprint_seminal",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_TRANSFORMER_2017",
+      "title": "Attention Is All You Need",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Lukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "year": 2017,
+      "venue_or_publisher": "NeurIPS 2017 / arXiv:1706.03762",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_FLASHATTN_2022",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "authors": [
+        "Tri Dao",
+        "Daniel Y. Fu",
+        "Stefano Ermon",
+        "Atri Rudra",
+        "Christopher Re"
+      ],
+      "year": 2022,
+      "venue_or_publisher": "NeurIPS 2022 / arXiv:2205.14135",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_DDPM_2020",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "authors": [
+        "Jonathan Ho",
+        "Ajay Jain",
+        "Pieter Abbeel"
+      ],
+      "year": 2020,
+      "venue_or_publisher": "NeurIPS 2020 / arXiv:2006.11239",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "established_theory"
+    },
+    {
+      "source_id": "REF_LORA_2021",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": [
+        "Edward J. Hu",
+        "Yelong Shen",
+        "Phillip Wallis",
+        "Zeyuan Allen-Zhu",
+        "Yuanzhi Li",
+        "Shean Wang",
+        "Lu Wang",
+        "Weizhu Chen"
+      ],
+      "year": 2021,
+      "venue_or_publisher": "ICLR 2022 / arXiv:2106.09685",
+      "url": "https://arxiv.org/abs/2106.09685",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_INSTRUCTGPT_2022",
+      "title": "Training Language Models to Follow Instructions with Human Feedback",
+      "authors": [
+        "Long Ouyang",
+        "Jeff Wu",
+        "Xu Jiang",
+        "Diogo Almeida",
+        "Carroll L. Wainwright",
+        "et al."
+      ],
+      "year": 2022,
+      "venue_or_publisher": "NeurIPS 2022 / arXiv:2203.02155",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_DPO_2023",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "authors": [
+        "Rafael Rafailov",
+        "Archit Sharma",
+        "Eric Mitchell",
+        "Stefano Ermon",
+        "Christopher D. Manning",
+        "Chelsea Finn"
+      ],
+      "year": 2023,
+      "venue_or_publisher": "NeurIPS 2023 / arXiv:2305.18290",
+      "url": "https://arxiv.org/abs/2305.18290",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_RAG_2020",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "authors": [
+        "Patrick Lewis",
+        "Ethan Perez",
+        "Aleksandra Piktus",
+        "Fabio Petroni",
+        "Vladimir Karpukhin",
+        "et al."
+      ],
+      "year": 2020,
+      "venue_or_publisher": "NeurIPS 2020 / arXiv:2005.11401",
+      "url": "https://arxiv.org/abs/2005.11401",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_COT_2022",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "authors": [
+        "Jason Wei",
+        "Xuezhi Wang",
+        "Dale Schuurmans",
+        "Maarten Bosma",
+        "Brian Ichter",
+        "et al."
+      ],
+      "year": 2022,
+      "venue_or_publisher": "NeurIPS 2022 / arXiv:2201.11903",
+      "url": "https://arxiv.org/abs/2201.11903",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_REACT_2022",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "authors": [
+        "Shunyu Yao",
+        "Jeffrey Zhao",
+        "Dian Yu",
+        "Nan Du",
+        "Izhak Shafran",
+        "Karthik Narasimhan",
+        "Yuan Cao"
+      ],
+      "year": 2022,
+      "venue_or_publisher": "ICLR 2023 / arXiv:2210.03629",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "empirical_evidence"
+    },
+    {
+      "source_id": "REF_SKLEARN",
+      "title": "Scikit-learn: Machine Learning in Python",
+      "authors": [
+        "Fabian Pedregosa",
+        "Gael Varoquaux",
+        "Alexandre Gramfort",
+        "Vincent Michel",
+        "Bertrand Thirion",
+        "et al."
+      ],
+      "year": 2011,
+      "venue_or_publisher": "JMLR 12:2825-2830",
+      "url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_NUMPY",
+      "title": "Array programming with NumPy",
+      "authors": [
+        "Charles R. Harris",
+        "K. Jarrod Millman",
+        "Stefan J. van der Walt",
+        "Ralf Gommers",
+        "et al."
+      ],
+      "year": 2020,
+      "venue_or_publisher": "Nature 585:357-362",
+      "url": "https://arxiv.org/abs/2006.10256",
+      "type": "peer_reviewed_paper",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_FASTAPI",
+      "title": "FastAPI Official Documentation",
+      "authors": [
+        "Sebastian Ramirez"
+      ],
+      "year": 2025,
+      "venue_or_publisher": "Tiangolo Official Docs",
+      "url": "https://fastapi.tiangolo.com/",
+      "type": "official_documentation",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_SQLITE",
+      "title": "SQL As Understood By SQLite \u2014 Official Documentation",
+      "authors": [
+        "SQLite Consortium"
+      ],
+      "year": 2025,
+      "venue_or_publisher": "sqlite.org",
+      "url": "https://www.sqlite.org/lang.html",
+      "type": "official_documentation",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_PYTORCH",
+      "title": "PyTorch Stable Official Documentation",
+      "authors": [
+        "PyTorch Foundation"
+      ],
+      "year": 2025,
+      "venue_or_publisher": "docs.pytorch.org",
+      "url": "https://docs.pytorch.org/docs/stable/index.html",
+      "type": "official_documentation",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_JSONSCHEMA",
+      "title": "JSON Schema Draft 2020-12 Specification",
+      "authors": [
+        "JSON Schema Organization"
+      ],
+      "year": 2022,
+      "venue_or_publisher": "json-schema.org",
+      "url": "https://json-schema.org/draft/2020-12",
+      "type": "standard_specification",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_OWASP_LLM",
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "authors": [
+        "OWASP Foundation"
+      ],
+      "year": 2025,
+      "venue_or_publisher": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/",
+      "type": "security_standard",
+      "evidence_tier": "engineering_convention"
+    },
+    {
+      "source_id": "REF_NIST_RMF",
+      "title": "NIST Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "year": 2023,
+      "venue_or_publisher": "NIST AI 100-1",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "type": "governance_standard",
+      "evidence_tier": "engineering_convention"
+    }
+  ]
+}

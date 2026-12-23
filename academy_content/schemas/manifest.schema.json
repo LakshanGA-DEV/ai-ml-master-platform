@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AcademyManifest",
+  "type": "object",
+  "required": [
+    "schema_version", "generated_at", "authoritative_catalog_topics",
+    "prioritization_targets", "completed_deliverables", "validation_status",
+    "remaining_work", "known_limitations", "file_checksums_sha256"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "generated_at": {"type": "string"},
+    "authoritative_catalog_topics": {"type": "integer", "const": 400},
+    "prioritization_targets": {"type": "object"},
+    "completed_deliverables": {"type": "object"},
+    "validation_status": {"type": "object"},
+    "remaining_work": {"type": "object"},
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "file_checksums_sha256": {"type": "object"}
+  }
+}

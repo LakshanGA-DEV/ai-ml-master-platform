@@ -1,0 +1,401 @@
+topic_id,track,topic_name,relative_order
+M001,Machine Learning,"What AI, ML and DL each mean",1
+M002,Machine Learning,Learning paradigms overview,2
+M003,Machine Learning,Supervised learning,3
+M004,Machine Learning,Unsupervised learning,4
+M005,Machine Learning,Semi-supervised learning,5
+M006,Machine Learning,Self-supervised learning,6
+M007,Machine Learning,Reinforcement learning overview,7
+M008,Machine Learning,Regression versus classification,8
+M009,Machine Learning,"Features, labels and samples",9
+M010,Machine Learning,Parameters versus hyperparameters,10
+M011,Machine Learning,"Training, validation and test sets",11
+M012,Machine Learning,"Generalization, bias and variance",12
+M013,Machine Learning,Problem definition and target selection,13
+M014,Machine Learning,Dataset collection and provenance,14
+M015,Machine Learning,Exploratory data analysis,15
+M016,Machine Learning,Missing-data mechanisms,16
+M017,Machine Learning,Missing-value imputation,17
+M018,Machine Learning,Categorical encoding,18
+M019,Machine Learning,Scaling and normalization,19
+M020,Machine Learning,Outlier detection and treatment,20
+M021,Machine Learning,Feature engineering,21
+M022,Machine Learning,Feature selection,22
+M023,Machine Learning,Data leakage and target leakage,23
+M024,Machine Learning,Dataset splitting and cross-validation,24
+M025,Machine Learning,Ordinary least squares regression,25
+M026,Machine Learning,Linear regression assumptions,26
+M027,Machine Learning,Polynomial regression,27
+M028,Machine Learning,Ridge regression,28
+M029,Machine Learning,Lasso regression,29
+M030,Machine Learning,Elastic Net regression,30
+M031,Machine Learning,Robust regression,31
+M032,Machine Learning,Decision-tree regression,32
+M033,Machine Learning,Random-forest regression,33
+M034,Machine Learning,Gradient-boosted regression trees,34
+M035,Machine Learning,Quantile regression,35
+M036,Machine Learning,Multioutput regression,36
+M037,Machine Learning,Binary and multiclass classification,37
+M038,Machine Learning,Logistic regression,38
+M039,Machine Learning,Softmax and multinomial logistic regression,39
+M040,Machine Learning,K-nearest neighbours,40
+M041,Machine Learning,Gaussian Naive Bayes,41
+M042,Machine Learning,Multinomial Naive Bayes,42
+M043,Machine Learning,Decision-tree classification,43
+M044,Machine Learning,Random-forest classification,44
+M045,Machine Learning,Support vector machines,45
+M046,Machine Learning,Kernel methods intuition,46
+M047,Machine Learning,Class imbalance and resampling,47
+M048,Machine Learning,Probability calibration,48
+M049,Machine Learning,Bagging and bootstrap aggregation,49
+M050,Machine Learning,Boosting intuition,50
+M051,Machine Learning,Gradient boosting (GBDT),51
+M052,Machine Learning,XGBoost fundamentals,52
+M053,Machine Learning,LightGBM or CatBoost fundamentals,53
+M054,Machine Learning,Hyperparameter search: grid and random,54
+M055,Machine Learning,Bayesian hyperparameter optimization,55
+M056,Machine Learning,ML pipelines and preprocessing leakage,56
+M057,Machine Learning,K-means clustering,57
+M058,Machine Learning,Hierarchical clustering,58
+M059,Machine Learning,DBSCAN and density clustering,59
+M060,Machine Learning,Cluster evaluation and validity,60
+M061,Machine Learning,Principal component analysis,61
+M062,Machine Learning,Singular-value decomposition in ML,62
+M063,Machine Learning,Anomaly detection with Isolation Forest,63
+M064,Machine Learning,Association rules and market-basket patterns,64
+M065,Machine Learning,Matrix factorization for recommenders,65
+M066,Machine Learning,"Regression metrics: MAE, MSE, RMSE and R²",66
+M067,Machine Learning,"Classification metrics: precision, recall and F1",67
+M068,Machine Learning,Confusion matrices and threshold selection,68
+M069,Machine Learning,ROC-AUC and precision-recall curves,69
+M070,Machine Learning,Stratification and grouped validation,70
+M071,Machine Learning,Time-aware validation and backtesting,71
+M072,Machine Learning,Learning curves and error analysis,72
+M073,Machine Learning,Feature importance and permutation importance,73
+M074,Machine Learning,SHAP and local explainability basics,74
+M075,Machine Learning,Experiment tracking and reproducibility,75
+M076,Machine Learning,Time-series forecasting foundations,76
+M077,Machine Learning,Recommendation-system evaluation,77
+M078,Machine Learning,Concept drift and online learning,78
+M079,Machine Learning,Active learning and human labelling,79
+M080,Machine Learning,Adaptive learning and knowledge tracing,80
+M081,Machine Learning,Markov decision processes,81
+M082,Machine Learning,Q-learning and exploration/exploitation,82
+M083,Machine Learning,Causal inference and confounding,83
+M084,Machine Learning,Uncertainty estimation and calibration,84
+M085,Machine Learning,"Fairness, privacy and responsible ML",85
+D001,Deep Learning,Why deep learning learns representations,1
+D002,Deep Learning,Perceptrons and linear units,2
+D003,Deep Learning,Multilayer perceptrons (MLPs),3
+D004,Deep Learning,"Weights, biases and hidden layers",4
+D005,Deep Learning,"Tensor shapes, ranks and batches",5
+D006,Deep Learning,Matrix multiplication in neural networks,6
+D007,Deep Learning,"Activation functions: sigmoid, tanh and ReLU",7
+D008,Deep Learning,"GELU, SiLU and modern activations",8
+D009,Deep Learning,Output heads and task-specific losses,9
+D010,Deep Learning,Forward propagation,10
+D011,Deep Learning,"Loss functions: MSE, cross-entropy and BCE",11
+D012,Deep Learning,Backpropagation intuition,12
+D013,Deep Learning,Chain rule through computation graphs,13
+D014,Deep Learning,Automatic differentiation (autograd),14
+D015,Deep Learning,Gradient descent and stochastic gradients,15
+D016,Deep Learning,SGD with momentum,16
+D017,Deep Learning,Adam and AdamW optimizers,17
+D018,Deep Learning,Learning rate schedules and warm-up,18
+D019,Deep Learning,"Batch size, epochs and gradient accumulation",19
+D020,Deep Learning,Weight initialization,20
+D021,Deep Learning,Dropout and weight decay,21
+D022,Deep Learning,Gradient clipping and exploding gradients,22
+D023,Deep Learning,PyTorch tensor operations,23
+D024,Deep Learning,Autograd practice with custom expressions,24
+D025,Deep Learning,Building models with nn.Module,25
+D026,Deep Learning,Custom datasets and DataLoaders,26
+D027,Deep Learning,Training and validation loops,27
+D028,Deep Learning,Loss curves and training diagnostics,28
+D029,Deep Learning,Checkpointing and model state dictionaries,29
+D030,Deep Learning,Evaluation mode and no_grad,30
+D031,Deep Learning,GPU / MPS / CUDA device placement,31
+D032,Deep Learning,Mixed precision and memory basics,32
+D033,Deep Learning,Images as tensors and colour channels,33
+D034,Deep Learning,Convolution kernels and receptive fields,34
+D035,Deep Learning,"Stride, padding and pooling",35
+D036,Deep Learning,CNN blocks and feature hierarchies,36
+D037,Deep Learning,Image augmentation,37
+D038,Deep Learning,Transfer learning and pretrained vision backbones,38
+D039,Deep Learning,ResNet and residual connections,39
+D040,Deep Learning,Vision Transformers overview,40
+D041,Deep Learning,Object detection fundamentals,41
+D042,Deep Learning,Image segmentation fundamentals,42
+D043,Deep Learning,Sequence data and variable lengths,43
+D044,Deep Learning,RNN computation and hidden states,44
+D045,Deep Learning,Vanishing and exploding gradients in RNNs,45
+D046,Deep Learning,LSTM gates and memory cells,46
+D047,Deep Learning,GRU architecture,47
+D048,Deep Learning,Seq2seq encoder-decoder models,48
+D049,Deep Learning,Teacher forcing,49
+D050,Deep Learning,Attention before transformers,50
+D051,Deep Learning,Temporal evaluation and sequence masking,51
+D052,Deep Learning,Text preprocessing and token IDs,52
+D053,Deep Learning,"Tokenization: BPE, WordPiece and SentencePiece",53
+D054,Deep Learning,Embeddings and embedding lookup,54
+D055,Deep Learning,Positional encodings and position embeddings,55
+D056,Deep Learning,"Attention query, key and value projections",56
+D057,Deep Learning,Scaled dot-product attention,57
+D058,Deep Learning,Multi-head attention,58
+D059,Deep Learning,Self-attention versus cross-attention,59
+D060,Deep Learning,Causal masking and padding masks,60
+D061,Deep Learning,Transformer encoder block,61
+D062,Deep Learning,Transformer decoder block,62
+D063,Deep Learning,Layer normalization and residual connections,63
+D064,Deep Learning,Next-token prediction and language-model pretraining,64
+D065,Deep Learning,"Decoding: greedy, temperature, top-k and top-p",65
+D066,Deep Learning,Autoencoders,66
+D067,Deep Learning,Variational autoencoders,67
+D068,Deep Learning,Generative adversarial networks,68
+D069,Deep Learning,Diffusion models and denoising,69
+D070,Deep Learning,Contrastive and self-supervised representation learning,70
+D071,Deep Learning,Fine-tuning pretrained networks,71
+D072,Deep Learning,LoRA and parameter-efficient fine-tuning,72
+D073,Deep Learning,Quantization and model compression,73
+D074,Deep Learning,Prompting versus fine-tuning versus RAG,74
+D075,Deep Learning,Distributed-training concepts,75
+D076,Deep Learning,Attention complexity and KV caching,76
+D077,Deep Learning,"Benchmarks, ablations and evaluation leakage",77
+D078,Deep Learning,"Robustness, adversarial inputs and distribution shift",78
+D079,Deep Learning,Knowledge distillation,79
+D080,Deep Learning,Scaling laws and compute-data trade-offs,80
+D081,Deep Learning,RLHF and preference optimization overview,81
+D082,Deep Learning,Multimodal representation learning,82
+D083,Deep Learning,Model serving and inference batching,83
+D084,Deep Learning,"Profiling FLOPs, memory and latency",84
+D085,Deep Learning,Neural interpretability and mechanistic analysis,85
+X001,Mathematics,"Fractions, ratios and proportions",1
+X002,Mathematics,"Powers, roots and scientific notation",2
+X003,Mathematics,Logarithms and exponentials,3
+X004,Mathematics,Algebraic expressions and simplification,4
+X005,Mathematics,Linear equations and inequalities,5
+X006,Mathematics,Quadratics and polynomials,6
+X007,Mathematics,"Functions, domains and ranges",7
+X008,Mathematics,Inverse and composite functions,8
+X009,Mathematics,"Graphs, slopes and intercepts",9
+X010,Mathematics,Trigonometric fundamentals,10
+X011,Mathematics,Scalars and vectors,11
+X012,Mathematics,Vector addition and scalar multiplication,12
+X013,Mathematics,Vector norms and distances,13
+X014,Mathematics,Dot products and projections,14
+X015,Mathematics,Cosine similarity and angles,15
+X016,Mathematics,Cross products and geometric intuition,16
+X017,Mathematics,"Matrices, shapes and notation",17
+X018,Mathematics,Matrix addition and multiplication,18
+X019,Mathematics,Matrix transpose and symmetric matrices,19
+X020,Mathematics,"Rank, linear dependence and span",20
+X021,Mathematics,Matrix inverse and solving linear systems,21
+X022,Mathematics,Eigenvalues and eigenvectors,22
+X023,Mathematics,Singular-value decomposition (SVD),23
+X024,Mathematics,Limits and continuity,24
+X025,Mathematics,Derivatives and rates of change,25
+X026,Mathematics,Derivative rules and product rule,26
+X027,Mathematics,Chain rule,27
+X028,Mathematics,Partial derivatives,28
+X029,Mathematics,Gradient vectors and directional derivatives,29
+X030,Mathematics,Jacobians,30
+X031,Mathematics,Hessians and second derivatives,31
+X032,Mathematics,"Critical points, minima and maxima",32
+X033,Mathematics,Taylor series and local approximation,33
+X034,Mathematics,Integrals and area under curves,34
+X035,Mathematics,Fundamental theorem of calculus,35
+X036,Mathematics,Multivariable integration basics,36
+X037,Mathematics,"Sample spaces, events and set operations",37
+X038,Mathematics,Probability axioms and complements,38
+X039,Mathematics,Counting principles and combinations,39
+X040,Mathematics,Conditional probability,40
+X041,Mathematics,Independence and dependence,41
+X042,Mathematics,Bayes' theorem,42
+X043,Mathematics,Random variables and probability distributions,43
+X044,Mathematics,Expectation and expected value,44
+X045,Mathematics,"Variance, standard deviation and covariance",45
+X046,Mathematics,"Bernoulli, binomial and categorical distributions",46
+X047,Mathematics,Normal and lognormal distributions,47
+X048,Mathematics,Poisson and exponential distributions,48
+X049,Mathematics,Law of large numbers and central limit theorem,49
+X050,Mathematics,Population versus sample,50
+X051,Mathematics,"Mean, median, quantiles and dispersion",51
+X052,Mathematics,"Histograms, box plots and distribution shape",52
+X053,Mathematics,Sampling strategies and selection bias,53
+X054,Mathematics,Estimators and sampling distributions,54
+X055,Mathematics,"Bias, variance and mean squared error",55
+X056,Mathematics,Confidence intervals,56
+X057,Mathematics,Hypothesis testing and null hypotheses,57
+X058,Mathematics,"p-values, significance and effect size",58
+X059,Mathematics,Type I and Type II errors; statistical power,59
+X060,Mathematics,Bootstrap resampling,60
+X061,Mathematics,Correlation versus causation,61
+X062,Mathematics,Linear model residual analysis,62
+X063,Mathematics,Convex sets and convex functions,63
+X064,Mathematics,Constrained optimization and Lagrange multipliers,64
+X065,Mathematics,Gradient descent as optimization,65
+X066,Mathematics,Stochastic optimization intuition,66
+X067,Mathematics,Learning-rate and convergence concepts,67
+X068,Mathematics,Regularization as an optimization objective,68
+X069,Mathematics,Entropy and information content,69
+X070,Mathematics,Cross-entropy,70
+X071,Mathematics,KL divergence,71
+X072,Mathematics,Maximum likelihood estimation,72
+X073,Mathematics,"Sets, relations and functions",73
+X074,Mathematics,Propositional logic and logical implication,74
+X075,Mathematics,Proof techniques: induction and contradiction,75
+X076,Mathematics,Combinatorics and elementary graph theory,76
+X077,Mathematics,Matrix conditioning and numerical stability,77
+X078,Mathematics,Floating-point arithmetic and rounding,78
+X079,Mathematics,Numerical differentiation and gradient checking,79
+X080,Mathematics,Numerical linear algebra and decomposition,80
+X081,Mathematics,Basic differential equations,81
+X082,Mathematics,Markov chains and transition matrices,82
+X083,Mathematics,Multivariate probability and covariance matrices,83
+X084,Mathematics,Bayesian inference and posterior distributions,84
+X085,Mathematics,Statistical learning theory and generalization bounds,85
+A001,Agentic AI,What an AI agent is,1
+A002,Agentic AI,Agents versus workflows,2
+A003,Agentic AI,LLM capabilities and failure modes,3
+A004,Agentic AI,Tokens and context windows in applications,4
+A005,Agentic AI,"System, developer and user instructions",5
+A006,Agentic AI,Prompt design and task specification,6
+A007,Agentic AI,Few-shot prompting and examples,7
+A008,Agentic AI,Structured generation and JSON schemas,8
+A009,Agentic AI,Reasoning traces versus observable evidence,9
+A010,Agentic AI,LLM API request-response lifecycle,10
+A011,Agentic AI,"Model choice, cost, latency and quality",11
+A012,Agentic AI,Tool/function calling contracts,12
+A013,Agentic AI,Tool argument validation,13
+A014,Agentic AI,Tool execution and observation loops,14
+A015,Agentic AI,"Tool errors, retries and timeouts",15
+A016,Agentic AI,Idempotency and side-effect control,16
+A017,Agentic AI,Parallel and sequential tool calls,17
+A018,Agentic AI,"MCP tools, resources and prompts",18
+A019,Agentic AI,External API authentication and secret handling,19
+A020,Agentic AI,Embeddings for retrieval,20
+A021,Agentic AI,Text extraction and document parsing,21
+A022,Agentic AI,Document chunking and overlap,22
+A023,Agentic AI,Vector indexes and vector databases,23
+A024,Agentic AI,"Cosine similarity, dot product and distance",24
+A025,Agentic AI,"Keyword, semantic and hybrid search",25
+A026,Agentic AI,Reranking and top-k selection,26
+A027,Agentic AI,Grounded answers and source citations,27
+A028,Agentic AI,RAG evaluation and failure analysis,28
+A029,Agentic AI,Conversation state and session context,29
+A030,Agentic AI,Short-term versus long-term memory,30
+A031,Agentic AI,Memory summarization and compaction,31
+A032,Agentic AI,Persistent storage for agent state,32
+A033,Agentic AI,Semantic memory retrieval,33
+A034,Agentic AI,User preferences and consent,34
+A035,Agentic AI,Memory updates and conflict resolution,35
+A036,Agentic AI,State machines and deterministic transitions,36
+A037,Agentic AI,Task decomposition and dependency graphs,37
+A038,Agentic AI,Plan-act-observe loops,38
+A039,Agentic AI,Workflow orchestration frameworks,39
+A040,Agentic AI,Graph-based agent workflows,40
+A041,Agentic AI,Human-in-the-loop approvals,41
+A042,Agentic AI,"Checkpointing, resume and compensation",42
+A043,Agentic AI,Single-agent versus multi-agent trade-offs,43
+A044,Agentic AI,Agent role separation and delegation,44
+A045,Agentic AI,Multi-agent message passing and handoffs,45
+A046,Agentic AI,Task success metrics and acceptance tests,46
+A047,Agentic AI,Golden datasets and regression evaluations,47
+A048,Agentic AI,Trace inspection and observability,48
+A049,Agentic AI,Prompt injection and untrusted content,49
+A050,Agentic AI,Permissions and least-privilege tool access,50
+A051,Agentic AI,"Data privacy, retention and consent",51
+A052,Agentic AI,Hallucination checking and abstention,52
+A053,Agentic AI,"Guardrails, validators and schema enforcement",53
+A054,Agentic AI,Adversarial and reliability testing,54
+A055,Agentic AI,Human review and escalation policies,55
+A056,Agentic AI,Async execution and concurrency control,56
+A057,Agentic AI,Queue-backed and long-running agents,57
+A058,Agentic AI,Browser and computer-use agents,58
+A059,Agentic AI,Code-writing agents and test-driven loops,59
+A060,Agentic AI,Multi-step research and evidence provenance,60
+A061,Agentic AI,"Cost budgeting, caching and routing",61
+A062,Agentic AI,Agent deployment and monitoring,62
+A063,Agentic AI,Agent-to-agent protocol foundations,63
+A064,Agentic AI,Evaluation of multi-agent benefit,64
+A065,Agentic AI,Autonomy boundaries and accountable design,65
+E001,Python APIs and ML Systems,"Python syntax, expressions and types",1
+E002,Python APIs and ML Systems,"Variables, control flow and loops",2
+E003,Python APIs and ML Systems,"Functions, arguments and return values",3
+E004,Python APIs and ML Systems,"Lists, tuples, sets and dictionaries",4
+E005,Python APIs and ML Systems,List comprehensions and generators,5
+E006,Python APIs and ML Systems,"Modules, imports and package structure",6
+E007,Python APIs and ML Systems,File I/O and pathlib,7
+E008,Python APIs and ML Systems,Exceptions and error handling,8
+E009,Python APIs and ML Systems,"Classes, objects and dataclasses",9
+E010,Python APIs and ML Systems,Type hints and static checking basics,10
+E011,Python APIs and ML Systems,Virtual environments and dependencies,11
+E012,Python APIs and ML Systems,Python iterators and context managers,12
+E013,Python APIs and ML Systems,"Asyncio, coroutines and await",13
+E014,Python APIs and ML Systems,NumPy arrays and vectorized operations,14
+E015,Python APIs and ML Systems,Pandas DataFrames and groupby,15
+E016,Python APIs and ML Systems,Time and space complexity (Big-O),16
+E017,Python APIs and ML Systems,"Arrays, stacks, queues and linked lists",17
+E018,Python APIs and ML Systems,"Hash tables, dictionaries and sets internals",18
+E019,Python APIs and ML Systems,"Trees, binary search trees and heaps",19
+E020,Python APIs and ML Systems,"Graphs, BFS and DFS",20
+E021,Python APIs and ML Systems,Sorting and binary search,21
+E022,Python APIs and ML Systems,Recursion and dynamic programming,22
+E023,Python APIs and ML Systems,Greedy algorithms and trade-offs,23
+E024,Python APIs and ML Systems,Object-oriented design and interfaces,24
+E025,Python APIs and ML Systems,"Operating systems, processes and threads",25
+E026,Python APIs and ML Systems,"CSV, JSON and Parquet formats",26
+E027,Python APIs and ML Systems,"Data types, schema design and validation",27
+E028,Python APIs and ML Systems,Relational database concepts,28
+E029,Python APIs and ML Systems,"SQL SELECT, WHERE and ORDER BY",29
+E030,Python APIs and ML Systems,SQL JOIN and GROUP BY,30
+E031,Python APIs and ML Systems,Database indexes and query plans,31
+E032,Python APIs and ML Systems,Transactions and ACID principles,32
+E033,Python APIs and ML Systems,SQLite and PostgreSQL fundamentals,33
+E034,Python APIs and ML Systems,Data visualization with Matplotlib,34
+E035,Python APIs and ML Systems,Statistical plots and diagnostic visualizations,35
+E036,Python APIs and ML Systems,Data pipelines and ETL basics,36
+E037,Python APIs and ML Systems,"Data privacy, governance and versioned datasets",37
+E038,Python APIs and ML Systems,"HTTP methods, status codes and headers",38
+E039,Python APIs and ML Systems,REST API resource design,39
+E040,Python APIs and ML Systems,"FastAPI routes, parameters and schemas",40
+E041,Python APIs and ML Systems,Pydantic validation and serialization,41
+E042,Python APIs and ML Systems,Authentication versus authorization,42
+E043,Python APIs and ML Systems,"API keys, environment variables and secret storage",43
+E044,Python APIs and ML Systems,Asynchronous API calls and timeouts,44
+E045,Python APIs and ML Systems,"Rate limits, retries and exponential backoff",45
+E046,Python APIs and ML Systems,Model inference endpoints and input contracts,46
+E047,Python APIs and ML Systems,Client-server architecture and frontend integration,47
+E048,Python APIs and ML Systems,"Git commits, branches and merging",48
+E049,Python APIs and ML Systems,GitHub repositories and pull requests,49
+E050,Python APIs and ML Systems,README writing and reproducible setup,50
+E051,Python APIs and ML Systems,Unit tests and pytest,51
+E052,Python APIs and ML Systems,Integration and API tests,52
+E053,Python APIs and ML Systems,"Debugging, logging and stack traces",53
+E054,Python APIs and ML Systems,"Code review, refactoring and style",54
+E055,Python APIs and ML Systems,Continuous integration fundamentals,55
+E056,Python APIs and ML Systems,Scientific notebooks versus production scripts,56
+E057,Python APIs and ML Systems,Experiment tracking and configuration,57
+E058,Python APIs and ML Systems,Model serialization and artifact registries,58
+E059,Python APIs and ML Systems,Data and model versioning,59
+E060,Python APIs and ML Systems,Reproducible environments and random seeds,60
+E061,Python APIs and ML Systems,Training pipelines and automated workflows,61
+E062,Python APIs and ML Systems,Model deployment strategies,62
+E063,Python APIs and ML Systems,"Monitoring predictions, errors and drift",63
+E064,Python APIs and ML Systems,Retraining triggers and rollback plans,64
+E065,Python APIs and ML Systems,Docker containers and images,65
+E066,Python APIs and ML Systems,"Model testing, fairness and responsible release",66
+E067,Python APIs and ML Systems,Linux shell and command-line workflows,67
+E068,Python APIs and ML Systems,"Networking basics, DNS and TLS",68
+E069,Python APIs and ML Systems,"Cloud compute, storage and cost concepts",69
+E070,Python APIs and ML Systems,"GPU hardware, memory and profiling",70
+E071,Python APIs and ML Systems,"Concurrency, queues and background jobs",71
+E072,Python APIs and ML Systems,Caching and latency optimization,72
+E073,Python APIs and ML Systems,"Service observability, metrics and tracing",73
+E074,Python APIs and ML Systems,Infrastructure configuration and deployment environments,74
+E075,Python APIs and ML Systems,Security principles and threat modelling,75
+E076,Python APIs and ML Systems,Software architecture and modular design,76
+E077,Python APIs and ML Systems,Research-paper reading and literature review,77
+E078,Python APIs and ML Systems,"Experiment design, baselines and ablation studies",78
+E079,Python APIs and ML Systems,Reproduction packages and technical reports,79
+E080,Python APIs and ML Systems,"Ethics, licensing and dataset/model documentation",80

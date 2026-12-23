@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AcademyLesson",
+  "type": "object",
+  "required": [
+    "schema_version", "topic_id", "track", "topic_name", "depth_tier",
+    "definition", "intuitive_explanation", "importance", "real_world_applications",
+    "prerequisites", "mathematical_foundations", "python_example",
+    "common_misconceptions", "engineering_considerations", "related_topics",
+    "self_check_questions", "independent_practice"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "topic_id": {"type": "string", "pattern": "^[MDXEA][0-9]{3}$"},
+    "track": {"type": "string"},
+    "topic_name": {"type": "string"},
+    "depth_tier": {"type": "string", "enum": ["foundational", "deep_dive", "worked_derivation"]},
+    "definition": {"type": "string", "minLength": 40},
+    "intuitive_explanation": {"type": "string", "minLength": 80},
+    "importance": {"type": "string", "minLength": 40},
+    "real_world_applications": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "prerequisites": {
+      "type": "object",
+      "required": ["verified_seed", "proposed"],
+      "properties": {
+        "verified_seed": {"type": "array", "items": {"type": "string"}},
+        "proposed": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "mathematical_foundations": {"type": "string"},
+    "worked_derivation_example": {"type": ["string", "null"]},
+    "python_example": {"type": "string"},
+    "common_misconceptions": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "engineering_considerations": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "related_topics": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "self_check_questions": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "independent_practice": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "math_verification_script": {"type": ["string", "null"]}
+  }
+}

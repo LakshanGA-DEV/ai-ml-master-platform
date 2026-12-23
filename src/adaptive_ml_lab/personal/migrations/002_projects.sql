@@ -1,0 +1,5 @@
+CREATE TABLE project(id TEXT PRIMARY KEY,title TEXT NOT NULL,objectives TEXT NOT NULL,description TEXT NOT NULL,stack TEXT NOT NULL,status TEXT NOT NULL CHECK(status IN ('planned','active','completed','archived')),deadline TEXT,version INTEGER NOT NULL);
+CREATE TABLE milestone(id TEXT PRIMARY KEY,project TEXT NOT NULL REFERENCES project,title TEXT NOT NULL,deadline TEXT,UNIQUE(project,id));
+CREATE TABLE task(id TEXT PRIMARY KEY,project TEXT NOT NULL REFERENCES project,milestone TEXT,title TEXT NOT NULL,deadline TEXT,done INTEGER NOT NULL CHECK(done IN(0,1)),FOREIGN KEY(project,milestone) REFERENCES milestone(project,id));
+CREATE TABLE entry(id TEXT PRIMARY KEY,project TEXT NOT NULL REFERENCES project,at TEXT NOT NULL,kind TEXT NOT NULL CHECK(kind IN('note','experiment','error','fix','decision','reference','change')),body TEXT NOT NULL,related TEXT,UNIQUE(project,id),FOREIGN KEY(project,related) REFERENCES entry(project,id));
+CREATE TABLE project_topic(project TEXT REFERENCES project,topic TEXT REFERENCES topic,PRIMARY KEY(project,topic));

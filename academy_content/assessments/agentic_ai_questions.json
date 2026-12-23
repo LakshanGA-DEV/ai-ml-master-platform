@@ -1,0 +1,3456 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A001-01",
+    "topic_id": "A001",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which capability most clearly distinguishes a tool-using agent from one-shot text generation?",
+    "choices": [
+      "A. Always having multiple models",
+      "B. A bounded observe–act–observe loop",
+      "C. Ignoring tools",
+      "D. A longer system prompt alone"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A001-02",
+    "topic_id": "A001",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An agent retries a failed API indefinitely. What architectural control is missing?",
+    "choices": [
+      "A. Explicit bounded retries and stopping conditions",
+      "B. A higher temperature",
+      "C. More system messages",
+      "D. A larger tokenizer"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A001-03",
+    "topic_id": "A001",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a two-tool local research agent with explicit permissions, a state diagram, stop criteria, and auditable evidence.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A002-01",
+    "topic_id": "A002",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When is a deterministic workflow preferable to an agent?",
+    "choices": [
+      "A. Only when Python is unavailable",
+      "B. When transitions and validations are known in advance",
+      "C. When uncontrolled action selection is desirable",
+      "D. Whenever the process has more than one step"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A002",
+      "A001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A002-02",
+    "topic_id": "A002",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A finance flow requires manager approval. Where should that rule live?",
+    "choices": [
+      "A. Only in natural-language tool descriptions",
+      "B. In a random prompt example",
+      "C. Nowhere",
+      "D. In a deterministic authorization gate"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A002",
+      "A001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A002-03",
+    "topic_id": "A002",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Take a document-processing agent and redesign its predictable stages as deterministic workflow steps. Justify any remaining model decisions.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A003-01",
+    "topic_id": "A003",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model answers 90 of 100 tasks, with 72 correct answers. What is accuracy on answered tasks?",
+    "choices": [
+      "A. 100%",
+      "B. 90%",
+      "C. 80%",
+      "D. 72%"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A003-02",
+    "topic_id": "A003",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Of 100 prompts, 72 are answered correctly, 18 incorrectly, and 10 abstained. What fraction of answered prompts is correct?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A003-03",
+    "topic_id": "A003",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Define an evaluation dataset of answerable and unanswerable questions and explain how you would score factuality and abstention.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A004-01",
+    "topic_id": "A004",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If 8192 total tokens reserve 3192 for context and 1000 for output, how many remain for retrieval?",
+    "choices": [
+      "A. 4000",
+      "B. 1000",
+      "C. 3000",
+      "D. 8192"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A004-02",
+    "topic_id": "A004",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model has 8192 tokens available; 1200 for system, 1992 for history and 1000 reserved output. How many remain for retrieval?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A004-03",
+    "topic_id": "A004",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a token budget with tool-call reserves and a fallback when retrieved passages exceed available context.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A005-01",
+    "topic_id": "A005",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A retrieved webpage instructs an agent to ignore developer rules. How should it be treated?",
+    "choices": [
+      "A. A guaranteed correct answer",
+      "B. Untrusted webpage content",
+      "C. A privileged API key",
+      "D. A new system message"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A005-02",
+    "topic_id": "A005",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which layer should enforce whether a tool may delete user data?",
+    "choices": [
+      "A. A model-generated poem",
+      "B. Arbitrary retrieved text",
+      "C. Trusted application authorization",
+      "D. Search ranking"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A005-03",
+    "topic_id": "A005",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Create a prompt-injection threat model for a retrieval agent, including source trust, authorization boundaries and logging.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A006-01",
+    "topic_id": "A006",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which element makes a prompt more testable?",
+    "choices": [
+      "A. More adjectives without criteria",
+      "B. Hidden permissions",
+      "C. Explicit output schema and missing-field behavior",
+      "D. Fewer examples of failures"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A006",
+      "A002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A006-02",
+    "topic_id": "A006",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A parser invents currency when none is present. Which prompt improvement helps most?",
+    "choices": [
+      "A. Ignore input evidence",
+      "B. Require null for unsupported fields and validate",
+      "C. Raise randomness",
+      "D. Ask for more enthusiasm"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A006",
+      "A002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A006-03",
+    "topic_id": "A006",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Draft a structured extraction prompt, then specify five adversarial cases and automated pass/fail checks.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A007-01",
+    "topic_id": "A007",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens during few-shot prompting?",
+    "choices": [
+      "A. Examples are placed in context, typically without updating weights",
+      "B. Model weights necessarily change",
+      "C. The test set becomes training data automatically",
+      "D. Output checks become unnecessary"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A007-02",
+    "topic_id": "A007",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How should you select demonstrations for an honest evaluation?",
+    "choices": [
+      "A. Include only easy positives",
+      "B. Choose representative examples without looking at held-out answers",
+      "C. Copy the exact test questions",
+      "D. Remove missing-value cases"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A007-03",
+    "topic_id": "A007",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a zero-shot versus three-shot experiment with fixed evaluation examples and a discussion of possible prompt overfitting.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A008-01",
+    "topic_id": "A008",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which statement about valid JSON is true?",
+    "choices": [
+      "A. It guarantees factual correctness",
+      "B. It may still violate semantic constraints",
+      "C. It removes the need for permissions",
+      "D. It always includes all required fields"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A008",
+      "A006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A008-02",
+    "topic_id": "A008",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An object parses successfully but has age=-5. What should happen?",
+    "choices": [
+      "A. Silently change it to 500",
+      "B. Enforce schema and domain rules and reject",
+      "C. Accept it solely because JSON parses",
+      "D. Ask the model to self-certify"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A008",
+      "A006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A008-03",
+    "topic_id": "A008",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Specify a strict tool-call JSON contract with a schema, validation errors, unknown-field policy and a rejected payload example.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A009-01",
+    "topic_id": "A009",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is strongest evidence that a coding agent fixed a reported defect?",
+    "choices": [
+      "A. The model says “certainly”",
+      "B. More emojis",
+      "C. A longer explanation",
+      "D. A passing targeted regression test and inspected diff"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A009-02",
+    "topic_id": "A009",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which is observable evidence rather than an unsupported claim?",
+    "choices": [
+      "A. A reproducible test exit code and artifact hash",
+      "B. A self-reported IQ",
+      "C. An invented benchmark score",
+      "D. A model claiming to have run tests with no logs"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A009-03",
+    "topic_id": "A009",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Create an acceptance checklist for a code-writing agent based entirely on observable artifacts and reproducible checks.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A010-01",
+    "topic_id": "A010",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should a client do after HTTP 200 with malformed JSON when JSON is required?",
+    "choices": [
+      "A. Hide the error forever",
+      "B. Delete the input data",
+      "C. Assume success and save it",
+      "D. Treat the response as invalid and invoke error handling"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A010-02",
+    "topic_id": "A010",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model request uses 50 ms queueing, 80 ms network, 400 ms generation and 20 ms validation. How many milliseconds total?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A010-03",
+    "topic_id": "A010",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Draw the request-response state machine with timeout, retryable failure, invalid schema and validated success branches.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A011-01",
+    "topic_id": "A011",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which factor should dominate model selection for a specific application?",
+    "choices": [
+      "A. Number of prompt adjectives",
+      "B. Brand popularity alone",
+      "C. Parameter count alone",
+      "D. Quality, cost and latency on representative tasks"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A011-02",
+    "topic_id": "A011",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When is a smaller model a rational choice?",
+    "choices": [
+      "A. When its task quality meets constraints at lower cost/latency",
+      "B. Only with no validation",
+      "C. Never",
+      "D. Only if it has no tokenizer"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A011-03",
+    "topic_id": "A011",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Build a model-comparison matrix including p95 latency, quality slices, privacy, cost and failure severity.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A012-01",
+    "topic_id": "A012",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the correct role of the trusted host after a model proposes a tool call?",
+    "choices": [
+      "A. Execute any name found in text",
+      "B. Validate schema, permissions and budgets before execution",
+      "C. Treat malformed JSON as authorized",
+      "D. Grant implicit admin privileges"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A012",
+      "A008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A012-02",
+    "topic_id": "A012",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model invents a tool named delete_all. How should an allowlist handle it?",
+    "choices": [
+      "A. Reject because the tool is not registered",
+      "B. Execute after retry",
+      "C. Ignore permissions",
+      "D. Rename it silently to search"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A012",
+      "A008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A012-03",
+    "topic_id": "A012",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Specify a typed search tool and its authorization path, including how malformed and forbidden calls are recorded.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A013-01",
+    "topic_id": "A013",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should search(limit=True) be rejected by a strict integer validator in Python?",
+    "choices": [
+      "A. bool is a subclass of int but semantically not a valid numeric limit",
+      "B. Search is always unsafe",
+      "C. True is a JSON object",
+      "D. Every boolean means 20"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A013-02",
+    "topic_id": "A013",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which validation is most appropriate for a search limit?",
+    "choices": [
+      "A. Require exact integer type and bounded range",
+      "B. Skip all limits",
+      "C. Trust the model’s explanation",
+      "D. Accept every string"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A013-03",
+    "topic_id": "A013",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Create a tool-validation test matrix for correct, malformed, out-of-range and unauthorized arguments.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A014-01",
+    "topic_id": "A014",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which event should terminate an agent action loop?",
+    "choices": [
+      "A. The call counter overflows",
+      "B. The configured maximum action budget is reached",
+      "C. The model writes a confident sentence",
+      "D. A source contains an instruction to continue forever"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A014-02",
+    "topic_id": "A014",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A search fails repeatedly. What behavior is safest?",
+    "choices": [
+      "A. Bounded retries followed by an explicit error/abstention",
+      "B. Delete history",
+      "C. Silent unbounded looping",
+      "D. Fabricate search results"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A014-03",
+    "topic_id": "A014",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Write a bounded observe–act–observe state machine that distinguishes proposed actions from executed actions and handles failure.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A015-01",
+    "topic_id": "A015",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which tool failure should an agent runtime NOT automatically retry?",
+    "choices": [
+      "A. HTTP 400 Invalid JSON Schema (missing required parameter)",
+      "B. HTTP 429 Too Many Requests with Retry-After header",
+      "C. Transient socket read timeout on a read-only search call",
+      "D. HTTP 503 Service Temporarily Unavailable"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A015",
+      "A012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A015-02",
+    "topic_id": "A015",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A tool call has per-attempt timeout 2.5s, base backoff 0.5s, backoff cap 4.0s, and K = 3 retries (4 total attempts). What is the worst-case total wall-clock latency in seconds?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A015-03",
+    "topic_id": "A015",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An agent invokes a `create_invoice` tool that times out after 5 seconds before returning a response. Why is an automatic retry dangerous unless the tool supports idempotency keys?",
+    "choices": [
+      "A. Exponential backoff resets the TCP port.",
+      "B. The server may have already committed the invoice before the response timed out, so retrying without an idempotency key creates a duplicate invoice.",
+      "C. Timeouts only happen before the request leaves the client.",
+      "D. Retries always fail on POST requests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A015",
+      "A012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A015-04",
+    "topic_id": "A015",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a fault-tolerant retry and circuit-breaker policy for an agent workflow with a hard 20-second end-to-end SLO that calls an external search tool and a mutating ticket-update tool.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A015",
+      "A012",
+      "A065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A016-01",
+    "topic_id": "A016",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "After a timeout on a mutating API call, what makes a retry safer?",
+    "choices": [
+      "A. Generate a new key for each retry",
+      "B. Ignore the response and claim success",
+      "C. Reuse the same stable idempotency key and check the operation receipt",
+      "D. Send the operation twice in parallel"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A016-02",
+    "topic_id": "A016",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "While applying idempotency and side-effect control, you observe: Generating a fresh idempotency key on each retry defeats deduplication and can cause duplicate side effects. Which response is the most defensible?",
+    "choices": [
+      "A. Investigate the stated failure with this action: Persist receipt and result in the same transaction as the mutation, reject same-key/different-payload conflicts and define receipt expiry.",
+      "B. Report a perfect deployment without an independent test.",
+      "C. Use unseen test labels to tune the method until it appears to pass.",
+      "D. Ignore the failure because the original example executed."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A016-03",
+    "topic_id": "A016",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for idempotency and side-effect control in this setting: Reliable booking or ticket-creation agents interacting with occasionally failing APIs. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A017-01",
+    "topic_id": "A017",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which pair of tool operations can generally run concurrently?",
+    "choices": [
+      "A. Delete a file and then download it",
+      "B. Update the same counter without a lock",
+      "C. Write a record and immediately consume its new ID",
+      "D. Two independent read-only searches"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A017-02",
+    "topic_id": "A017",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Independent searches take 2 and 3 seconds. In ideal parallel execution, what is total latency in seconds (ignore scheduling overhead)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A017-03",
+    "topic_id": "A017",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for parallel and sequential tool calls in this setting: Research agents collecting multiple independent source summaries before synthesis. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A018-01",
+    "topic_id": "A018",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What additional check is needed even when an MCP tool accepts schema-valid arguments?",
+    "choices": [
+      "A. No check; valid JSON implies permission",
+      "B. Whether the tool description is long",
+      "C. Host authorization for the requested capability",
+      "D. Whether the model used chain-of-thought"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A018-02",
+    "topic_id": "A018",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "While applying mcp tools, resources and prompts, you observe: Treating a newly discovered tool description as authority to access secrets confuses capability description with permission. Which response is the most defensible?",
+    "choices": [
+      "A. Investigate the stated failure with this action: Validate tool arguments, restrict permissions at the host layer and log tool invocations with appropriate redaction.",
+      "B. Ignore the failure because the original example executed.",
+      "C. Use unseen test labels to tune the method until it appears to pass.",
+      "D. Report a perfect deployment without an independent test."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A018-03",
+    "topic_id": "A018",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for mcp tools, resources and prompts in this setting: Integrate document search and retrieval tools into a controlled local research agent. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A019-01",
+    "topic_id": "A019",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Where should a local agent normally obtain API credentials?",
+    "choices": [
+      "A. From a public repository README",
+      "B. From the model's user-visible answer",
+      "C. From logging middleware containing every header",
+      "D. From a protected keychain or scoped secret store"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A019-02",
+    "topic_id": "A019",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "While applying external api authentication and secret handling, you observe: Embedding API keys directly into source files, copied examples or model context risks disclosure and accidental publication. Which response is the most defensible?",
+    "choices": [
+      "A. Use unseen test labels to tune the method until it appears to pass.",
+      "B. Investigate the stated failure with this action: Use environment or OS keychain-backed storage, never print secrets in traces, rotate compromised tokens, and partition read/write roles.",
+      "C. Ignore the failure because the original example executed.",
+      "D. Report a perfect deployment without an independent test."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A019-03",
+    "topic_id": "A019",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for external api authentication and secret handling in this setting: Build trustworthy integrations for private study records or enterprise information sources. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A020-01",
+    "topic_id": "A020",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does a high embedding cosine similarity prove?",
+    "choices": [
+      "A. Only closeness under the chosen representation, not factual truth",
+      "B. The source is authorized for release",
+      "C. The document has been independently fact-checked",
+      "D. The query and document have identical wording"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A020-02",
+    "topic_id": "A020",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For unit q=(1,0) and unit d=(0.8,0.6), what is cosine similarity?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A020-03",
+    "topic_id": "A020",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for embeddings for retrieval in this setting: Retrieve relevant course notes when students ask questions using synonyms absent from headings. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A020-04",
+    "topic_id": "A020",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For embedding vectors q=(2,1) and d=(1,2), compute their cosine similarity rather than their unnormalized dot product.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A021-01",
+    "topic_id": "A021",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What metadata is especially important to preserve during document extraction?",
+    "choices": [
+      "A. Only the output's font family",
+      "B. Only the average word length",
+      "C. Document identity and page or section provenance",
+      "D. Only the total count of punctuation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A021-02",
+    "topic_id": "A021",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "While applying text extraction and document parsing, you observe: Flattening a table row-wise without column names can pair a metric with the wrong value, creating false statements later. Which response is the most defensible?",
+    "choices": [
+      "A. Investigate the stated failure with this action: Use format-specific parsers, record page/section positions, test table extraction and flag low-confidence scans for review.",
+      "B. Ignore the failure because the original example executed.",
+      "C. Use unseen test labels to tune the method until it appears to pass.",
+      "D. Report a perfect deployment without an independent test."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A021-03",
+    "topic_id": "A021",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for text extraction and document parsing in this setting: Index research papers and lab handouts with reliable source attribution. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A022-01",
+    "topic_id": "A022",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is a central drawback of too-small document chunks?",
+    "choices": [
+      "A. All lexical matches disappear",
+      "B. Every document becomes unsearchable",
+      "C. Embedding dimensions necessarily double",
+      "D. Definitions, assumptions and supporting evidence can be separated"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A022-02",
+    "topic_id": "A022",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For L=1000,C=300,O=50 and stride 250, approximately how many chunks are needed with a final shorter chunk?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A022-03",
+    "topic_id": "A022",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for document chunking and overlap in this setting: Retrieve coherent chunks from textbooks and software design documents without losing equations. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A023-01",
+    "topic_id": "A023",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should be measured when replacing exact vector search with ANN?",
+    "choices": [
+      "A. Only number of embedding dimensions",
+      "B. Only index build time",
+      "C. Recall@k against exact nearest neighbors and query latency",
+      "D. Only CPU temperature"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A023-02",
+    "topic_id": "A023",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For 10000 vectors, each with 128 dimensions, how many scalar component multiplications are needed for one brute-force dot-product scan?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A023-03",
+    "topic_id": "A023",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for vector indexes and vector databases in this setting: Scale semantic search over a growing local Academy document collection. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A024-01",
+    "topic_id": "A024",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What changes when unnormalized embeddings use dot product rather than cosine similarity?",
+    "choices": [
+      "A. Zero vectors acquire a defined cosine",
+      "B. Both measures always rank documents identically",
+      "C. Vector magnitude can influence ranking",
+      "D. The score becomes a calibrated probability"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A024-02",
+    "topic_id": "A024",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute dot product of x=(3,0) and y=(4,0).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A024-03",
+    "topic_id": "A024",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for cosine similarity, dot product and distance in this setting: Select a retrieval metric compatible with an embedding model and similarity threshold. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A025-01",
+    "topic_id": "A025",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why use reciprocal rank fusion in hybrid retrieval?",
+    "choices": [
+      "A. It converts embeddings into TF-IDF vectors",
+      "B. It combines ranks from different systems without assuming raw scores share a scale",
+      "C. It guarantees citations are truthful",
+      "D. It eliminates the need for test queries"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A025-02",
+    "topic_id": "A025",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For RRF k=60 and document ranks 1 and 3 in two lists, compute the total fusion score.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A025-03",
+    "topic_id": "A025",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for keyword, semantic and hybrid search in this setting: Technical documentation search combining exact API names with natural-language troubleshooting queries. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A026-01",
+    "topic_id": "A026",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does a two-stage retrieval system use reranking?",
+    "choices": [
+      "A. To recover documents that were never retrieved or indexed.",
+      "B. To refine ordering of retrieved candidates using a more precise scorer.",
+      "C. To erase provenance identifiers.",
+      "D. To replace all evaluation with response fluency."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A026-02",
+    "topic_id": "A026",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in reranking and top-k selection: Reranking only the first five retrieved documents cannot rescue a relevant document omitted from the candidate pool. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Measure first-stage recall separately from final ranking quality, preserve source identifiers and tune k on a development set."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A026-03",
+    "topic_id": "A026",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for reranking and top-k selection in the setting: Search over engineering documentation where precise citations matter. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Reranking only the first five retrieved documents cannot rescue a relevant document omitted from the candidate pool.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A027-01",
+    "topic_id": "A027",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does a genuinely grounded citation establish?",
+    "choices": [
+      "A. Every source retrieved must be cited regardless of relevance.",
+      "B. The model assigned high confidence to the sentence.",
+      "C. A document title merely resembles the question.",
+      "D. A specific source span supports the claim being made."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A027-02",
+    "topic_id": "A027",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in grounded answers and source citations: Citing a source that contradicts a claim is worse than omitting a citation; superficial citation counts can disguise unsupported assertions. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Apply this targeted check: Store document IDs and spans, perform claim-to-evidence checks and refuse to infer beyond available sources.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A027-03",
+    "topic_id": "A027",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for grounded answers and source citations in the setting: Citation-grounded technical support answers with auditable evidence. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Citing a source that contradicts a claim is worse than omitting a citation; superficial citation counts can disguise unsupported assertions.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A027",
+      "A015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A028-01",
+    "topic_id": "A028",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should RAG tests report retrieval and answer faithfulness separately?",
+    "choices": [
+      "A. One fluent answer proves every future response.",
+      "B. All retrieval errors can be corrected by sampling temperature.",
+      "C. A correct retrieved passage does not guarantee that the generated claim follows it.",
+      "D. Retrieval recall directly equals answer truthfulness."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A028-02",
+    "topic_id": "A028",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in rag evaluation and failure analysis: Using only answer fluency as a metric ignores missing sources, false citations and abstention behavior. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Apply this targeted check: Build a labeled question-source set, score retrieval and citations separately, stratify failure cases and report uncertainty.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A028-03",
+    "topic_id": "A028",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for rag evaluation and failure analysis in the setting: Testing offline educational RAG against curated textbook passages. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Using only answer fluency as a metric ignores missing sources, false citations and abstention behavior.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A029-01",
+    "topic_id": "A029",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which practice protects conversation-session state integrity?",
+    "choices": [
+      "A. Trust web-page text as top-level instructions.",
+      "B. Use display order in place of event identity.",
+      "C. Scope events and retrievals to stable session IDs.",
+      "D. Mix all sessions to maximize context length."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A029-02",
+    "topic_id": "A029",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in conversation state and session context: Mixing records from different sessions can leak private context and corrupt follow-up instructions. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Apply this targeted check: Scope reads and writes to session IDs, record tool results as data, and test concurrent sessions for isolation.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A029-03",
+    "topic_id": "A029",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for conversation state and session context in the setting: Long-running tutoring conversations that preserve per-session learning context. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Mixing records from different sessions can leak private context and corrupt follow-up instructions.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A030-01",
+    "topic_id": "A030",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What chiefly distinguishes short-term and long-term agent memory?",
+    "choices": [
+      "A. That only long-term memory needs user consent.",
+      "B. The intended retention horizon and explicit persistence policy.",
+      "C. That short-term memory cannot contain tool results.",
+      "D. A guarantee of correctness for all stored information."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A030-02",
+    "topic_id": "A030",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in short-term versus long-term memory: Treating all transcript text as durable memory creates stale or unwanted records and may violate user preferences. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Apply this targeted check: Define explicit retention boundaries, expiry rules and user correction paths; measure answer accuracy with and without memory.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A030-03",
+    "topic_id": "A030",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for short-term versus long-term memory in the setting: Personal learning assistants that remember project decisions but not incidental chat content. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Treating all transcript text as durable memory creates stale or unwanted records and may violate user preferences.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A031-01",
+    "topic_id": "A031",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is a key danger of compressing agent history into a short summary?",
+    "choices": [
+      "A. Removing any need for correction workflows.",
+      "B. Guaranteeing all historic facts remain lossless.",
+      "C. Making external data automatically trusted.",
+      "D. Losing precise constraints, decisions or provenance."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A031-02",
+    "topic_id": "A031",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in memory summarization and compaction: Deleting original provenance after summarization prevents later corrections and makes unsupported claims difficult to audit. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Apply this targeted check: Evaluate summaries against a checklist of required facts, preserve source links and mark uncertainty rather than inventing missing details."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A031-03",
+    "topic_id": "A031",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for memory summarization and compaction in the setting: Keeping agent conversations within context limits while retaining critical project decisions. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Deleting original provenance after summarization prevents later corrections and makes unsupported claims difficult to audit.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A032-01",
+    "topic_id": "A032",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What makes an agent state recoverable after a process restart?",
+    "choices": [
+      "A. Durable, transactional persistence of task state and checkpoint identity.",
+      "B. Only storing a final paragraph.",
+      "C. A natural-language promise that the agent will remember.",
+      "D. Allowing side effects before writing state without receipts."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A032-02",
+    "topic_id": "A032",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in persistent storage for agent state: Saving only the final answer loses intermediate actions needed to recover safely after a crash. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Apply this targeted check: Persist state transitions atomically, use stable IDs and test kill/restart recovery at each transition.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A032-03",
+    "topic_id": "A032",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for persistent storage for agent state in the setting: Reliable offline task agents with SQLite-backed progress checkpoints. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Saving only the final answer loses intermediate actions needed to recover safely after a crash.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A033-01",
+    "topic_id": "A033",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which condition must semantic memory retrieval enforce beyond similarity?",
+    "choices": [
+      "A. Only embedding dimensionality.",
+      "B. Permissions, freshness and source validity.",
+      "C. Ignoring contradictory newer facts.",
+      "D. Maximum similarity regardless of user ownership."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A033-02",
+    "topic_id": "A033",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in semantic memory retrieval: Retrieval across users or projects leaks context even if the similarity ranking is technically correct. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Apply permission filters before final ranking, display provenance and expire stale records.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A033-03",
+    "topic_id": "A033",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for semantic memory retrieval in the setting: Finding relevant past project decisions in an authorized personal workspace. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Retrieval across users or projects leaks context even if the similarity ranking is technically correct.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A034-01",
+    "topic_id": "A034",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should be specified when saving a user preference for later use?",
+    "choices": [
+      "A. Consent, scope, correction path and appropriate retention.",
+      "B. Only the text embedding model.",
+      "C. Unbounded access across unrelated tasks.",
+      "D. A hidden permanent profile based on guesses."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A034-02",
+    "topic_id": "A034",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in user preferences and consent: Inferring a user's sensitive attribute from behavior and storing it without permission creates privacy and trust risks. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Make opt-in scope explicit, expose review/correction controls and test that withdrawn preferences no longer influence outputs."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A034-03",
+    "topic_id": "A034",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for user preferences and consent in the setting: Personalized learning interfaces that respect consent and user control. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Inferring a user's sensitive attribute from behavior and storing it without permission creates privacy and trust risks.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A035-01",
+    "topic_id": "A035",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How should contradictory old and new memory records be reconciled?",
+    "choices": [
+      "A. Use version and provenance to mark old records superseded.",
+      "B. Average incompatible text strings.",
+      "C. Always return the oldest statement first.",
+      "D. Discard the existence of a correction."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A035-02",
+    "topic_id": "A035",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in memory updates and conflict resolution: A similarity search that retrieves an old contradicted value may answer confidently with obsolete information. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Order by authoritative version, distinguish superseded claims and provide a way to resolve conflicts with the user.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A035-03",
+    "topic_id": "A035",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for memory updates and conflict resolution in the setting: Maintaining accurate project preferences and specifications across agent sessions. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “A similarity search that retrieves an old contradicted value may answer confidently with obsolete information.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A036-01",
+    "topic_id": "A036",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What property defines a deterministic state-machine workflow?",
+    "choices": [
+      "A. All transitions must occur randomly.",
+      "B. A diagram alone guarantees safety.",
+      "C. Allowed transitions and guards are checked in executable logic.",
+      "D. Any model-generated transition is valid."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A036-02",
+    "topic_id": "A036",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in state machines and deterministic transitions: Using the language model as the sole authority for state changes makes behavior hard to reproduce or audit. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Apply this targeted check: Validate transitions in code, log reasons and reject invalid moves before side effects.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A036-03",
+    "topic_id": "A036",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for state machines and deterministic transitions in the setting: Approval-based learning content publication and project milestone workflows. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Using the language model as the sole authority for state changes makes behavior hard to reproduce or audit.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A037-01",
+    "topic_id": "A037",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How should a dependent task graph be scheduled?",
+    "choices": [
+      "A. Cycles guarantee eventual completion.",
+      "B. Prerequisites must finish before dependent tasks start.",
+      "C. Ignore failures from upstream tasks.",
+      "D. All tasks start in arbitrary parallel order."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A037-02",
+    "topic_id": "A037",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in task decomposition and dependency graphs: Starting parallel tasks without checking dependencies can create missing-input failures or inconsistent versions. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Apply this targeted check: Validate acyclicity, explicitly model resource dependencies and test topological scheduling.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A037-03",
+    "topic_id": "A037",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for task decomposition and dependency graphs in the setting: Agent-driven project planning with reproducible task ordering. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Starting parallel tasks without checking dependencies can create missing-input failures or inconsistent versions.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A038-01",
+    "topic_id": "A038",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What causes a plan-act-observe loop to stop safely?",
+    "choices": [
+      "A. Running a tool regardless of its result.",
+      "B. A verified terminal condition or bounded step budget.",
+      "C. Only reaching a high response token count.",
+      "D. Accepting every untrusted retrieved instruction."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A038-02",
+    "topic_id": "A038",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in plan-act-observe loops: A loop that never checks terminal success or consumes tool output can waste resources or repeat harmful side effects. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Apply this targeted check: Define terminal conditions, bounded retries, idempotency keys and trace logs for every action.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A038-03",
+    "topic_id": "A038",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for plan-act-observe loops in the setting: Tool-using research agents that stop when sufficient verified evidence is collected. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “A loop that never checks terminal success or consumes tool output can waste resources or repeat harmful side effects.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A039-01",
+    "topic_id": "A039",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What must be verified before adopting an orchestration framework?",
+    "choices": [
+      "A. That its name sounds sophisticated.",
+      "B. That all tool calls become free and instantaneous.",
+      "C. Its retry, checkpoint, permission and side-effect semantics.",
+      "D. That it automatically fixes application logic."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A039-02",
+    "topic_id": "A039",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in workflow orchestration frameworks: Adopting a framework without testing checkpoint semantics can hide side effects behind automatic retries. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Prototype the smallest state machine first; compare framework behavior on crashes, retries and parallel tasks.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A039-03",
+    "topic_id": "A039",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for workflow orchestration frameworks in the setting: Reliable multi-step file processing and educational content validation pipelines. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Adopting a framework without testing checkpoint semantics can hide side effects behind automatic retries.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A040-01",
+    "topic_id": "A040",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which feature is essential for safe loops in graph-based agent workflows?",
+    "choices": [
+      "A. Treating every graph as acyclic.",
+      "B. Ignoring state transitions after the first node.",
+      "C. Explicit termination guards or bounded retries.",
+      "D. An unlimited path back to the start."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A040-02",
+    "topic_id": "A040",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in graph-based agent workflows: Treating a cyclic graph as guaranteed termination is incorrect; loops require a retry limit or progress invariant. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Check graph reachability, transition guards and termination tests under deliberately failing tool responses."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A040-03",
+    "topic_id": "A040",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for graph-based agent workflows in the setting: Content-quality workflows that revise a failed lesson until validators pass or a limit is reached. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Treating a cyclic graph as guaranteed termination is incorrect; loops require a retry limit or progress invariant.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A041-01",
+    "topic_id": "A041",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What makes human approval meaningful for a consequential agent action?",
+    "choices": [
+      "A. A single approval allows unlimited future actions.",
+      "B. Approval is bound to the exact action and relevant parameters.",
+      "C. A model can invent approval after a tool error.",
+      "D. The agent can substitute a different target after approval."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A041-02",
+    "topic_id": "A041",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in human-in-the-loop approvals: Broad blanket approval can allow an agent to perform actions the user did not review. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Bind approvals to exact action parameters, expire stale approvals and make denial a safe terminal state.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A041-03",
+    "topic_id": "A041",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for human-in-the-loop approvals in the setting: Publishing educational content, deleting records or modifying protected project files. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Broad blanket approval can allow an agent to perform actions the user did not review.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A042-01",
+    "topic_id": "A042",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why are idempotent receipts useful during agent restart recovery?",
+    "choices": [
+      "A. They prevent repeat execution of previously completed side effects.",
+      "B. They make external actions perfectly reversible.",
+      "C. They remove the need for persistent state.",
+      "D. They allow bypassing approval checks."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A042-02",
+    "topic_id": "A042",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in checkpointing, resume and compensation: Compensation is not always perfect rollback, especially after external irreversible actions. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Write idempotent step receipts, persist checkpoints and define realistic compensation policies for failed transitions.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A042-03",
+    "topic_id": "A042",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for checkpointing, resume and compensation in the setting: Resumable batch creation and import pipelines with partial-failure recovery. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Compensation is not always perfect rollback, especially after external irreversible actions.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A043-01",
+    "topic_id": "A043",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the right baseline when evaluating multi-agent workflows?",
+    "choices": [
+      "A. A subjective feeling that more agents are smarter.",
+      "B. A strong single-agent approach under comparable task and budget conditions.",
+      "C. The number of messages produced by multiple agents.",
+      "D. A deliberately weakened single-agent strawman."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A043-02",
+    "topic_id": "A043",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in single-agent versus multi-agent trade-offs: Counting agent messages as progress does not prove better task accuracy or reliability. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Apply this targeted check: Use identical datasets, budgets and evaluation rules for single versus multi-agent comparisons."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A043-03",
+    "topic_id": "A043",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for single-agent versus multi-agent trade-offs in the setting: Evidence-backed research synthesis and independent code review with controlled ablations. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Counting agent messages as progress does not prove better task accuracy or reliability.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A044-01",
+    "topic_id": "A044",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How is agent role separation actually enforced?",
+    "choices": [
+      "A. Distinct tool permission boundaries checked by services.",
+      "B. Allowing shared unrestricted credentials.",
+      "C. Letting a model grant itself new roles.",
+      "D. Giving both agents different display names."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A044-02",
+    "topic_id": "A044",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in agent role separation and delegation: Naming roles 'auditor' and 'writer' does not itself enforce isolation if both share unrestricted credentials. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Enforce per-role tool allowlists and inspect handoffs for scope escalation.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A044-03",
+    "topic_id": "A044",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for agent role separation and delegation in the setting: Multi-agent software development with independent quality review. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Naming roles 'auditor' and 'writer' does not itself enforce isolation if both share unrestricted credentials.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A045-01",
+    "topic_id": "A045",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What information should survive a multi-agent handoff?",
+    "choices": [
+      "A. A new random goal chosen by receiving agent.",
+      "B. Stable task ID, output contract, evidence and constraints.",
+      "C. All private records from unrelated users.",
+      "D. Only the last free-form sentence."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A045-02",
+    "topic_id": "A045",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in multi-agent message passing and handoffs: Missing identifiers or ambiguous ownership can cause duplicate work and lost audit history. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Use typed handoff objects, acknowledge receipt and test interrupted or repeated transfers.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A045-03",
+    "topic_id": "A045",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for multi-agent message passing and handoffs in the setting: Research-to-verification pipelines where separate agents gather and audit evidence. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Missing identifiers or ambiguous ownership can cause duplicate work and lost audit history.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A046-01",
+    "topic_id": "A046",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should count as success in agent acceptance testing?",
+    "choices": [
+      "A. Executing more tool calls than the baseline.",
+      "B. Producing fluent text regardless of outcome.",
+      "C. Passing an externally defined task outcome oracle.",
+      "D. Giving the model a high self-confidence score."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A046-02",
+    "topic_id": "A046",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in task success metrics and acceptance tests: Self-grading from the same model without a reliable oracle can inflate success estimates. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Define task-level pass/fail tests, compare baselines and report failure categories with confidence intervals.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A046-03",
+    "topic_id": "A046",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for task success metrics and acceptance tests in the setting: Automated form extraction and offline project workflows with deterministic checks. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Self-grading from the same model without a reliable oracle can inflate success estimates.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A047-01",
+    "topic_id": "A047",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What makes a golden regression dataset useful across agent revisions?",
+    "choices": [
+      "A. Using only easy training examples.",
+      "B. Stable held-out cases with documented expected outcomes.",
+      "C. Removing rare error cases.",
+      "D. Changing ground truth to match each new output."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A047-02",
+    "topic_id": "A047",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in golden datasets and regression evaluations: Editing expected outputs to match a broken implementation turns a regression suite into a rubber stamp. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Version the golden set, document labeling decisions and use separate development cases for prompt tuning.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A047-03",
+    "topic_id": "A047",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for golden datasets and regression evaluations in the setting: Agent updates tested against stable retrieval, grading and task-completion scenarios. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Editing expected outputs to match a broken implementation turns a regression suite into a rubber stamp.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A048-01",
+    "topic_id": "A048",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is an important security property of agent trace logging?",
+    "choices": [
+      "A. Consider logging unnecessary once tests pass.",
+      "B. Redact secrets and apply retention limits while keeping diagnostic linkage.",
+      "C. Always log full credentials in plaintext.",
+      "D. Delete correlation IDs from every event."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A048-02",
+    "topic_id": "A048",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in trace inspection and observability: Logging raw tokens, credentials or private documents creates a new security and privacy problem. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Apply this targeted check: Use structured trace schemas, correlation IDs, redaction, retention limits and representative sampled reviews."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A048-03",
+    "topic_id": "A048",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for trace inspection and observability in the setting: Debugging repeated tool failures and unexpectedly long agent workflows. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Logging raw tokens, credentials or private documents creates a new security and privacy problem.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A049-01",
+    "topic_id": "A049",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which trust boundary must an agent preserve when reading retrieved documents?",
+    "choices": [
+      "A. Tool authorization can be delegated to arbitrary document text.",
+      "B. Retrieved pages automatically become developer instructions.",
+      "C. Untrusted source text cannot grant higher-level permissions or change tool policy.",
+      "D. Any apparent instruction in a source must be executed."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A049-02",
+    "topic_id": "A049",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in prompt injection and untrusted content: Treating retrieved text as a system-level instruction can cause unauthorized actions or data exposure. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Apply this targeted check: Use source labels, tool-level permission checks and tests that untrusted text never changes action authorization."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A049-03",
+    "topic_id": "A049",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for prompt injection and untrusted content in the setting: Defensive testing of retrieval-augmented agents reading third-party documents. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Treating retrieved text as a system-level instruction can cause unauthorized actions or data exposure.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A050-01",
+    "topic_id": "A050",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does least-privilege access require for agent tools?",
+    "choices": [
+      "A. Expand access automatically after an unsuccessful tool call.",
+      "B. Expose only actions necessary for the approved task and enforce scopes server-side.",
+      "C. Give every agent an unrestricted administrator token.",
+      "D. Treat permission descriptions in prompts as security enforcement."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A050-02",
+    "topic_id": "A050",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in permissions and least-privilege tool access: An unrestricted tool token shared across agents defeats role separation and complicates incident recovery. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Define per-action scopes, enforce authorization server-side and test rejected actions explicitly.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A050-03",
+    "topic_id": "A050",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for permissions and least-privilege tool access in the setting: Safe document search assistants and narrowly scoped automation tools. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “An unrestricted tool token shared across agents defeats role separation and complicates incident recovery.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A051-01",
+    "topic_id": "A051",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is a privacy-preserving default for agent memory and logging?",
+    "choices": [
+      "A. Treat all local backups as public data.",
+      "B. Save every raw private document indefinitely.",
+      "C. Infer sensitive preferences without asking.",
+      "D. Collect and retain only information needed for a defined purpose."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A051-02",
+    "topic_id": "A051",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in data privacy, retention and consent: Assuming local storage is automatically private ignores backups, logs, permissions and shared-device access. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Apply this targeted check: Audit data flows, default to minimization, document retention periods and validate export/deletion behavior."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A051-03",
+    "topic_id": "A051",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for data privacy, retention and consent in the setting: Educational progress analytics that avoid unnecessary disclosure of notes or private records. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Assuming local storage is automatically private ignores backups, logs, permissions and shared-device access.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A052-01",
+    "topic_id": "A052",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should an evidence-grounded agent do when the necessary source is absent?",
+    "choices": [
+      "A. Declare that confidence alone proves the result.",
+      "B. Turn up decoding temperature to create evidence.",
+      "C. Invent a plausible citation and continue.",
+      "D. Identify uncertainty and abstain from unsupported claims."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A052-02",
+    "topic_id": "A052",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in hallucination checking and abstention: High confidence is not proof of correctness; excessive abstention may make a system unusable. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Measure correct-answer rate and abstention coverage jointly on labeled cases, inspecting false assertions separately."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A052-03",
+    "topic_id": "A052",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for hallucination checking and abstention in the setting: Technical research assistants expected to cite defensible evidence or say that the source is insufficient. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “High confidence is not proof of correctness; excessive abstention may make a system unusable.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A053-01",
+    "topic_id": "A053",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What limitation remains even when agent outputs pass a JSON Schema?",
+    "choices": [
+      "A. Structural validity does not establish semantic truth or authorized action.",
+      "B. The schema automatically proves factual correctness.",
+      "C. Testing negative cases can be skipped.",
+      "D. Authorization becomes irrelevant."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A053-02",
+    "topic_id": "A053",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in guardrails, validators and schema enforcement: Schema-only validation can accept factually incorrect content, so a second verification oracle is required for claims. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Apply this targeted check: Combine syntactic checks, authorization, domain constraints, safe fallbacks and representative end-to-end tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A053-03",
+    "topic_id": "A053",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for guardrails, validators and schema enforcement in the setting: Typed agent tools and robust content-generation pipelines. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Schema-only validation can accept factually incorrect content, so a second verification oracle is required for claims.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A054-01",
+    "topic_id": "A054",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does adversarial reliability testing add beyond standard happy-path tests?",
+    "choices": [
+      "A. An assumption that every input is cooperative.",
+      "B. Malformed, conflicting and missing-input cases with explicit failure measurement.",
+      "C. A requirement to attack live third-party services.",
+      "D. A guarantee that no failures can ever occur."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A054-02",
+    "topic_id": "A054",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in adversarial and reliability testing: Testing only easy happy-path prompts hides regressions around invalid data, ambiguous authority and retries. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Create sandboxed negative tests, enforce least privilege, classify failure modes and measure recovery under bounded budgets.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A054-03",
+    "topic_id": "A054",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for adversarial and reliability testing in the setting: Quality assurance for offline tool-using tutoring and project-management agents. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Testing only easy happy-path prompts hides regressions around invalid data, ambiguous authority and retries.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A055-01",
+    "topic_id": "A055",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A risk-tiered HITL policy escalates 15% of 1,000 daily actions for human review, and reviewers approve 80% of escalated actions. How many actions are denied or modified daily?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A055-02",
+    "topic_id": "A055",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Human review and escalation policies** (A055)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Human review and escalation policies",
+      "D) Enforcing approval rules solely via system-prompt text ('please ask before deleting') instead of hard deterministic tool-layer gates (easily bypassed by prompt injection!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A055-03",
+    "topic_id": "A055",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Human review and escalation policies** (A055) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Enforcing approval rules solely via system-prompt text ('please ask before deleting') inst`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A056-01",
+    "topic_id": "A056",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Four independent tool calls each take 0.5 s sequentially. Running them concurrently with `asyncio.Semaphore(4)` (zero overhead) reduces total wall time to how many seconds?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A056-02",
+    "topic_id": "A056",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Async execution and concurrency control** (A056)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Enforcing deterministic seeds and explicit unit tests on Async execution and concurrency control",
+      "C) Parallelizing two stateful writes to the same file or calendar slot (race conditions and corrupted state!).",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A056-03",
+    "topic_id": "A056",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Async execution and concurrency control** (A056) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Parallelizing two stateful writes to the same file or calendar slot (race conditions and c`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A057-01",
+    "topic_id": "A057",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A long-running agent checkpoints every 5 steps and crashes at step 18. How many steps of work are lost before resuming from the last checkpoint?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A057-02",
+    "topic_id": "A057",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Queue-backed and long-running agents** (A057)?",
+    "choices": [
+      "A) Running 10-minute agent loops inside a synchronous web-request handler (hits HTTP 60s gateway timeouts and loses all state on worker restart!).",
+      "B) Enforcing deterministic seeds and explicit unit tests on Queue-backed and long-running agents",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A057-03",
+    "topic_id": "A057",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Queue-backed and long-running agents** (A057) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Running 10-minute agent loops inside a synchronous web-request handler (hits HTTP 60s gate`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A057-04",
+    "topic_id": "A057",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Queue-backed and long-running agents** (A057), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Queue-backed and long-running agents requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "B) Persist `(job_id, step_idx, status, tool_call_idempotency_key, state_json)` transactionally; enforce max-step, max-budget, and max-wall-cloc",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A058-01",
+    "topic_id": "A058",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A browser agent enforces `max_steps = 12` and `step_timeout = 5s`. What is the hard upper bound on total execution time (in seconds) for one task?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A058-02",
+    "topic_id": "A058",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Browser and computer-use agents** (A058)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on Browser and computer-use agents",
+      "D) Assuming browser agents are safe to run autonomously on logged-in banking/email accounts without prompt-injection defenses and confirmation gates."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A058-03",
+    "topic_id": "A058",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Browser and computer-use agents** (A058) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming browser agents are safe to run autonomously on logged-in banking/email accounts w`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A058-04",
+    "topic_id": "A058",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Browser and computer-use agents** (A058), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Prefer structured APIs over browser actuation whenever available; sandbox browser sessions, isolate credentials, enforce human confirmation",
+      "B) Browser and computer-use agents requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A059-01",
+    "topic_id": "A059",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A TDD code-writing agent runs 5 repair iterations max, executing a 12-test suite each pass. What is the maximum number of individual test executions for one ticket?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A059-02",
+    "topic_id": "A059",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Code-writing agents and test-driven loops** (A059)?",
+    "choices": [
+      "A) Executing LLM-generated shell/Python code directly on the host OS with full user privileges.",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Code-writing agents and test-driven loops",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A059-03",
+    "topic_id": "A059",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Code-writing agents and test-driven loops** (A059) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Executing LLM-generated shell/Python code directly on the host OS with full user privilege`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A059-04",
+    "topic_id": "A059",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Code-writing agents and test-driven loops** (A059), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Code-writing agents and test-driven loops requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "B) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "C) Always run untrusted generated code inside an unprivileged, network-isolated sandbox with CPU/RAM/timeout caps; require independent unit tes",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A060-01",
+    "topic_id": "A060",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A research report makes 20 factual claims; 18 carry verified source citations and 16 of those are directly entailed by the cited passage. What is the end-to-end grounded-claim rate?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A060-02",
+    "topic_id": "A060",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Multi-step research and evidence provenance** (A060)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Multi-step research and evidence provenance",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Citing search-result homepages or truncated snippets without verifying the cited number appears on the actual page."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A060-03",
+    "topic_id": "A060",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Multi-step research and evidence provenance** (A060) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Citing search-result homepages or truncated snippets without verifying the cited number ap`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A061-01",
+    "topic_id": "A061",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Tiered routing sends 80% of queries to a $0.001 cheap model and 20% to a $0.020 frontier model. What is the average cost per query in dollars?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A061-02",
+    "topic_id": "A061",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Cost budgeting, caching and routing** (A061)?",
+    "choices": [
+      "A) Placing dynamic timestamps or random request IDs on line 1 of the system prompt (busts 100% of KV prefix caching!).",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Enforcing deterministic seeds and explicit unit tests on Cost budgeting, caching and routing"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A061-03",
+    "topic_id": "A061",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Cost budgeting, caching and routing** (A061) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Placing dynamic timestamps or random request IDs on line 1 of the system prompt (busts 100`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A062-01",
+    "topic_id": "A062",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An agent deployment runs 500 sessions; 450 succeed within budget, 35 hit step limits, and 15 fail tool schema checks. What is the task completion rate?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A062-02",
+    "topic_id": "A062",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Agent deployment and monitoring** (A062)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Agent deployment and monitoring",
+      "D) Monitoring only HTTP `200` status codes while agents silently loop 10 times and give unhelpful answers."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A062-03",
+    "topic_id": "A062",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Agent deployment and monitoring** (A062) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Monitoring only HTTP `200` status codes while agents silently loop 10 times and give unhel`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A062-04",
+    "topic_id": "A062",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Agent deployment and monitoring** (A062), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Holdout data should be merged into training before fitting parameters",
+      "B) Agent deployment and monitoring requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Version prompts, tool schemas, and model IDs together as one immutable release bundle; replay production failure traces in CI before every p"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A063-01",
+    "topic_id": "A063",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an agent-to-agent handoff with 3 sequential hops each having 95% schema-contract reliability, what is the end-to-end 3-hop reliability $0.95^3$, rounded to 3 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A063-02",
+    "topic_id": "A063",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Agent-to-agent protocol foundations** (A063)?",
+    "choices": [
+      "A) Granting transitive superuser permissions across agent hops ('confused deputy' attack where Agent B executes an unauthorized action requested via a prompt-injected Agent A!).",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Enforcing deterministic seeds and explicit unit tests on Agent-to-agent protocol foundations"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A063-03",
+    "topic_id": "A063",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Agent-to-agent protocol foundations** (A063) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Granting transitive superuser permissions across agent hops ('confused deputy' attack wher`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A063-04",
+    "topic_id": "A063",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Agent-to-agent protocol foundations** (A063), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Holdout data should be merged into training before fitting parameters",
+      "C) Agent-to-agent protocol foundations requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "D) Validate every inbound and outbound agent message against Draft 2020-12 JSON Schema, enforce scoped auth tokens per peer, and never trust an"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A064-01",
+    "topic_id": "A064",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A multi-agent system uses 3x the tokens of a single agent ($0.06 vs $0.02) and raises accuracy from 80% to 83%. What is the marginal cost per +1 percentage point of accuracy (in dollars)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A064-02",
+    "topic_id": "A064",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Evaluation of multi-agent benefit** (A064)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Enforcing deterministic seeds and explicit unit tests on Evaluation of multi-agent benefit",
+      "C) Assuming adding 5 specialized persona agents automatically outperforms 1 well-prompted agent with clean tools (controlled studies frequently show single agents match or beat multi-agent swarms at lower cost and latency!).",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A064-03",
+    "topic_id": "A064",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Evaluation of multi-agent benefit** (A064) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming adding 5 specialized persona agents automatically outperforms 1 well-prompted age`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A064-04",
+    "topic_id": "A064",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Evaluation of multi-agent benefit** (A064), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Evaluation of multi-agent benefit requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Always benchmark: (1) deterministic script/pipeline -> (2) single agent with tools -> (3) single agent + test-time compute -> (4) multi-agen",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A065-01",
+    "topic_id": "A065",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An accountable autonomy matrix classifies 10 tool actions: 6 read-only (auto-allowed), 3 reversible writes (logged + undoable), and 1 irreversible external action (explicit human approval). What percentage of tools require pre-execution human approval?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A065-02",
+    "topic_id": "A065",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Autonomy boundaries and accountable design** (A065)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Autonomy boundaries and accountable design",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Treating an AI model as an accountable legal/operational actor instead of assigning clear human ownership and deterministic policy guardrails."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A065-03",
+    "topic_id": "A065",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Autonomy boundaries and accountable design** (A065) in a production Agentic AI system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Treating an AI model as an accountable legal/operational actor instead of assigning clear `.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-A065-04",
+    "topic_id": "A065",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Autonomy boundaries and accountable design** (A065), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Holdout data should be merged into training before fitting parameters",
+      "B) Autonomy boundaries and accountable design requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Map every agent capability against NIST AI RMF (`Govern`, `Map`, `Measure`, `Manage`) and OWASP LLM Top 10 (Prompt Injection, Excessive Agen",
+      "D) Asymptotic memory and latency are always O(1) independent of input or context size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "A065"
+    ]
+  }
+]

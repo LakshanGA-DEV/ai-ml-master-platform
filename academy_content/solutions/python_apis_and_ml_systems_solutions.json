@@ -1,0 +1,3212 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E001-01",
+    "topic_id": "E001",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "0.1 and 0.2 are repeating fractions in base 2, so `0.1 + 0.2` evaluates to `0.30000000000000004`. Always compare floats with `math.isclose` or `np.isclose`.",
+    "common_mistakes": [
+      "Using exact `==` on floating-point loss or probability assertions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E001-02",
+    "topic_id": "E001",
+    "grading_mode": "objective_auto",
+    "correct_answer": -5,
+    "numeric_tolerance": 0.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python's floor division `//` rounds toward negative infinity: -9 / 2 = -4.5, and floor(-4.5) = -5 (unlike C/Java truncation toward zero which gives -4).",
+    "common_mistakes": [
+      "Assuming `//` truncates toward zero and answering -4."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E001-03",
+    "topic_id": "E001",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because `issubclass(bool, int)` is True in Python, `isinstance(val, int) and not isinstance(val, bool)` is required for strict integer schema checks.",
+    "common_mistakes": [
+      "Forgetting that `bool` inherits from `int` when writing JSON validators."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E002-01",
+    "topic_id": "E002",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`b = a` copies the reference, not the list. Both `a` and `b` point to the exact same list object, so mutating `b` mutates `a`.",
+    "common_mistakes": [
+      "Assuming assignment copies mutable containers in Python."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E002-02",
+    "topic_id": "E002",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Plain `zip()` silently stops at the shortest iterable, masking length-mismatch bugs in evaluation scripts. Python 3.10+ `strict=True` raises `ValueError` immediately.",
+    "common_mistakes": [
+      "Trusting plain `zip()` to verify equal array lengths."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E002-03",
+    "topic_id": "E002",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A hard `max_steps` variant guarantees termination in finite time even when convergence criteria or external tool states fail to stabilize.",
+    "common_mistakes": [
+      "Relying solely on `while loss > tol:` or `while not done:` without a step cap."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E003-01",
+    "topic_id": "E003",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Default argument values are evaluated ONCE when `def` executes, not per call. Both calls mutate the same default list, returning `[1, 2]`. Fix with `buf=None`.",
+    "common_mistakes": [
+      "Assuming `buf=[]` creates a fresh empty list on every function call."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E003-02",
+    "topic_id": "E003",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit Generator instances isolate randomness per component so tests and CV splits stay deterministic regardless of call order elsewhere in the program.",
+    "common_mistakes": [
+      "Calling `np.random.seed()` globally and wondering why adding a log statement changes CV folds."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E003-03",
+    "topic_id": "E003",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Keyword-only parameters after `*` make accidental swaps like `fit_model(X, y, 0.01, 10.0)` impossible, improving API safety for numeric hyperparameters.",
+    "common_mistakes": [
+      "Passing 5 numeric hyperparameters positionally where swapping two compiles and runs silently."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E004-01",
+    "topic_id": "E004",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`set` and `frozenset` use hash tables with O(1) average membership testing, turning 10^9 linear comparisons into 10^5 hash lookups.",
+    "common_mistakes": [
+      "Leaving ID collections as lists during repeated membership checks."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E004-02",
+    "topic_id": "E004",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Hash-table keys must have stable hashes over their lifetime. Immutable tuples of hashable elements (`(1, 2)`) are valid dict keys.",
+    "common_mistakes": [
+      "Trying to memoize functions keyed on mutable lists or dicts."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E004-03",
+    "topic_id": "E004",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`frozenset` prevents accidental `.remove()` or `.clear()` mutation of security/leakage contracts while supporting fast O(1) lookups and set intersections.",
+    "common_mistakes": [
+      "Storing global constants in mutable lists or sets."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E005-01",
+    "topic_id": "E005",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Generators are single-pass lazy iterators. Once `a = list(g)` consumes all items, `g` is exhausted and `b` is `[]`.",
+    "common_mistakes": [
+      "Passing a generator into two sequential functions expecting both to see all items."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E005-02",
+    "topic_id": "E005",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Loading 5 GB of JSON into Python dicts can expand to 15\u201325 GB of RAM (OOM crash); a generator yields one parsed dict at a time in O(1) memory.",
+    "common_mistakes": [
+      "Materializing huge datasets into Python lists before filtering or batching."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E005-03",
+    "topic_id": "E005",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4,
+    "numeric_tolerance": 0.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Slices are [0:32], [32:64], [64:96], [96:100] -> ceil(100 / 32) = 4 batches (sizes 32, 32, 32, 4).",
+    "common_mistakes": [
+      "Using floor division 100 // 32 = 3 and silently dropping the last 4 samples."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E006-01",
+    "topic_id": "E006",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python executes all top-level statements on first import. Always guard CLI/script execution under `if __name__ == '__main__':`.",
+    "common_mistakes": [
+      "Forgetting `if __name__ == '__main__':` in executable ML scripts."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E006-02",
+    "topic_id": "E006",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Extracting shared contracts/constants into a leaf module (`config.py`) restores an acyclic dependency graph without fragile hacks.",
+    "common_mistakes": [
+      "Hiding circular imports inside function bodies everywhere instead of fixing module layering."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E006-03",
+    "topic_id": "E006",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Prevents accidental imports from the working directory shadowing installed packages, enforces explicit package boundaries, and ensures tests verify the real packaged import paths.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Explains import-shadowing prevention when running tests from the repo root.",
+      "Notes clear separation between package source (`src/`), tests (`tests/`), data (`data/`), and docs (`docs/`)."
+    ],
+    "step_by_step_solution": "With `src/<pkg>/`, Python will not accidentally import un-packaged root scripts when running tests, ensuring identical import behavior on developer laptops and CI environments.",
+    "common_mistakes": [
+      "Assuming `sys.path.append('../..')` hacks are a clean substitute for package structure."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E007-01",
+    "topic_id": "E007",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Context managers guarantee deterministic `__exit__` cleanup on exceptions, and explicit UTF-8 ensures cross-platform consistency across macOS, Linux, and Windows.",
+    "common_mistakes": [
+      "Omitting `encoding='utf-8'` and breaking when non-ASCII math symbols appear on Windows."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E007-02",
+    "topic_id": "E007",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`parents=True` creates missing parent folders and `exist_ok=True` makes directory creation idempotent.",
+    "common_mistakes": [
+      "Using `os.mkdir`, which fails both if parents are missing and if the folder already exists."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E007-03",
+    "topic_id": "E007",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Direct truncation + write leaves a corrupted file if power fails or an exception occurs halfway; atomic temp-file replacement ensures readers see either the old valid file or the new valid file.",
+    "common_mistakes": [
+      "Overwriting critical state files (manifests, checkpoints, configs) in-place."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E008-01",
+    "topic_id": "E008",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`assert` is for internal developer invariants and tests; external inputs and security/leakage contracts must raise explicit `ValueError` or custom exceptions that always execute.",
+    "common_mistakes": [
+      "Using `assert` to enforce production API or schema contracts."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E008-02",
+    "topic_id": "E008",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Swallowing all exceptions hides typos, missing columns, and NaN bugs behind a silent fallback number. Catch only specific expected exceptions (e.g., single-class `ValueError`) and log explicitly.",
+    "common_mistakes": [
+      "Hiding pipeline crashes with bare `except:` blocks."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E008-03",
+    "topic_id": "E008",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit exception chaining (`from exc`) keeps full root-cause diagnostics for debugging while letting callers catch clean domain exceptions.",
+    "common_mistakes": [
+      "Discarding original root-cause exceptions when wrapping errors."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E009-01",
+    "topic_id": "E009",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`frozen=True` prevents accidental mid-experiment mutation of hyperparameters and makes dataclasses hashable.",
+    "common_mistakes": [
+      "Assuming `frozen=True` is just a documentation hint."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E009-02",
+    "topic_id": "E009",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`field(default_factory=list)` invokes `list()` per instance so every `Project` gets its own independent list.",
+    "common_mistakes": [
+      "Trying to share a mutable default list across dataclass instances."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E009-03",
+    "topic_id": "E009",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Composition enforces clean 'has-a' boundaries, avoids diamond inheritance collisions, and lets you clone a fitted base model with different post-hoc calibrators.",
+    "common_mistakes": [
+      "Using inheritance when a class 'has-a' component rather than 'is-a' subtype."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E010-01",
+    "topic_id": "E010",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python type hints are checked statically by external tools (`mypy`/`pyright`), not enforced automatically by the interpreter at runtime.",
+    "common_mistakes": [
+      "Believing type annotations automatically validate untrusted JSON/CSV inputs at runtime."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E010-02",
+    "topic_id": "E010",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Magic sentinel numbers like `-1.0` or `999` silently poison averages and ranking scores; `float | None` makes absence explicit to both humans and static type checkers.",
+    "common_mistakes": [
+      "Using magic numbers like -1 or 0 to encode missing values."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E010-03",
+    "topic_id": "E010",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`typing.Literal[...]` lets static checkers immediately flag typos like `'known_redi'` before tests even run.",
+    "common_mistakes": [
+      "Using plain `str` for closed state machines where typos cause silent branch misses."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E011-01",
+    "topic_id": "E011",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Virtual environments isolate site-packages per project, preventing version conflicts and making `pip` installs reproducible.",
+    "common_mistakes": [
+      "Installing all ML libraries into the global system Python."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E011-02",
+    "topic_id": "E011",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Pre-downloaded wheels + SHA-256 checksums guarantee offline reproducibility and verify that no wheel was corrupted or tampered with.",
+    "common_mistakes": [
+      "Assuming `pip install` from PyPI will always install identical wheels years later."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E011-03",
+    "topic_id": "E011",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Committing `.venv/` bloats repos with platform-specific binaries (macOS arm64 vs Linux x86_64) that break on other machines.",
+    "common_mistakes": [
+      "Checking `.venv/` into version control."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E012-01",
+    "topic_id": "E012",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python's `sqlite3.Connection.__exit__` manages transactions (commit/rollback), NOT connection closing \u2014 that's why this platform writes `with closing(connect(path)) as c, c:`.",
+    "common_mistakes": [
+      "Assuming `with sqlite3.connect(...)` closes the file descriptor on exit."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E012-02",
+    "topic_id": "E012",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "When an exception occurs in the `with` body, Python throws it into `yield`; without `try/finally`, execution aborts before reaching `release_lock()`, leaking the lock.",
+    "common_mistakes": [
+      "Omitting `try/finally` around `yield` in `@contextmanager` functions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E012-03",
+    "topic_id": "E012",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`__next__()` raises `StopIteration`, which `for` loops catch cleanly to terminate iteration.",
+    "common_mistakes": [
+      "Returning `None` to stop an iterator (which causes an infinite loop yielding `None`!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E013-01",
+    "topic_id": "E013",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`asyncio` overlaps I/O wait times cooperatively on one thread; it does not parallelize CPU-bound work across multiple cores.",
+    "common_mistakes": [
+      "Wrapping CPU-bound ML training in `async def` expecting parallel speedup."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E013-02",
+    "topic_id": "E013",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.9,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Concurrent wall-clock time is dominated by the slowest call: max(0.4, 0.9, 0.3, 0.6) = 0.9s (vs. 2.2s sequentially).",
+    "common_mistakes": [
+      "Summing all latencies (2.2s) instead of taking the maximum."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E013-03",
+    "topic_id": "E013",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Blocking calls never yield control back to the event loop; always use `await asyncio.sleep(...)` or `await asyncio.to_thread(...)` for blocking operations.",
+    "common_mistakes": [
+      "Calling synchronous `requests.get()` or `time.sleep()` inside an async server."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-01",
+    "topic_id": "E014",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Aligning trailing dimensions right-to-left: (5, 5) -> 5; (1, 4) -> 4; (8, 1) -> 8. Result shape is (8, 4, 5).",
+    "common_mistakes": [
+      "Assuming dimensions must match identically without checking size-1 expansion rules."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-02",
+    "topic_id": "E014",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "X.mean(axis=1) produces 1D shape (3,) = [2, 20, 200]. Subtracting (3,) from (3, 3) broadcasts along axis 0 (subtracting 2 from col 0, 20 from col 1, 200 from col 2) instead of subtracting each row's mean! Using X.mean(axis=1, keepdims=True) gives shape (3, 1), broadcasting properly across columns.",
+    "common_mistakes": [
+      "Testing only on square matrices where the shape mismatch does not raise a ValueError, hiding a silent math bug."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-03",
+    "topic_id": "E014",
+    "grading_mode": "objective_auto",
+    "correct_answer": 500.6931,
+    "numeric_tolerance": 0.0005,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "m = max(z) = 500.0. log-sum-exp = 500.0 + ln(exp(0) + exp(0)) = 500.0 + ln(2) = 500.693147 -> 500.6931.",
+    "common_mistakes": [
+      "Attempting exp(500) directly without max-shifting (or forgetting to add m back after taking log)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-04",
+    "topic_id": "E014",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Basic slicing returns a shared-memory view; in-place -= mutates X; copy explicitly and fit scaler on train only.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Explains that NumPy basic slicing returns a view sharing X's underlying buffer.",
+      "Shows that in-place -= mutates the parent array X.",
+      "Recommends explicit .copy() or out-of-place arithmetic and fitting normalization statistics strictly on training folds."
+    ],
+    "step_by_step_solution": "In NumPy, X[:, :10] creates a view, not a copy. Executing sub -= ... modifies X's buffer directly, corrupting downstream consumers. Fix by copying before mutation (sub = X[:, :10].copy()) or using out-of-place expressions inside a fit-on-train-only transformer.",
+    "common_mistakes": [
+      "Assuming all slicing creates copies as Python lists do."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E015-01",
+    "topic_id": "E015",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Including the current row's outcome in a 'prior' feature leaks the target directly into the feature matrix. Always shift by 1 (and block same-timestamp ties).",
+    "common_mistakes": [
+      "Using `.cumsum()` or `.expanding().mean()` without `.shift(1)`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E015-02",
+    "topic_id": "E015",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Deterministic sorting prevents subtle cross-platform tie-order shifts in chronological splits and rolling computations.",
+    "common_mistakes": [
+      "Sorting only by timestamp without a unique tie-breaker."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E015-03",
+    "topic_id": "E015",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Vectorized column arithmetic (`df['a'] - df['b']`) executes in C/NumPy over contiguous arrays without per-row Python Series allocation.",
+    "common_mistakes": [
+      "Writing row-by-row `iterrows()` loops for simple arithmetic."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-01",
+    "topic_id": "E016",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "As n -> inf, n^2 dominates n log n and constants, and constant coefficient 4 is dropped -> O(n^2).",
+    "common_mistakes": [
+      "Keeping lower-order terms or constant factors inside Big-O."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-02",
+    "topic_id": "E016",
+    "grading_mode": "objective_auto",
+    "correct_answer": 50.0,
+    "numeric_tolerance": 0.1,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Increasing n by 10x increases O(n^2) work by 10^2 = 100x: 0.5s * 100 = 50.0 seconds.",
+    "common_mistakes": [
+      "Scaling linearly by 10x (5.0s) instead of quadratically by 100x."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-03",
+    "topic_id": "E016",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Q (T, d) @ K^T (d, T) costs O(T^2 d) and produces a (T, T) attention matrix; multiplying (T, T) @ V (T, d) also costs O(T^2 d) -> O(T^2 d) total.",
+    "common_mistakes": [
+      "Thinking attention is O(T * d) linear in sequence length."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-04",
+    "topic_id": "E016",
+    "grading_mode": "objective_auto",
+    "correct_answer": 200.0,
+    "numeric_tolerance": 0.1,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "5000 * 5000 * 8 bytes = 25,000,000 * 8 = 200,000,000 bytes = 200.0 MB.",
+    "common_mistakes": [
+      "Forgetting to multiply by 8 bytes per float64 and answering 25 MB."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E017-01",
+    "topic_id": "E017",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Using `list.pop(0)` degrades O(V + E) BFS into O(V^2 + E) on large graphs; `deque` uses a doubly linked block array for O(1) operations at both ends.",
+    "common_mistakes": [
+      "Using plain Python lists as FIFO queues."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E017-02",
+    "topic_id": "E017",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A bounded `deque(maxlen=k)` automatically discards the oldest element from the left whenever a new item is appended at capacity \u2014 ideal for sliding-window monitoring.",
+    "common_mistakes": [
+      "Manually slicing `buf = buf[-5:]` on every append, which copies the list every time."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E017-03",
+    "topic_id": "E017",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Iterative DFS with an explicit Python list stack avoids call-stack overflow and runs faster without function-call frame overhead.",
+    "common_mistakes": [
+      "Using `sys.setrecursionlimit(100000)` which can segfault the C stack instead of writing iterative DFS."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E018-01",
+    "topic_id": "E018",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Per-process hash randomization protects against hash-flooding attacks, making built-in `hash()` unsuitable for persistent hashing or deterministic bucketing.",
+    "common_mistakes": [
+      "Using `hash(user_id) % 5` for train/test splits and leaking users across restarts!"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E018-02",
+    "topic_id": "E018",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Deleting keys while iterating invalidates the hash-table iterator; building a new dict comprehension is both safe and idiomatic.",
+    "common_mistakes": [
+      "Trying to delete keys in place during `for k in d:`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E018-03",
+    "topic_id": "E018",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Hash-table lookup jumps straight to the postings list in O(1) average time, examining only documents that actually contain the token.",
+    "common_mistakes": [
+      "Scanning every document linearly for every query token."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E019-01",
+    "topic_id": "E019",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Negating the numeric score turns Python's min-heap into a max-heap on score while naturally breaking equal-score ties by ascending `topic_id`.",
+    "common_mistakes": [
+      "Trying to pass `reverse=True` to `heapq` (unsupported) or pushing uncomparable dicts as second tuple elements."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E019-02",
+    "topic_id": "E019",
+    "grading_mode": "objective_auto",
+    "correct_answer": 7,
+    "numeric_tolerance": 0.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "In a 0-indexed heap array, left child = `2*i + 1` = `2(3) + 1 = 7` (and right child = `2*i + 2 = 8`).",
+    "common_mistakes": [
+      "Using 1-indexed formula `2*i = 6` on a 0-indexed Python list."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E019-03",
+    "topic_id": "E019",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Maintaining a size-k heap takes O(log k) per candidate across N items -> O(N log k) time and only O(k) extra memory.",
+    "common_mistakes": [
+      "Sorting all 1,000,000 objects when only the top 10 are needed."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-01",
+    "topic_id": "E020",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "BFS expands nodes strictly in increasing order of hop distance from the source, guaranteeing shortest unweighted paths.",
+    "common_mistakes": [
+      "Using DFS and assuming the first path found is the shortest."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-02",
+    "topic_id": "E020",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Every acyclic directed graph has at least one 0-in-degree node in any non-empty subgraph; getting stuck with `visited < |V|` is an exact mathematical proof of a cycle.",
+    "common_mistakes": [
+      "Ignoring `visited < |V|` and returning a truncated topological order."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-03",
+    "topic_id": "E020",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "In a DAG with fan-out (e.g., residual skip connections), node `u` must receive `+=` gradient contributions from ALL children before multiplying by its own local derivative.",
+    "common_mistakes": [
+      "Propagating gradients backward immediately on first visit instead of waiting for all children in reverse topological order."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-04",
+    "topic_id": "E020",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Marking `visited.add(v)` immediately upon enqueuing guarantees every node enters the queue at most once (strict O(V) queue size).",
+    "common_mistakes": [
+      "Delaying `visited.add()` until after `popleft()`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E021-01",
+    "topic_id": "E021",
+    "grading_mode": "objective_auto",
+    "correct_answer": 10,
+    "numeric_tolerance": 1.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Each comparison halves the search space: log_2(1024) = 10 steps (10\u201311 comparisons depending on loop termination).",
+    "common_mistakes": [
+      "Answering 512 (linear search average) instead of log_2(1024) = 10."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E021-02",
+    "topic_id": "E021",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Pre-binning once via binary search (`searchsorted`) eliminates millions of repeated threshold comparisons during tree construction.",
+    "common_mistakes": [
+      "Running `searchsorted` on unsorted `edges`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E021-03",
+    "topic_id": "E021",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Unstable sorts can permute equal-score items arbitrarily across platforms; stable sort + explicit secondary keys guarantee bit-for-bit reproducibility.",
+    "common_mistakes": [
+      "Assuming `np.argsort(x)` without `kind='mergesort'` is stable."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E022-01",
+    "topic_id": "E022",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Optimal substructure lets optimal solutions combine subproblem optima; overlapping subproblems make caching/tabulation turn exponential recursion into polynomial time.",
+    "common_mistakes": [
+      "Confusing DP with divide-and-conquer (like mergesort, whose subproblems do NOT overlap)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E022-02",
+    "topic_id": "E022",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Iterating backward ensures `dp[b - w]` still holds the previous row `dp[i-1][b - w]`, guaranteeing each topic is chosen at most once.",
+    "common_mistakes": [
+      "Iterating forward in 1D 0/1 knapsack DP."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E022-03",
+    "topic_id": "E022",
+    "grading_mode": "objective_auto",
+    "correct_answer": 140,
+    "numeric_tolerance": 0.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Packing `(20m, 50) + (40m, 90) = 60m` achieves `50 + 90 = 140`, beating the single-item greedy pick `(55m, 120)`.",
+    "common_mistakes": [
+      "Picking the highest single-item score (120) greedily instead of combining 20m + 40m."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E023-01",
+    "topic_id": "E023",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "When items are divisible, taking the highest value-per-unit-weight continuously satisfies the greedy-choice exchange property; discrete 0/1 knapsack does not.",
+    "common_mistakes": [
+      "Assuming greedy by value/weight ratio is optimal for discrete 0/1 knapsack."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E023-02",
+    "topic_id": "E023",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Greedy splitting trades theoretical single-tree global optimality for fast polynomial-time training, which ensembles (RF/GBDT) further strengthen.",
+    "common_mistakes": [
+      "Thinking a fitted CART tree is the globally optimal partition of feature space."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E023-03",
+    "topic_id": "E023",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Token-by-token argmax ignores downstream sequence probabilities; beam search keeps the top-k candidate prefixes to mitigate local greedy traps.",
+    "common_mistakes": [
+      "Assuming greedy decoding always maximizes sequence likelihood P(y_1, ..., y_T | x)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E024-01",
+    "topic_id": "E024",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Structural typing (`Protocol`) decouples consumers (like evaluation harnesses) from concrete class hierarchies, making fakes/mocks and third-party adapters effortless.",
+    "common_mistakes": [
+      "Confusing structural `Protocol` with runtime validation."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E024-02",
+    "topic_id": "E024",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Clean separation of HTTP transport (`server.py`) from domain services (`academy_service.py`) makes code reusable from both CLI and web server and vastly easier to test.",
+    "common_mistakes": [
+      "Coupling business logic directly to Flask's global `request` context."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E024-03",
+    "topic_id": "E024",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Any Calibrator implementation must return finite probabilities strictly within [0, 1] of identical shape to input probs; returning raw logits or NaNs violates LSP and breaks ZPD scoring.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "States LSP: any Calibrator implementation (Platt, Isotonic, Identity) must be safely substitutable without altering caller expectations.",
+      "Specifies concrete contract: output array has identical shape to input, finite float values in [0, 1], monotonic non-decreasing.",
+      "Gives a realistic violation (e.g., returning unconstrained logits or NaN on out-of-range inputs) and shows how it breaks downstream ZPD/Brier computation."
+    ],
+    "step_by_step_solution": "If `PlattCalibrator.transform()` returns probabilities in (0, 1) while a buggy custom calibrator returns raw log-odds in (-inf, +inf) or clips to NaN, substituting it into `TabularModelPipeline` silently corrupts Brier scores and ZPD challenge kernels.",
+    "common_mistakes": [
+      "Focusing only on method names without specifying value-range postconditions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E025-01",
+    "topic_id": "E025",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The GIL serializes pure-Python bytecode execution across threads in one process (though I/O waits and C/BLAS calls release the GIL).",
+    "common_mistakes": [
+      "Using `ThreadPoolExecutor` for pure-Python CPU math and wondering why it runs slower than single-threaded code."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E025-02",
+    "topic_id": "E025",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.909,
+    "numeric_tolerance": 0.005,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "S(8) = 1 / (0.25 + 0.75 / 8) = 1 / (0.25 + 0.09375) = 1 / 0.34375 = 2.90909 -> 2.909x (and even infinite cores can never exceed 1 / 0.25 = 4x!).",
+    "common_mistakes": [
+      "Multiplying 8 * 0.75 = 6.0x instead of applying Amdahl's harmonic formula."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E025-03",
+    "topic_id": "E025",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Capping BLAS threads in background workers keeps the laptop responsive and prevents thread contention when multiple workers or CV folds run concurrently.",
+    "common_mistakes": [
+      "Letting every parallel worker spawn 8\u201316 BLAS threads simultaneously (thread oversubscription)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E026-01",
+    "topic_id": "E026",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Columnar layout lets Parquet skip the 195 unused columns completely and avoid text-to-float parsing overhead.",
+    "common_mistakes": [
+      "Assuming CSV and Parquet read the same amount of bytes when selecting a subset of columns."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E026-02",
+    "topic_id": "E026",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit string dtypes preserve leading zeros at parse time, and `keep_default_na=False` prevents `'NA'` from being interpreted as missing.",
+    "common_mistakes": [
+      "Calling `.astype(str)` after `read_csv` has already stripped leading zeros."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E026-03",
+    "topic_id": "E026",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Each line in JSONL is a self-contained JSON document, enabling append-only logging, parallel line splitting, and constant-memory streaming.",
+    "common_mistakes": [
+      "Writing giant single-array JSON logs that crash parsers with Out-Of-Memory errors."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E027-01",
+    "topic_id": "E027",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Declarative schemas catch subtle type, enum, range, and nested-field defects automatically and serve as versioned documentation.",
+    "common_mistakes": [
+      "Checking only required top-level keys and missing nested type or range violations."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E027-02",
+    "topic_id": "E027",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`errors='coerce'` hides upstream format breaks by turning invalid strings into `NaN`; strict schema validation or null-spike alerts fail fast instead.",
+    "common_mistakes": [
+      "Using `errors='coerce'` without checking or alerting on newly coerced NaN counts."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E027-03",
+    "topic_id": "E027",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit semantic schema versioning enables safe evolution and clear failure messages when producers and consumers drift out of sync.",
+    "common_mistakes": [
+      "Evolving payload formats in place without versioning."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E028-01",
+    "topic_id": "E028",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For legacy compatibility, SQLite requires `PRAGMA foreign_keys = ON` per connection to enforce `REFERENCES` integrity.",
+    "common_mistakes": [
+      "Defining `REFERENCES` in `CREATE TABLE` and assuming SQLite enforces it automatically."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E028-02",
+    "topic_id": "E028",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Composite versioned foreign keys keep historical learning records tied accurately to the exact content version seen at attempt time.",
+    "common_mistakes": [
+      "Overwriting questions in place and corrupting historical attempt interpretation."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E028-03",
+    "topic_id": "E028",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Third Normal Form (3NF) eliminates redundant entity copies so each fact lives in one authoritative place.",
+    "common_mistakes": [
+      "Confusing analytical denormalization (read-only feature tables) with transactional OLTP normalization."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E029-01",
+    "topic_id": "E029",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Under SQL three-valued logic, `NULL != 'pro'` evaluates to `UNKNOWN`, not `TRUE`; write `WHERE tier IS NULL OR tier != 'pro'` to include NULLs.",
+    "common_mistakes": [
+      "Assuming `!= 'pro'` returns `NULL` rows."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E029-02",
+    "topic_id": "E029",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Interpolating untrusted input into SQL strings lets attackers inject arbitrary SQL syntax; bound parameters treat input strictly as literal values.",
+    "common_mistakes": [
+      "Thinking simple `.replace(\"'\", \"\")` is a safe substitute for parameterized queries."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E029-03",
+    "topic_id": "E029",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Understanding logical execution order explains why `WHERE` filters raw rows before aggregation, `HAVING` filters groups, and `LIMIT` slices only after `ORDER BY`.",
+    "common_mistakes": [
+      "Trying to filter on a `SELECT` aggregate alias inside `WHERE` instead of `HAVING`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E030-01",
+    "topic_id": "E030",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Unmatched left rows have `o.status IS NULL`, which fails `WHERE o.status = 'paid'`; placing `AND o.status = 'paid'` in the `ON` clause preserves unmatched users.",
+    "common_mistakes": [
+      "Putting right-table filter conditions in `WHERE` on a `LEFT JOIN`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E030-02",
+    "topic_id": "E030",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`1 PRECEDING` strictly excludes the current row and all future rows, guaranteeing causal point-in-time feature extraction.",
+    "common_mistakes": [
+      "Using `AND CURRENT ROW` or omitting the frame clause (which defaults to including the current row or entire partition!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E030-03",
+    "topic_id": "E030",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A 1-to-4 join produces $1 \\times 4 = 4$ rows (join fan-out!), which silently quadruples sums unless Table B is pre-aggregated to 1 row per key first.",
+    "common_mistakes": [
+      "Assuming `LEFT JOIN` can never increase row count beyond `len(A)`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E031-01",
+    "topic_id": "E031",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Putting the equality column `account_id` first narrows the B-tree directly to that account's contiguous sorted date range for an immediate range scan.",
+    "common_mistakes": [
+      "Putting the range column `event_date` before the equality column `account_id`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E031-02",
+    "topic_id": "E031",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "B-tree entries are sorted lexicographically by `a`, then `b`, then `c`, so seeks require a leading prefix starting at `a`.",
+    "common_mistakes": [
+      "Assuming a `(a, b, c)` index accelerates `WHERE c = 5`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E031-03",
+    "topic_id": "E031",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Non-sargable expressions (`fn(col) = val`) force evaluating `fn` on every row; rewriting as a sargable half-open range enables $O(\\log N)$ index seek.",
+    "common_mistakes": [
+      "Wrapping indexed timestamp columns in `DATE()` or `YEAR()` inside `WHERE`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E032-01",
+    "topic_id": "E032",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Atomicity enforces all-or-nothing execution so crashes or constraint errors mid-batch never leave half-updated tables.",
+    "common_mistakes": [
+      "Confusing Atomicity (all-or-nothing) with Isolation (concurrency visibility)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E032-02",
+    "topic_id": "E032",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Per-row disk durability syncs bottleneck at ~50\u2013200 commits/sec; batching inside one transaction achieves tens of thousands of inserts/sec while guaranteeing atomicity.",
+    "common_mistakes": [
+      "Running bulk loads in autocommit mode and blaming SQLite for being slow."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E032-03",
+    "topic_id": "E032",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Idempotent upserts ensure repeated execution converges to the exact same consistent table state.",
+    "common_mistakes": [
+      "Relying on plain `INSERT` without conflict handling in retryable batch jobs."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E033-01",
+    "topic_id": "E033",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Write-Ahead Logging appends writes to a separate WAL file so concurrent readers see a consistent snapshot without waiting on the active writer.",
+    "common_mistakes": [
+      "Assuming WAL mode makes SQLite a multi-writer distributed database like PostgreSQL."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E033-02",
+    "topic_id": "E033",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`STRICT` tables enforce genuine static column types at insert/update time, catching silent string-in-float bugs immediately.",
+    "common_mistakes": [
+      "Assuming `CREATE TABLE t (score REAL)` in SQLite rejects string values by default."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E033-03",
+    "topic_id": "E033",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "SQLite easily handles gigabytes of data for local/low-write-concurrency apps, whereas PostgreSQL excels at multi-writer network concurrency, MVCC, and enterprise extensions.",
+    "common_mistakes": [
+      "Prematurely spinning up PostgreSQL for a local single-user tool, or forcing SQLite onto high-write multi-server production traffic."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E034-01",
+    "topic_id": "E034",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "GUI backends crash with `TclError` or display errors in headless Linux/Docker environments; `Agg` renders directly to image buffers.",
+    "common_mistakes": [
+      "Importing `pyplot` before calling `matplotlib.use('Agg')`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E034-02",
+    "topic_id": "E034",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`jet` has sharp luminance jumps (e.g., bright yellow/cyan bands) that create illusory edges in smooth data and confuse colorblind readers.",
+    "common_mistakes": [
+      "Using rainbow colormaps on confusion matrices or feature-importance heatmaps."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E034-03",
+    "topic_id": "E034",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Matplotlib retains references to every open `Figure` until `plt.close(fig)` is called, causing steady RAM growth in loops.",
+    "common_mistakes": [
+      "Assuming Python garbage collection frees Matplotlib figures without `plt.close(fig)`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E035-01",
+    "topic_id": "E035",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Observed frequency `0.65 <` predicted confidence `0.90` directly indicates overconfident probabilities.",
+    "common_mistakes": [
+      "Reading points below the diagonal as underconfident."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E035-02",
+    "topic_id": "E035",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.1,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{ECE} = 0.5|0.10 - 0.20| + 0.5|0.70 - 0.80| = 0.5(0.10) + 0.5(0.10) = 0.10$.",
+    "common_mistakes": [
+      "Summing $|0.10| + |0.10| = 0.20$ without weighting by bin fraction $0.5$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E035-03",
+    "topic_id": "E035",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "FPR = FP / (FP + TN) stays tiny when TN is huge, masking poor precision = TP / (TP + FP); PR curves focus directly on the rare positive class.",
+    "common_mistakes": [
+      "Evaluating rare-event detectors using ROC-AUC alone."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E036-01",
+    "topic_id": "E036",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Failures and retries are inevitable in distributed pipelines; idempotency guarantees re-running never corrupts or doubles counts.",
+    "common_mistakes": [
+      "Building append-only batch jobs that duplicate rows whenever a failed run is retried."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E036-02",
+    "topic_id": "E036",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Atomic rename swaps directory pointers instantaneously only after the complete file has been flushed and verified.",
+    "common_mistakes": [
+      "Writing directly over `features.parquet` while downstream jobs may be reading it."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E036-03",
+    "topic_id": "E036",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "If you mutate raw inputs in place and discover a parsing bug weeks later, the original data is permanently lost; immutable Bronze preserves full replayability.",
+    "common_mistakes": [
+      "Overwriting raw source exports during cleaning."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E037-01",
+    "topic_id": "E037",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Low-entropy identifiers (phones, SSNs, dates) are trivially brute-forced under unsalted hashing; keyed HMAC binds the pseudonym to a protected secret key.",
+    "common_mistakes": [
+      "Treating unsalted `hashlib.sha256(pii)` as irreversible anonymization."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E037-02",
+    "topic_id": "E037",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Sweeney's classic linkage result showed 5-digit ZIP + birthdate + sex uniquely identifies >80% of the US population; governance requires generalization/k-anonymity or strict access controls.",
+    "common_mistakes": [
+      "Equating 'removed name/email' with true anonymization."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E037-03",
+    "topic_id": "E037",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Cryptographic hashes detect any single-bit modification across the entire package, guaranteeing reproducible, tamper-evident releases.",
+    "common_mistakes": [
+      "Confusing cryptographic integrity hashing (SHA-256) with confidentiality encryption."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E038-01",
+    "topic_id": "E038",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Only transient errors (`408`, `429`, `500`, `502`, `503`, `504`) benefit from backoff retries; retrying `400`/`401`/`422` wastes quota and latency.",
+    "common_mistakes": [
+      "Retrying all non-200 HTTP responses blindly."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E038-02",
+    "topic_id": "E038",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Infrastructure monitors error rates via `4xx`/`5xx` status codes; hiding server crashes behind `200 OK` blinds alerting and breaks client error handling.",
+    "common_mistakes": [
+      "Masking application errors behind `200 OK`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E038-03",
+    "topic_id": "E038",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Even over HTTPS, full request URLs end up in access logs and referrers, whereas `Authorization` headers are scrubbed by standard logging middleware.",
+    "common_mistakes": [
+      "Passing secret keys as URL query parameters for convenience."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E039-01",
+    "topic_id": "E039",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "State mutations belong on `POST`/`PUT`/`PATCH`/`DELETE` so automated prefetchers and retries never accidentally trigger destructive actions.",
+    "common_mistakes": [
+      "Using `GET` endpoints to trigger writes or deletions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E039-02",
+    "topic_id": "E039",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`OFFSET 200000` forces the database to scan and discard 200,000 rows every page and shifts page boundaries whenever rows are inserted/deleted.",
+    "common_mistakes": [
+      "Using deep `OFFSET` pagination on high-write event or prediction-log APIs."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E039-03",
+    "topic_id": "E039",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "If session state lives in one process's RAM, load balancing breaks or requires sticky sessions and server restarts drop active users.",
+    "common_mistakes": [
+      "Caching per-user mutable workflow state in a global Python dict inside a multi-worker web server."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E040-01",
+    "topic_id": "E040",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "FastAPI runs `async def` directly on the event loop (for non-blocking `await` I/O) and automatically offloads plain `def` routes to an external threadpool.",
+    "common_mistakes": [
+      "Marking CPU-bound ML routes `async def` thinking `async` automatically makes blocking Python code concurrent."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E040-02",
+    "topic_id": "E040",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Loading 500 MB per request would destroy latency and RAM; `lifespan` loads once at startup and cleanly releases resources on shutdown.",
+    "common_mistakes": [
+      "Reloading pickle/ONNX/PyTorch weights on every request."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E040-03",
+    "topic_id": "E040",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "FastAPI validates incoming payloads against Pydantic schemas before your route body executes, returning structured `422` validation diagnostics automatically.",
+    "common_mistakes": [
+      "Writing manual boilerplate `isinstance` checks inside every FastAPI route."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E041-01",
+    "topic_id": "E041",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Runtime validation at API and config boundaries catches bad types, missing fields, and out-of-range numbers immediately.",
+    "common_mistakes": [
+      "Assuming `def predict(x: float)` automatically raises a `TypeError` when passed a string."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E041-02",
+    "topic_id": "E041",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Silently ignoring unknown config fields is a notorious cause of wasted multi-hour training runs with unintended default hyperparameters.",
+    "common_mistakes": [
+      "Leaving `extra='ignore'` on experiment config schemas."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E041-03",
+    "topic_id": "E041",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Immutable config objects prevent hidden side effects across pipeline stages and keep experiment logs faithful.",
+    "common_mistakes": [
+      "Mutating global config dicts inside helper functions during training."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E042-01",
+    "topic_id": "E042",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Authentication succeeded (we know who the user is), while Authorization failed (student role lacks permission), mapping to `403 Forbidden`.",
+    "common_mistakes": [
+      "Returning `401` for role-permission failures or `200` for denied access."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E042-02",
+    "topic_id": "E042",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Authentication alone does not verify ownership; every resource route must enforce server-side object-level authorization.",
+    "common_mistakes": [
+      "Checking `if current_user:` without verifying `current_user.id == resource.owner_id`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E042-03",
+    "topic_id": "E042",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Least-privilege scoping limits the blast radius of bugs or prompt-injection attacks in autonomous agents.",
+    "common_mistakes": [
+      "Reusing superuser credentials for agentic tool execution."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E043-01",
+    "topic_id": "E043",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Standard string `==` short-circuits on the first mismatching byte, leaking prefix match length via microsecond latency differences.",
+    "common_mistakes": [
+      "Using standard `==` to compare secrets or webhook HMAC signatures."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E043-02",
+    "topic_id": "E043",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Git commits are immutable snapshots and automated bots scan public commits within seconds; immediate key revocation/rotation is mandatory.",
+    "common_mistakes": [
+      "Assuming removing a secret in commit $t+1$ makes it safe."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E043-03",
+    "topic_id": "E043",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Runtime secret injection keeps credentials out of Git history and container image layers (`docker history` exposes `ENV` values!).",
+    "common_mistakes": [
+      "Baking secrets into container images with `ENV` or `ARG`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E044-01",
+    "topic_id": "E044",
+    "grading_mode": "objective_auto",
+    "correct_answer": 480.0,
+    "numeric_tolerance": 1.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Sequential takes $5 \\times 120 = 600\\text{ ms}$; concurrent `asyncio.gather` takes $\\max(120) = 120\\text{ ms}$, saving $600 - 120 = 480\\text{ ms}$.",
+    "common_mistakes": [
+      "Dividing $600$ by $2$ instead of taking $\\max_i T_i$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E044-02",
+    "topic_id": "E044",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`requests` defaults to `timeout=None` (infinite wait); always specify explicit connect and read timeouts on every network call.",
+    "common_mistakes": [
+      "Assuming HTTP client libraries enforce sensible default timeouts."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E044-03",
+    "topic_id": "E044",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Unbounded concurrency overwhelms both local OS sockets and downstream APIs; a semaphore cleanly bounds active tasks.",
+    "common_mistakes": [
+      "Firing thousands of unthrottled coroutines simultaneously."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E045-01",
+    "topic_id": "E045",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without jitter, all clients that failed together retry in lockstep at $1\text{s}, 2\text{s}, 4\text{s}$; full jitter spreads load evenly.",
+    "common_mistakes": [
+      "Implementing deterministic `2**attempt` backoff without jitter."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E045-02",
+    "topic_id": "E045",
+    "grading_mode": "objective_auto",
+    "correct_answer": 8.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$0.5 \\times 2^4 = 0.5 \\times 16 = 8.0\\text{ s}$, which is below the $10.0\\text{ s}$ cap (on $k=5$, $16.0$ gets capped at $10.0$).",
+    "common_mistakes": [
+      "Computing $0.5 \\times 2^3 = 4.0$ or ignoring the cap."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E045-03",
+    "topic_id": "E045",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Failing fast during an outage preserves caller responsiveness and gives the failing dependency breathing room to recover.",
+    "common_mistakes": [
+      "Letting every incoming user request wait for 30s timeouts + 5 retries during a full downstream outage."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E046-01",
+    "topic_id": "E046",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Separating liveness from readiness prevents load balancers from routing requests during a 15-second model load while avoiding restart loops.",
+    "common_mistakes": [
+      "Using the same endpoint for liveness and heavy model-loading checks."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E046-02",
+    "topic_id": "E046",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without `model_version` and `request_id`, you cannot compare canary vs champion accuracy once delayed labels arrive.",
+    "common_mistakes": [
+      "Logging only `(prediction, timestamp)` without model version or correlation ID."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E046-03",
+    "topic_id": "E046",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Vectorized BLAS/GPU kernels amortize memory-bandwidth and launch overhead across batch $B$, multiplying throughput with minimal added wait.",
+    "common_mistakes": [
+      "Waiting indefinitely until $B$ requests arrive (which breaks p99 latency during low traffic!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E047-01",
+    "topic_id": "E047",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The client is an untrusted environment; server-side DTO projection must strip answer keys before transmission.",
+    "common_mistakes": [
+      "Relying on client-side UI hiding for security or exam integrity."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E047-02",
+    "topic_id": "E047",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Fail-closed allowlists prevent accidental data exposure whenever database schemas evolve.",
+    "common_mistakes": [
+      "Serializing raw SQLAlchemy/SQLite row dicts directly into HTTP responses."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E047-03",
+    "topic_id": "E047",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Exposing raw stack traces leaks internal file paths, SQL queries, and library versions to attackers, while `request_id` lets engineers inspect the full server log.",
+    "common_mistakes": [
+      "Running Flask/FastAPI with `debug=True` in production."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E048-01",
+    "topic_id": "E048",
+    "grading_mode": "objective_auto",
+    "correct_answer": 9.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`git bisect` binary-searches the commit range in $\\lceil \\log_2(512) \\rceil = 9$ steps.",
+    "common_mistakes": [
+      "Checking commits linearly ($512$ steps) instead of binary searching."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E048-02",
+    "topic_id": "E048",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Even after deleting a large binary in a later commit, every clone still downloads it from history forever unless history is rewritten.",
+    "common_mistakes": [
+      "Committing `.pt` or `.zip` data archives into Git and trying to fix it with `git rm`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E048-03",
+    "topic_id": "E048",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Shared branches should remain append-only; use `git revert` to safely undo a bad commit on `main` without rewriting history.",
+    "common_mistakes": [
+      "Using `git reset --hard` + `git push --force` on `main` instead of `git revert`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E049-01",
+    "topic_id": "E049",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Defect-detection density drops dramatically on huge diffs; small cohesive PRs keep reviews fast, meaningful, and easy to revert if needed.",
+    "common_mistakes": [
+      "Bundling formatting sweeps, refactoring, and new ML features into a single giant PR."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E049-02",
+    "topic_id": "E049",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Branch protection guarantees `main` always stays tested, reviewed, and deployable.",
+    "common_mistakes": [
+      "Relying purely on verbal agreements not to push broken code to `main`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E049-03",
+    "topic_id": "E049",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Concrete execution evidence and scope notes let reviewers focus immediately on design and edge cases.",
+    "common_mistakes": [
+      "Submitting PRs with blank descriptions and unrun test suites."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E050-01",
+    "topic_id": "E050",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Lockfiles / pinned versions ensure teammates, CI runners, and future auditors execute the exact same dependency graph.",
+    "common_mistakes": [
+      "Listing bare package names without versions in `requirements.txt`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E050-02",
+    "topic_id": "E050",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Self-contained deterministic fixtures let every collaborator and CI runner validate the full pipeline offline cleanly.",
+    "common_mistakes": [
+      "Assuming every contributor has live production cloud credentials."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E050-03",
+    "topic_id": "E050",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Running the README's test/CLI commands in CI catches broken flags or missing dependencies immediately.",
+    "common_mistakes": [
+      "Treating documentation as disconnected from CI verification."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E051-01",
+    "topic_id": "E051",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Floating-point operations are non-associative, so mathematically equal expressions can differ by a few ULPs; tolerance-based assertions catch real bugs without false failures.",
+    "common_mistakes": [
+      "Comparing floating-point vectors with exact `==`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E051-02",
+    "topic_id": "E051",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Checking probability axioms plus extreme-magnitude stability verifies both mathematical correctness and overflow protection automatically.",
+    "common_mistakes": [
+      "Writing smoke tests that only check 'no exception was raised'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E051-03",
+    "topic_id": "E051",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Fast offline deterministic tests give instant feedback and keep CI green and trustworthy.",
+    "common_mistakes": [
+      "Hitting live third-party endpoints inside unit tests."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E052-01",
+    "topic_id": "E052",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Integration tests exercise the real wiring between HTTP routes, schema validators, and database transactions.",
+    "common_mistakes": [
+      "Assuming 100% mocked unit tests prove components integrate cleanly."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E052-02",
+    "topic_id": "E052",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Isolated ephemeral databases ensure tests are order-independent, reproducible, and never corrupt real user data.",
+    "common_mistakes": [
+      "Sharing mutable database state across test methods."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E052-03",
+    "topic_id": "E052",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Verifying zero side effects on `4xx` errors confirms validation runs before writes (or rolls back cleanly).",
+    "common_mistakes": [
+      "Checking only the HTTP status code without confirming no partial DB write occurred."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E053-01",
+    "topic_id": "E053",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Machine-parseable structured logs let teams filter by `request_id` or `model_version` and compute latency/error alerts automatically.",
+    "common_mistakes": [
+      "Using unstructured `print()` statements in production servers."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E053-02",
+    "topic_id": "E053",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python prints the most recent (innermost) call at the bottom; locating the exact error message and the closest frame in your code pinpoints the bug rapidly.",
+    "common_mistakes": [
+      "Skimming only the top frame of a 20-line traceback."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E053-03",
+    "topic_id": "E053",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Swallowing unexpected exceptions masks real defects; catch only specific expected exceptions and log or quarantine failures explicitly.",
+    "common_mistakes": [
+      "Using broad `except: pass` blocks to silence errors during prototyping and leaving them in production."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E054-01",
+    "topic_id": "E054",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without passing tests pinning current behavior, refactoring easily introduces silent numerical regressions.",
+    "common_mistakes": [
+      "Refactoring untested code and assuming 'it looks cleaner so it must be right'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E054-02",
+    "topic_id": "E054",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "When a 500-line file move is mixed with a 2-line formula change, reviewers easily miss bugs inside the 2-line logic edit.",
+    "common_mistakes": [
+      "Mixing massive reformatting diffs with critical bugfixes."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E054-03",
+    "topic_id": "E054",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Automating mechanical style rules removes nitpicking friction and raises review signal on substantive engineering risks.",
+    "common_mistakes": [
+      "Spending code review time debating whitespace instead of automating it."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E055-01",
+    "topic_id": "E055",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Running the full check suite from a clean checkout guarantees `main` stays healthy and eliminates 'works on my machine' surprises.",
+    "common_mistakes": [
+      "Only running tests manually right before a quarterly release."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E055-02",
+    "topic_id": "E055",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Once developers distrust CI signals, the entire safety net of continuous integration breaks down.",
+    "common_mistakes": [
+      "Tolerating 'just re-run CI until it turns green' as normal workflow."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E055-03",
+    "topic_id": "E055",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Tiered CI preserves fast developer iteration on PRs while still catching large-scale performance regressions regularly.",
+    "common_mistakes": [
+      "Making PR CI take hours so developers batch huge risky changes together."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E056-01",
+    "topic_id": "E056",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Deleted or re-run cells leave ghost variables in RAM; always promote reusable logic into tested `.py` modules and verify 'Restart & Run All' on analytical notebooks.",
+    "common_mistakes": [
+      "Sharing notebooks that only work because cell 9 was run before cell 3."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E056-02",
+    "topic_id": "E056",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Thin notebooks importing tested modules give you fast visual exploration without duplicating fragile logic.",
+    "common_mistakes": [
+      "Duplicating cleaning logic across multiple notebooks."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E056-03",
+    "topic_id": "E056",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Stripping cell outputs/execution metadata (or promoting logic to `.py` files) keeps PR diffs clean and reviewable.",
+    "common_mistakes": [
+      "Committing 15 MB base64-embedded plot outputs inside `.ipynb` PRs."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E057-01",
+    "topic_id": "E057",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Reproducing a run requires pinning code, data, configuration, seed, and exact split boundaries together.",
+    "common_mistakes": [
+      "Logging metrics without recording which code commit or dataset snapshot produced them."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E057-02",
+    "topic_id": "E057",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Recording dirty state (or saving the git diff patch) ensures no 'mystery champion' run is ever lost.",
+    "common_mistakes": [
+      "Logging `git rev-parse HEAD` while ignoring uncommitted local modifications."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E057-03",
+    "topic_id": "E057",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Separating declarative configuration from code keeps experiments auditable, diffable, and easy to automate.",
+    "common_mistakes": [
+      "Hardcoding hyperparameters across 5 different files."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E058-01",
+    "topic_id": "E058",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python's `pickle` format is a stack-based bytecode VM, never a safe data format for untrusted inputs.",
+    "common_mistakes": [
+      "Downloading and unpickling `.pkl` files from untrusted sources."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E058-02",
+    "topic_id": "E058",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Bundling preprocessing and model weights under one atomic version guarantees exact inference parity.",
+    "common_mistakes": [
+      "Saving only `model.weights` and re-estimating scaling parameters loosely in the serving layer."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E058-03",
+    "topic_id": "E058",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Versioned immutable registry entries provide clean audit trails and safe promotion/rollback workflows.",
+    "common_mistakes": [
+      "Overwriting a single `model_latest.bin` file in place on every training run."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E059-01",
+    "topic_id": "E059",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Breaking schema or API changes always require a `MAJOR` version bump so consumers do not silently break on upgrade.",
+    "common_mistakes": [
+      "Shipping breaking contract changes under a `PATCH` or `MINOR` version bump."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E059-02",
+    "topic_id": "E059",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Immutable versioned snapshots paired with SHA-256 hashes guarantee exact auditability and reproducible reruns.",
+    "common_mistakes": [
+      "Mutating a shared `dataset_latest.csv` in place every morning."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E059-03",
+    "topic_id": "E059",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Committing lightweight SHA pointer files ties exact dataset versions to every Git commit while keeping clones fast.",
+    "common_mistakes": [
+      "Checking raw multi-gigabyte archives directly into Git."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E060-01",
+    "topic_id": "E060",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit local PRNG state makes components composable, thread-safe, and reliably reproducible.",
+    "common_mistakes": [
+      "Resetting global `np.random.seed()` inside utility functions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E060-02",
+    "topic_id": "E060",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because IEEE 754 floating-point addition is non-associative, parallel thread scheduling order introduces tiny $O(10^{-7})$ differences that compound across training steps.",
+    "common_mistakes": [
+      "Assuming setting `seed=42` guarantees bitwise-identical GPU runs without enabling deterministic algorithms."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E060-03",
+    "topic_id": "E060",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Multi-seed evaluation prevents 'seed hacking' and reveals whether a small metric gain is actually robust.",
+    "common_mistakes": [
+      "Tuning the random seed itself to squeeze out +0.3% validation accuracy."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E061-01",
+    "topic_id": "E061",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without an automated promotion gate, a single week of noisy or corrupted data can silently deploy a broken model to 100% of users.",
+    "common_mistakes": [
+      "Auto-deploying every scheduled retrain directly to production."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E061-02",
+    "topic_id": "E061",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Multi-dimensional gates ensure a model improves business accuracy without breaking calibration, fairness, or serving SLAs.",
+    "common_mistakes": [
+      "Gating promotion solely on in-sample training loss or aggregate accuracy."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E061-03",
+    "topic_id": "E061",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Content-addressed stage caching speeds up iteration while guaranteeing identical feature inputs across model comparisons.",
+    "common_mistakes": [
+      "Re-running 30-minute SQL feature joins from scratch for every 10-second linear model tweak."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E062-01",
+    "topic_id": "E062",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Shadow mode catches real-world train-serving skew, NaNs, and latency spikes safely before any user decision depends on the new model.",
+    "common_mistakes": [
+      "Cutting over 100% of traffic immediately after offline validation passes."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E062-02",
+    "topic_id": "E062",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Consistent entity bucketing avoids cross-contamination between champion and canary arms during evaluation.",
+    "common_mistakes": [
+      "Flipping a coin on every individual HTTP request during a canary/A/B test."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E062-03",
+    "topic_id": "E062",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "When predictions are consumed asynchronously on a daily cadence, batch scoring avoids unnecessary online serving complexity and cost.",
+    "common_mistakes": [
+      "Over-engineering real-time online microservices for batch use cases."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E063-01",
+    "topic_id": "E063",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Silent failure is the defining operational hazard of ML systems; monitoring must cover data quality, feature/score drift, and delayed ground-truth metrics.",
+    "common_mistakes": [
+      "Assuming 'zero 500 errors' means the ML model is healthy."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E063-02",
+    "topic_id": "E063",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Effect-size drift metrics (PSI $> 0.20$, JS divergence) scale cleanly to millions of requests without false-alarm fatigue.",
+    "common_mistakes": [
+      "Wiring a raw `ks_2samp().pvalue < 0.05` check directly to PagerDuty."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E063-03",
+    "topic_id": "E063",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.416,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$0.30\\ln(0.8/0.5) + (-0.30)\\ln(0.2/0.5) = 0.30\\ln(1.6) - 0.30\\ln(0.4) = 0.30\\ln(4) = 0.30(1.3863) \\approx 0.4159$ (significant drift $> 0.20$!).",
+    "common_mistakes": [
+      "Using $\\log_{10}$ instead of natural log $\\ln$, or dropping the negative sign on $(0.2 - 0.5)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E064-01",
+    "topic_id": "E064",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Retraining on broken upstream data bakes the defect into model weights; always pass data-quality checks before retraining.",
+    "common_mistakes": [
+      "Connecting a PSI drift alert directly to an unguarded auto-retrain webhook."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E064-02",
+    "topic_id": "E064",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Config-driven rollback to an already-built, verified artifact restores service in seconds rather than hours.",
+    "common_mistakes": [
+      "Overwriting previous artifacts so rollback requires rebuilding and retraining."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E064-03",
+    "topic_id": "E064",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Combining predictable cadence with guarded event-based triggers handles both slow non-stationarity and abrupt shifts safely.",
+    "common_mistakes": [
+      "Relying purely on an annual manual retrain for fast-moving fraud or demand environments."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E065-01",
+    "topic_id": "E065",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Ordering layers from least-frequently changed (base image, dependencies) to most-frequently changed (app source code) makes rebuilds fast.",
+    "common_mistakes": [
+      "Putting `COPY . .` at the top of a Dockerfile."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E065-02",
+    "topic_id": "E065",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without `.dockerignore`, `COPY . .` copies secrets and massive local folders right into the image.",
+    "common_mistakes": [
+      "Assuming Docker automatically reads `.gitignore` (it does NOT!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E065-03",
+    "topic_id": "E065",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit base tags prevent surprise OS/Python upgrades, and least-privilege non-root execution is a core container security baseline.",
+    "common_mistakes": [
+      "Using `FROM python:latest` and leaving the default `root` user in production containers."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E066-01",
+    "topic_id": "E066",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Fairness through unawareness fails whenever correlated proxies exist; explicit subgroup slice auditing is always required.",
+    "common_mistakes": [
+      "Claiming a model is unbiased simply because protected columns were omitted from `X`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E066-02",
+    "topic_id": "E066",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Behavioral tests catch counterintuitive model artifacts (like non-monotonic tree splits) that aggregate AUC hides.",
+    "common_mistakes": [
+      "Relying solely on global AUC without testing domain-expected directional behavior."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E066-03",
+    "topic_id": "E066",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Mathematical constraints prevent satisfying all fairness definitions simultaneously under unequal base rates, so teams must explicitly document and justify the chosen domain-appropriate criterion.",
+    "common_mistakes": [
+      "Promising to satisfy every fairness metric simultaneously without checking base-rate mathematics."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E067-01",
+    "topic_id": "E067",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Strict bash mode prevents silent cascading failures when an early pipeline step fails or a variable name is misspelled.",
+    "common_mistakes": [
+      "Writing deployment or training bash scripts without `set -euo pipefail`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E067-02",
+    "topic_id": "E067",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Chaining build/test steps with `&&` ensures deployment or packaging never runs after a failed validation step.",
+    "common_mistakes": [
+      "Using `;` between `run_tests` and `deploy`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E067-03",
+    "topic_id": "E067",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Streaming `grep` piped to `tail -n 30` scans line-by-line in $O(1)$ memory and prints only the most recent 30 error lines.",
+    "common_mistakes": [
+      "Opening multi-gigabyte logs in GUI editors or running bare `cat`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E068-01",
+    "topic_id": "E068",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Binding to loopback `127.0.0.1` ensures local personal tools are unreachable from other devices on shared networks.",
+    "common_mistakes": [
+      "Passing `host='0.0.0.0'` by habit on unauthenticated local Flask apps."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E068-02",
+    "topic_id": "E068",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Encryption without server identity verification lets an attacker present a self-signed certificate and read every request in plaintext.",
+    "common_mistakes": [
+      "Silencing SSL errors with `verify=False` instead of configuring the trusted CA bundle."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E068-03",
+    "topic_id": "E068",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`gaierror` (`getaddrinfo` error) specifically indicates a hostname DNS lookup failure (typo, offline sandbox, or DNS misconfiguration).",
+    "common_mistakes": [
+      "Debugging TLS certificates or API keys when DNS resolution itself failed."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E069-01",
+    "topic_id": "E069",
+    "grading_mode": "objective_auto",
+    "correct_answer": 40.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Spot rate $= 4.00 \\times (1 - 0.60) = \\$1.60/\\text{hr}$. For 25 hours: $25 \\times 1.60 = \\$40.00$ (saving $\\$60.00$ vs $\\$100.00$ on-demand!).",
+    "common_mistakes": [
+      "Multiplying by `0.60` ($\\$60$) instead of `1 - 0.60 = 0.40` ($\\$40$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E069-02",
+    "topic_id": "E069",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Spot nodes can be reclaimed with 30\u2013120 seconds notice; durable remote checkpointing lets jobs resume with minimal lost work.",
+    "common_mistakes": [
+      "Saving checkpoints only on ephemeral local disk attached to a spot VM."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E069-03",
+    "topic_id": "E069",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Right-sizing each DAG stage to the cheapest hardware that saturates its bottleneck dramatically cuts cloud spend.",
+    "common_mistakes": [
+      "Spinning up an 8-GPU instance to run single-threaded Pandas data cleaning."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E070-01",
+    "topic_id": "E070",
+    "grading_mode": "objective_auto",
+    "correct_answer": 29.8,
+    "numeric_tolerance": 0.3,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$2 \\times 10^9 \\times 16\\text{ B} = 3.2 \\times 10^{10}\\text{ B}$. Dividing by $1024^3 \\approx 1.0737\\times 10^9$ gives $\\approx 29.8\\text{ GB}$.",
+    "common_mistakes": [
+      "Multiplying by only `2` bytes/param (`3.7 GB`, which is inference-only weights!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E070-02",
+    "topic_id": "E070",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Low-arithmetic-intensity ops spend most time moving bytes between HBM and SRAM; fusing adjacent ops eliminates redundant HBM round-trips.",
+    "common_mistakes": [
+      "Assuming GPU utilization is low only because peak TFLOP/s is too small."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E070-03",
+    "topic_id": "E070",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Frequent host-device synchronization (`loss.item()`) stalls the GPU command queue, and slow single-threaded dataloading leaves the GPU waiting for batches.",
+    "common_mistakes": [
+      "Optimizing matrix-multiply code before checking profiler traces for CPU dataloader stalls."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E071-01",
+    "topic_id": "E071",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.5,
+    "numeric_tolerance": 0.05,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By Little's Law, $W = L / \\lambda = 50 / 20 = 2.5$ seconds.",
+    "common_mistakes": [
+      "Computing $\\lambda / L = 0.4$ s instead of $L / \\lambda$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E071-02",
+    "topic_id": "E071",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "At-least-once queues inevitably redeliver unacknowledged jobs; checking a unique idempotency key inside the same database transaction guarantees the second execution is a safe no-op.",
+    "common_mistakes": [
+      "Disabling retries, which turns transient glitches into permanent data loss."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E071-03",
+    "topic_id": "E071",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Use a bounded queue with HTTP 429/503 backpressure, content-hash idempotency keys, ProcessPool for CPU-heavy PDF parsing, bounded async semaphore for external APIs, and max-3-retry DLQ quarantine for corrupt PDFs.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Specifies bounded queue + 429/503 load shedding",
+      "Separates CPU-bound PDF parsing (processes) from I/O-bound embedding calls (async/threads)",
+      "Includes idempotency key, retry cap with jitter, and dead-letter queue"
+    ],
+    "step_by_step_solution": "Use a bounded queue with HTTP 429/503 backpressure, content-hash idempotency keys, ProcessPool for CPU-heavy PDF parsing, bounded async semaphore for external APIs, and max-3-retry DLQ quarantine for corrupt PDFs.",
+    "common_mistakes": [
+      "Running CPU-bound parsing directly inside the asyncio event loop, stalling health checks."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E072-01",
+    "topic_id": "E072",
+    "grading_mode": "objective_auto",
+    "correct_answer": 14.0,
+    "numeric_tolerance": 0.1,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$E[T] = 0.90(4) + 0.10(104) = 3.6 + 10.4 = 14.0$ ms.",
+    "common_mistakes": [
+      "Forgetting to multiply $T_{\\text{miss}}$ by $(1-h) = 0.10$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E072-02",
+    "topic_id": "E072",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Namespacing keys by `model_version_sha` makes new-version rollouts instantly isolated without dangerous global cache flushes.",
+    "common_mistakes": [
+      "Flushing the entire cache synchronously on deploy, which triggers an immediate stampede."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E072-03",
+    "topic_id": "E072",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "At 95% hit rate, 5% of requests still miss, so the 99th percentile sits squarely among misses. Randomized TTL jitter plus singleflight coalescing (or stale-while-revalidate background refresh) prevents synchronized stampedes and tail spikes.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Notes 5% miss rate > 1% tail so p99 falls in the miss regime",
+      "Identifies TTL jitter and singleflight/request coalescing or background refresh-ahead"
+    ],
+    "step_by_step_solution": "At 95% hit rate, 5% of requests still miss, so the 99th percentile sits squarely among misses. Randomized TTL jitter plus singleflight coalescing (or stale-while-revalidate background refresh) prevents synchronized stampedes and tail spikes.",
+    "common_mistakes": [
+      "Conflating average latency reduction with p99 tail-latency reduction."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E073-01",
+    "topic_id": "E073",
+    "grading_mode": "objective_auto",
+    "correct_answer": 43.2,
+    "numeric_tolerance": 0.1,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$(1 - 0.999) \\times 43{,}200 = 0.001 \\times 43{,}200 = 43.2$ minutes.",
+    "common_mistakes": [
+      "Using 0.99 instead of 0.999 (getting 432 minutes)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E073-02",
+    "topic_id": "E073",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Each unique label value creates a distinct time series; unbounded IDs cause cardinality explosion. High-cardinality IDs belong in logs and traces, not metric labels.",
+    "common_mistakes": [
+      "Confusing trace attributes with time-series metric labels."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E073-03",
+    "topic_id": "E073",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Monitor (1) per-feature missingness / default-imputation rate, (2) output prediction score distribution / PSI shift, and (3) model-version-tagged fallback counters and delayed conversion/calibration slice metrics.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Includes feature null/default/schema-fallback rate",
+      "Includes prediction distribution/PSI/score-mean drift",
+      "Includes version-tagged online business/delayed-label calibration or slice metric"
+    ],
+    "step_by_step_solution": "Monitor (1) per-feature missingness / default-imputation rate, (2) output prediction score distribution / PSI shift, and (3) model-version-tagged fallback counters and delayed conversion/calibration slice metrics.",
+    "common_mistakes": [
+      "Listing only CPU, RAM, and HTTP 500 metrics, which stay green during silent ML failures."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E074-01",
+    "topic_id": "E074",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Readiness gates incoming traffic until model loading/warmup finishes; liveness only restarts truly wedged processes. Conflating them causes crash-loops on slow model startups.",
+    "common_mistakes": [
+      "Using a single endpoint that fails liveness while a 4 GB model is still loading."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E074-02",
+    "topic_id": "E074",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Unpinned runtime installs pull different library versions across environments, breaking reproducibility and risking silent numerical or API regressions.",
+    "common_mistakes": [
+      "Assuming `requirements.txt` without exact `==` pins is reproducible."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E074-03",
+    "topic_id": "E074",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Build once from pinned lockfile into a SHA-256 digest-pinned image; deploy that exact digest to staging with staging env/secrets; run automated contract & readiness tests; promote the identical digest to production via rolling/canary rollout with instant pointer rollback.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Build once into immutable digest-tagged image",
+      "Inject environment-specific config & secrets at runtime",
+      "Gate promotion on staging smoke/readiness checks and support instant rollback to prior digest"
+    ],
+    "step_by_step_solution": "Build once from pinned lockfile into a SHA-256 digest-pinned image; deploy that exact digest to staging with staging env/secrets; run automated contract & readiness tests; promote the identical digest to production via rolling/canary rollout with instant pointer rollback.",
+    "common_mistakes": [
+      "Rebuilding a fresh Docker image specifically for production after staging passed."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E075-01",
+    "topic_id": "E075",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Both `pickle` and `joblib` (and base64-wrapped pickle) can invoke arbitrary callables via `__reduce__`. Pure tensor/JSON formats with `allow_pickle=False` and digest checks parse data without code execution.",
+    "common_mistakes": [
+      "Thinking Base64 encoding makes pickle safe."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E075-02",
+    "topic_id": "E075",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0001,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$P = 0.10 \\times 0.05 \\times 0.02 = 0.0001$ ($10^{-4}$).",
+    "common_mistakes": [
+      "Adding probabilities instead of multiplying them."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E075-03",
+    "topic_id": "E075",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Trust boundary lies between untrusted web content and privileged tool execution. Indirect prompt injection embedded in a webpage can instruct the model to exfiltrate data via email. Mitigate with: (1) hard server-side confirmation gate for external side-effect tools, (2) least-privilege scoped data/recipient allowlists, and (3) strict output schema validation + audit logging.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Identifies external web text -> LLM context as untrusted boundary",
+      "Explains indirect prompt injection attempting unauthorized email exfiltration",
+      "Specifies server-side controls: explicit user confirmation / recipient allowlist, least-privilege scoping, and data-vs-instruction isolation"
+    ],
+    "step_by_step_solution": "Trust boundary lies between untrusted web content and privileged tool execution. Indirect prompt injection embedded in a webpage can instruct the model to exfiltrate data via email. Mitigate with: (1) hard server-side confirmation gate for external side-effect tools, (2) least-privilege scoped data/recipient allowlists, and (3) strict output schema validation + audit logging.",
+    "common_mistakes": [
+      "Proposing only a stronger system prompt as the sole defense."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E076-01",
+    "topic_id": "E076",
+    "grading_mode": "objective_auto",
+    "correct_answer": 45,
+    "numeric_tolerance": 0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\binom{10}{2} = \\frac{10 \\times 9}{2} = 45$ pairwise connections.",
+    "common_mistakes": [
+      "Computing $N^2 = 100$ instead of $\\binom{N}{2}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E076-02",
+    "topic_id": "E076",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A single shared, versioned transform package ensures identical preprocessing logic at both training and inference time.",
+    "common_mistakes": [
+      "Assuming manual re-implementation in serving code stays in sync over time."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E076-03",
+    "topic_id": "E076",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Split into: (1) `data_io.py` (schema validation & SQLite/CSV adapters), (2) `features.py` (pure stateless/fitted transforms), (3) `modeling.py` (Protocol-based train/predict/serialize), and (4) `evaluate.py` + thin CLI entrypoint, verified with unit tests on synthetic in-memory fixtures.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Separates I/O & data contracts from pure transforms/models",
+      "Includes dedicated evaluation/metrics module",
+      "Includes CLI/orchestrator + automated unit tests with in-memory fixtures"
+    ],
+    "step_by_step_solution": "Split into: (1) `data_io.py` (schema validation & SQLite/CSV adapters), (2) `features.py` (pure stateless/fitted transforms), (3) `modeling.py` (Protocol-based train/predict/serialize), and (4) `evaluate.py` + thin CLI entrypoint, verified with unit tests on synthetic in-memory fixtures.",
+    "common_mistakes": [
+      "Moving the entire 1,200-line script into a single `main.py` without decoupling I/O from logic."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E077-01",
+    "topic_id": "E077",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.6,
+    "numeric_tolerance": 0.02,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{SE} = 1.2 / \\sqrt{4} = 1.2 / 2 = 0.6$ percentage points (larger than the $+0.5\\%$ claimed gain).",
+    "common_mistakes": [
+      "Dividing by $k = 4$ instead of $\\sqrt{k} = 2$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E077-02",
+    "topic_id": "E077",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Asymmetric tuning budgets and copied baseline numbers from different evaluation setups confound the comparison and routinely inflate claimed gains.",
+    "common_mistakes": [
+      "Treating copied numbers from prior papers as apples-to-apples comparisons."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E077-03",
+    "topic_id": "E077",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Check (1) matched compute & hyperparameter budget vs strong baselines, (2) contamination & multi-seed variance, (3) ablation isolating the claimed novelty, and (4) deployment constraints (VRAM, latency, license, reproducible code).",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Checks baseline tuning parity & compute/parameter budget",
+      "Checks data split/contamination & multi-seed variance",
+      "Checks ablation of core mechanism vs auxiliary tricks",
+      "Checks licensing, VRAM/latency cost, and code reproducibility"
+    ],
+    "step_by_step_solution": "Check (1) matched compute & hyperparameter budget vs strong baselines, (2) contamination & multi-seed variance, (3) ablation isolating the claimed novelty, and (4) deployment constraints (VRAM, latency, license, reproducible code).",
+    "common_mistakes": [
+      "Checking only the abstract's headline benchmark number."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E078-01",
+    "topic_id": "E078",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{Var}(m_A - m_B) = 9 + 9 - 2(8) = 18 - 16 = 2$.",
+    "common_mistakes": [
+      "Adding $+2\\text{Cov}$ instead of subtracting $-2\\text{Cov}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E078-02",
+    "topic_id": "E078",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Simultaneous changes confound attribution; one component could be giving +0.03 while another hurts by -0.01. Ablations keep only verified contributors.",
+    "common_mistakes": [
+      "Shipping unablated bundles that add permanent maintenance and latency debt."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E078-03",
+    "topic_id": "E078",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Fix a locked evaluation query set with graded relevance; evaluate 4 ablations (BM25, Dense, Hybrid RRF, Hybrid+Rerank) paired on identical queries; report nDCG@10 / Recall@10 with paired bootstrap CIs alongside p95 latency and $/1k-query cost on a Pareto frontier.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Defines fixed held-out query/relevance set & paired evaluation",
+      "Specifies progressive ablations (BM25-only, Dense-only, Hybrid, Hybrid+Rerank)",
+      "Tracks quality (Recall@k/MRR/nDCG) jointly with p95 latency and cost guardrails"
+    ],
+    "step_by_step_solution": "Fix a locked evaluation query set with graded relevance; evaluate 4 ablations (BM25, Dense, Hybrid RRF, Hybrid+Rerank) paired on identical queries; report nDCG@10 / Recall@10 with paired bootstrap CIs alongside p95 latency and $/1k-query cost on a Pareto frontier.",
+    "common_mistakes": [
+      "Reporting only Recall@10 without measuring p95 latency or comparing against tuned BM25."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E079-01",
+    "topic_id": "E079",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A SHA-256 manifest cryptographically verifies every file's integrity; absolute local paths and unpinned deps actively break reproducibility.",
+    "common_mistakes": [
+      "Hardcoding machine-specific absolute paths in reproduction scripts."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E079-02",
+    "topic_id": "E079",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Filesystem ordering (`os.listdir` vs `sorted()`), library/BLAS changes, and asynchronous GPU reductions introduce non-determinism beyond the RNG seed.",
+    "common_mistakes": [
+      "Assuming setting a single RNG seed guarantees full bitwise reproducibility."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E079-03",
+    "topic_id": "E079",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Include: (1) Objective & scope, (2) Dataset provenance, splits & leakage checks, (3) Baselines, ablations & multi-seed metrics, (4) Subgroup & failure-mode analysis, (5) Compute/latency/cost profile, and (6) Exact pinned reproduction command and SHA-256 manifest.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Includes problem scope, data provenance & split design",
+      "Includes baselines, ablations, uncertainty/seeds & subgroup metrics",
+      "Includes limitations/failure modes, compute/latency profile, and exact reproduction command + manifest"
+    ],
+    "step_by_step_solution": "Include: (1) Objective & scope, (2) Dataset provenance, splits & leakage checks, (3) Baselines, ablations & multi-seed metrics, (4) Subgroup & failure-mode analysis, (5) Compute/latency/cost profile, and (6) Exact pinned reproduction command and SHA-256 manifest.",
+    "common_mistakes": [
+      "Presenting only headline accuracy without limitations, baselines, or reproduction steps."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E080-01",
+    "topic_id": "E080",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.85,
+    "numeric_tolerance": 0.005,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$0.80(0.90) + 0.20(0.65) = 0.72 + 0.13 = 0.85$ (masking a $0.25$ subgroup recall gap!).",
+    "common_mistakes": [
+      "Taking the unweighted average $(0.90+0.65)/2 = 0.775$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E080-02",
+    "topic_id": "E080",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`CC-BY-NC-4.0` explicitly forbids commercial use regardless of public availability or epoch count; commercial products require compatible licensing.",
+    "common_mistakes": [
+      "Confusing 'publicly available on the web' with 'permissively licensed for commercial use'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E080-03",
+    "topic_id": "E080",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Bundle a Datasheet (collection consent, de-identification, demographic/hospital coverage, labeling protocol, license) with a Model Card (intended clinical decision-support use, explicit prohibition on autonomous diagnosis, disaggregated subgroup sensitivity/calibration, and ongoing drift/override governance aligned to NIST AI RMF Govern-Map-Measure-Manage).",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Covers Datasheet provenance, consent, PII scrubbing & temporal/demographic coverage",
+      "Covers Model Card intended use, explicit out-of-scope uses, and disaggregated subgroup metrics",
+      "Maps monitoring, human-in-the-loop override, and incident response to NIST AI RMF (Govern/Map/Measure/Manage)"
+    ],
+    "step_by_step_solution": "Bundle a Datasheet (collection consent, de-identification, demographic/hospital coverage, labeling protocol, license) with a Model Card (intended clinical decision-support use, explicit prohibition on autonomous diagnosis, disaggregated subgroup sensitivity/calibration, and ongoing drift/override governance aligned to NIST AI RMF Govern-Map-Measure-Manage).",
+    "common_mistakes": [
+      "Writing a marketing brochure instead of documenting explicit out-of-scope uses and failure slices."
+    ]
+  }
+]

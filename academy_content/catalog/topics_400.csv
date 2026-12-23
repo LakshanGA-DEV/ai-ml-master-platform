@@ -1,0 +1,401 @@
+topic_id,track,topic_name,relative_order,is_lab_topic,depth_tier,learning_tier,priority_score,target_question_count
+M001,Machine Learning,"What AI, ML and DL each mean",1,0,deep_dive,0,3,3
+M002,Machine Learning,Learning paradigms overview,2,0,deep_dive,0,3,3
+M003,Machine Learning,Supervised learning,3,1,deep_dive,0,7,3
+M004,Machine Learning,Unsupervised learning,4,0,deep_dive,0,3,3
+M005,Machine Learning,Semi-supervised learning,5,0,deep_dive,0,3,3
+M006,Machine Learning,Self-supervised learning,6,0,deep_dive,0,3,3
+M007,Machine Learning,Reinforcement learning overview,7,0,deep_dive,0,3,3
+M008,Machine Learning,Regression versus classification,8,0,worked_derivation,0,4,4
+M009,Machine Learning,"Features, labels and samples",9,1,deep_dive,0,7,3
+M010,Machine Learning,Parameters versus hyperparameters,10,0,deep_dive,0,3,3
+M011,Machine Learning,"Training, validation and test sets",11,1,deep_dive,0,7,3
+M012,Machine Learning,"Generalization, bias and variance",12,1,worked_derivation,0,9,4
+M013,Machine Learning,Problem definition and target selection,13,0,deep_dive,1,3,3
+M014,Machine Learning,Dataset collection and provenance,14,0,deep_dive,1,3,3
+M015,Machine Learning,Exploratory data analysis,15,1,deep_dive,1,7,3
+M016,Machine Learning,Missing-data mechanisms,16,1,deep_dive,1,6,3
+M017,Machine Learning,Missing-value imputation,17,1,deep_dive,1,6,3
+M018,Machine Learning,Categorical encoding,18,1,deep_dive,1,6,3
+M019,Machine Learning,Scaling and normalization,19,0,worked_derivation,1,5,4
+M020,Machine Learning,Outlier detection and treatment,20,0,deep_dive,1,3,3
+M021,Machine Learning,Feature engineering,21,0,deep_dive,1,3,3
+M022,Machine Learning,Feature selection,22,0,deep_dive,1,3,3
+M023,Machine Learning,Data leakage and target leakage,23,1,worked_derivation,1,7,4
+M024,Machine Learning,Dataset splitting and cross-validation,24,1,worked_derivation,1,8,4
+M025,Machine Learning,Ordinary least squares regression,25,0,deep_dive,1,3,3
+M026,Machine Learning,Linear regression assumptions,26,0,deep_dive,1,3,3
+M027,Machine Learning,Polynomial regression,27,0,deep_dive,1,3,3
+M028,Machine Learning,Ridge regression,28,0,deep_dive,1,3,3
+M029,Machine Learning,Lasso regression,29,0,deep_dive,1,3,3
+M030,Machine Learning,Elastic Net regression,30,0,deep_dive,1,3,3
+M031,Machine Learning,Robust regression,31,0,deep_dive,1,3,3
+M032,Machine Learning,Decision-tree regression,32,0,worked_derivation,1,4,4
+M033,Machine Learning,Random-forest regression,33,0,worked_derivation,1,4,4
+M034,Machine Learning,Gradient-boosted regression trees,34,0,worked_derivation,1,5,4
+M035,Machine Learning,Quantile regression,35,0,deep_dive,1,3,3
+M036,Machine Learning,Multioutput regression,36,0,deep_dive,1,3,3
+M037,Machine Learning,Binary and multiclass classification,37,1,worked_derivation,1,8,4
+M038,Machine Learning,Logistic regression,38,1,worked_derivation,1,10,4
+M039,Machine Learning,Softmax and multinomial logistic regression,39,0,worked_derivation,1,6,4
+M040,Machine Learning,K-nearest neighbours,40,0,deep_dive,1,2,3
+M041,Machine Learning,Gaussian Naive Bayes,41,0,worked_derivation,1,3,4
+M042,Machine Learning,Multinomial Naive Bayes,42,0,deep_dive,1,2,3
+M043,Machine Learning,Decision-tree classification,43,0,deep_dive,1,2,3
+M044,Machine Learning,Random-forest classification,44,0,foundational,1,2,3
+M045,Machine Learning,Support vector machines,45,0,deep_dive,1,3,3
+M046,Machine Learning,Kernel methods intuition,46,0,deep_dive,1,2,3
+M047,Machine Learning,Class imbalance and resampling,47,1,worked_derivation,1,6,4
+M048,Machine Learning,Probability calibration,48,1,worked_derivation,1,10,4
+M049,Machine Learning,Bagging and bootstrap aggregation,49,0,deep_dive,1,2,3
+M050,Machine Learning,Boosting intuition,50,0,deep_dive,1,3,3
+M051,Machine Learning,Gradient boosting (GBDT),51,0,worked_derivation,1,3,4
+M052,Machine Learning,XGBoost fundamentals,52,0,foundational,1,0,3
+M053,Machine Learning,LightGBM or CatBoost fundamentals,53,0,foundational,1,0,3
+M054,Machine Learning,Hyperparameter search: grid and random,54,0,foundational,1,0,3
+M055,Machine Learning,Bayesian hyperparameter optimization,55,0,worked_derivation,1,2,4
+M056,Machine Learning,ML pipelines and preprocessing leakage,56,1,worked_derivation,2,9,4
+M057,Machine Learning,K-means clustering,57,0,foundational,2,1,3
+M058,Machine Learning,Hierarchical clustering,58,0,foundational,2,1,3
+M059,Machine Learning,DBSCAN and density clustering,59,0,foundational,2,1,3
+M060,Machine Learning,Cluster evaluation and validity,60,0,foundational,2,2,3
+M061,Machine Learning,Principal component analysis,61,0,foundational,2,0,3
+M062,Machine Learning,Singular-value decomposition in ML,62,0,foundational,2,0,3
+M063,Machine Learning,Anomaly detection with Isolation Forest,63,0,foundational,2,1,3
+M064,Machine Learning,Association rules and market-basket patterns,64,0,foundational,2,0,3
+M065,Machine Learning,Matrix factorization for recommenders,65,0,foundational,2,1,3
+M066,Machine Learning,"Regression metrics: MAE, MSE, RMSE and R²",66,0,deep_dive,2,2,3
+M067,Machine Learning,"Classification metrics: precision, recall and F1",67,1,worked_derivation,2,10,4
+M068,Machine Learning,Confusion matrices and threshold selection,68,0,foundational,2,0,3
+M069,Machine Learning,ROC-AUC and precision-recall curves,69,0,worked_derivation,2,3,4
+M070,Machine Learning,Stratification and grouped validation,70,1,worked_derivation,2,7,4
+M071,Machine Learning,Time-aware validation and backtesting,71,1,worked_derivation,2,7,4
+M072,Machine Learning,Learning curves and error analysis,72,0,foundational,2,1,3
+M073,Machine Learning,Feature importance and permutation importance,73,0,foundational,4,1,3
+M074,Machine Learning,SHAP and local explainability basics,74,0,foundational,4,0,3
+M075,Machine Learning,Experiment tracking and reproducibility,75,0,foundational,4,1,3
+M076,Machine Learning,Time-series forecasting foundations,76,0,foundational,4,0,3
+M077,Machine Learning,Recommendation-system evaluation,77,0,foundational,4,2,3
+M078,Machine Learning,Concept drift and online learning,78,1,worked_derivation,4,9,4
+M079,Machine Learning,Active learning and human labelling,79,0,foundational,4,0,3
+M080,Machine Learning,Adaptive learning and knowledge tracing,80,1,worked_derivation,4,6,4
+M081,Machine Learning,Markov decision processes,81,0,foundational,5,1,3
+M082,Machine Learning,Q-learning and exploration/exploitation,82,0,foundational,5,1,3
+M083,Machine Learning,Causal inference and confounding,83,0,foundational,5,0,3
+M084,Machine Learning,Uncertainty estimation and calibration,84,0,worked_derivation,5,5,4
+M085,Machine Learning,"Fairness, privacy and responsible ML",85,0,foundational,5,0,3
+D001,Deep Learning,Why deep learning learns representations,1,0,deep_dive,2,2,3
+D002,Deep Learning,Perceptrons and linear units,2,1,deep_dive,2,6,3
+D003,Deep Learning,Multilayer perceptrons (MLPs),3,1,deep_dive,2,7,3
+D004,Deep Learning,"Weights, biases and hidden layers",4,0,worked_derivation,2,3,4
+D005,Deep Learning,"Tensor shapes, ranks and batches",5,1,deep_dive,2,6,3
+D006,Deep Learning,Matrix multiplication in neural networks,6,0,worked_derivation,2,3,4
+D007,Deep Learning,"Activation functions: sigmoid, tanh and ReLU",7,0,deep_dive,2,2,3
+D008,Deep Learning,"GELU, SiLU and modern activations",8,0,deep_dive,2,2,3
+D009,Deep Learning,Output heads and task-specific losses,9,0,worked_derivation,2,3,4
+D010,Deep Learning,Forward propagation,10,1,deep_dive,2,6,3
+D011,Deep Learning,"Loss functions: MSE, cross-entropy and BCE",11,1,worked_derivation,2,9,4
+D012,Deep Learning,Backpropagation intuition,12,1,worked_derivation,2,8,4
+D013,Deep Learning,Chain rule through computation graphs,13,0,worked_derivation,2,5,4
+D014,Deep Learning,Automatic differentiation (autograd),14,0,deep_dive,2,4,3
+D015,Deep Learning,Gradient descent and stochastic gradients,15,1,worked_derivation,2,7,4
+D016,Deep Learning,SGD with momentum,16,0,worked_derivation,2,4,4
+D017,Deep Learning,Adam and AdamW optimizers,17,0,worked_derivation,2,4,4
+D018,Deep Learning,Learning rate schedules and warm-up,18,0,deep_dive,2,3,3
+D019,Deep Learning,"Batch size, epochs and gradient accumulation",19,0,worked_derivation,2,4,4
+D020,Deep Learning,Weight initialization,20,0,deep_dive,2,3,3
+D021,Deep Learning,Dropout and weight decay,21,0,deep_dive,2,2,3
+D022,Deep Learning,Gradient clipping and exploding gradients,22,0,worked_derivation,2,3,4
+D023,Deep Learning,PyTorch tensor operations,23,0,deep_dive,2,3,3
+D024,Deep Learning,Autograd practice with custom expressions,24,0,deep_dive,2,3,3
+D025,Deep Learning,Building models with nn.Module,25,0,deep_dive,2,3,3
+D026,Deep Learning,Custom datasets and DataLoaders,26,0,deep_dive,2,2,3
+D027,Deep Learning,Training and validation loops,27,1,worked_derivation,2,8,4
+D028,Deep Learning,Loss curves and training diagnostics,28,0,deep_dive,2,3,3
+D029,Deep Learning,Checkpointing and model state dictionaries,29,0,deep_dive,2,3,3
+D030,Deep Learning,Evaluation mode and no_grad,30,0,deep_dive,2,4,3
+D031,Deep Learning,GPU / MPS / CUDA device placement,31,0,deep_dive,2,2,3
+D032,Deep Learning,Mixed precision and memory basics,32,0,worked_derivation,2,5,4
+D033,Deep Learning,Images as tensors and colour channels,33,0,deep_dive,2,2,3
+D034,Deep Learning,Convolution kernels and receptive fields,34,0,worked_derivation,2,4,4
+D035,Deep Learning,"Stride, padding and pooling",35,0,deep_dive,2,2,3
+D036,Deep Learning,CNN blocks and feature hierarchies,36,0,deep_dive,2,4,3
+D037,Deep Learning,Image augmentation,37,0,deep_dive,2,2,3
+D038,Deep Learning,Transfer learning and pretrained vision backbones,38,0,deep_dive,2,2,3
+D039,Deep Learning,ResNet and residual connections,39,0,deep_dive,2,2,3
+D040,Deep Learning,Vision Transformers overview,40,0,deep_dive,2,3,3
+D041,Deep Learning,Object detection fundamentals,41,0,deep_dive,3,2,3
+D042,Deep Learning,Image segmentation fundamentals,42,0,foundational,3,2,3
+D043,Deep Learning,Sequence data and variable lengths,43,0,foundational,3,2,3
+D044,Deep Learning,RNN computation and hidden states,44,0,deep_dive,3,3,3
+D045,Deep Learning,Vanishing and exploding gradients in RNNs,45,0,worked_derivation,3,4,4
+D046,Deep Learning,LSTM gates and memory cells,46,0,deep_dive,3,5,3
+D047,Deep Learning,GRU architecture,47,0,deep_dive,3,3,3
+D048,Deep Learning,Seq2seq encoder-decoder models,48,0,foundational,3,2,3
+D049,Deep Learning,Teacher forcing,49,0,foundational,3,2,3
+D050,Deep Learning,Attention before transformers,50,0,worked_derivation,3,5,4
+D051,Deep Learning,Temporal evaluation and sequence masking,51,0,deep_dive,3,3,3
+D052,Deep Learning,Text preprocessing and token IDs,52,0,worked_derivation,3,3,4
+D053,Deep Learning,"Tokenization: BPE, WordPiece and SentencePiece",53,0,deep_dive,3,2,3
+D054,Deep Learning,Embeddings and embedding lookup,54,0,worked_derivation,3,4,4
+D055,Deep Learning,Positional encodings and position embeddings,55,0,worked_derivation,3,6,4
+D056,Deep Learning,"Attention query, key and value projections",56,0,worked_derivation,3,4,4
+D057,Deep Learning,Scaled dot-product attention,57,0,deep_dive,3,3,3
+D058,Deep Learning,Multi-head attention,58,0,deep_dive,3,3,3
+D059,Deep Learning,Self-attention versus cross-attention,59,0,deep_dive,3,3,3
+D060,Deep Learning,Causal masking and padding masks,60,0,foundational,3,1,3
+D061,Deep Learning,Transformer encoder block,61,0,foundational,3,2,3
+D062,Deep Learning,Transformer decoder block,62,0,foundational,3,2,3
+D063,Deep Learning,Layer normalization and residual connections,63,0,worked_derivation,3,4,4
+D064,Deep Learning,Next-token prediction and language-model pretraining,64,0,deep_dive,3,2,3
+D065,Deep Learning,"Decoding: greedy, temperature, top-k and top-p",65,0,foundational,3,1,3
+D066,Deep Learning,Autoencoders,66,0,foundational,3,1,3
+D067,Deep Learning,Variational autoencoders,67,0,foundational,3,1,3
+D068,Deep Learning,Generative adversarial networks,68,0,foundational,3,1,3
+D069,Deep Learning,Diffusion models and denoising,69,0,foundational,3,1,3
+D070,Deep Learning,Contrastive and self-supervised representation learning,70,0,foundational,3,1,3
+D071,Deep Learning,Fine-tuning pretrained networks,71,0,deep_dive,3,3,3
+D072,Deep Learning,LoRA and parameter-efficient fine-tuning,72,0,deep_dive,3,4,3
+D073,Deep Learning,Quantization and model compression,73,0,foundational,4,2,3
+D074,Deep Learning,Prompting versus fine-tuning versus RAG,74,0,worked_derivation,4,6,4
+D075,Deep Learning,Distributed-training concepts,75,0,foundational,4,1,3
+D076,Deep Learning,Attention complexity and KV caching,76,0,worked_derivation,4,4,4
+D077,Deep Learning,"Benchmarks, ablations and evaluation leakage",77,0,deep_dive,4,4,3
+D078,Deep Learning,"Robustness, adversarial inputs and distribution shift",78,0,deep_dive,4,2,3
+D079,Deep Learning,Knowledge distillation,79,0,foundational,4,1,3
+D080,Deep Learning,Scaling laws and compute-data trade-offs,80,0,foundational,4,1,3
+D081,Deep Learning,RLHF and preference optimization overview,81,0,deep_dive,5,2,3
+D082,Deep Learning,Multimodal representation learning,82,0,foundational,5,1,3
+D083,Deep Learning,Model serving and inference batching,83,0,deep_dive,5,3,3
+D084,Deep Learning,"Profiling FLOPs, memory and latency",84,0,deep_dive,5,5,3
+D085,Deep Learning,Neural interpretability and mechanistic analysis,85,0,foundational,5,2,3
+X001,Mathematics,"Fractions, ratios and proportions",1,0,deep_dive,0,2,3
+X002,Mathematics,"Powers, roots and scientific notation",2,0,deep_dive,0,2,3
+X003,Mathematics,Logarithms and exponentials,3,0,deep_dive,0,2,3
+X004,Mathematics,Algebraic expressions and simplification,4,0,deep_dive,0,2,3
+X005,Mathematics,Linear equations and inequalities,5,0,deep_dive,0,2,3
+X006,Mathematics,Quadratics and polynomials,6,0,deep_dive,0,2,3
+X007,Mathematics,"Functions, domains and ranges",7,0,deep_dive,0,2,3
+X008,Mathematics,Inverse and composite functions,8,0,deep_dive,0,2,3
+X009,Mathematics,"Graphs, slopes and intercepts",9,0,worked_derivation,0,3,4
+X010,Mathematics,Trigonometric fundamentals,10,0,deep_dive,0,3,3
+X011,Mathematics,Scalars and vectors,11,1,worked_derivation,0,8,4
+X012,Mathematics,Vector addition and scalar multiplication,12,0,worked_derivation,0,4,4
+X013,Mathematics,Vector norms and distances,13,0,worked_derivation,0,5,4
+X014,Mathematics,Dot products and projections,14,1,worked_derivation,0,8,4
+X015,Mathematics,Cosine similarity and angles,15,0,deep_dive,0,2,3
+X016,Mathematics,Cross products and geometric intuition,16,0,deep_dive,0,3,3
+X017,Mathematics,"Matrices, shapes and notation",17,1,deep_dive,0,6,3
+X018,Mathematics,Matrix addition and multiplication,18,1,worked_derivation,0,7,4
+X019,Mathematics,Matrix transpose and symmetric matrices,19,0,worked_derivation,0,4,4
+X020,Mathematics,"Rank, linear dependence and span",20,0,deep_dive,0,2,3
+X021,Mathematics,Matrix inverse and solving linear systems,21,0,deep_dive,0,2,3
+X022,Mathematics,Eigenvalues and eigenvectors,22,0,worked_derivation,0,4,4
+X023,Mathematics,Singular-value decomposition (SVD),23,0,deep_dive,0,2,3
+X024,Mathematics,Limits and continuity,24,0,foundational,0,1,3
+X025,Mathematics,Derivatives and rates of change,25,1,worked_derivation,0,7,4
+X026,Mathematics,Derivative rules and product rule,26,0,deep_dive,1,2,3
+X027,Mathematics,Chain rule,27,1,worked_derivation,1,7,4
+X028,Mathematics,Partial derivatives,28,0,deep_dive,1,2,3
+X029,Mathematics,Gradient vectors and directional derivatives,29,0,worked_derivation,1,5,4
+X030,Mathematics,Jacobians,30,0,deep_dive,1,2,3
+X031,Mathematics,Hessians and second derivatives,31,0,worked_derivation,1,3,4
+X032,Mathematics,"Critical points, minima and maxima",32,0,foundational,1,1,3
+X033,Mathematics,Taylor series and local approximation,33,0,deep_dive,1,2,3
+X034,Mathematics,Integrals and area under curves,34,0,foundational,1,1,3
+X035,Mathematics,Fundamental theorem of calculus,35,0,foundational,1,1,3
+X036,Mathematics,Multivariable integration basics,36,0,foundational,1,1,3
+X037,Mathematics,"Sample spaces, events and set operations",37,0,foundational,1,1,3
+X038,Mathematics,Probability axioms and complements,38,0,deep_dive,1,2,3
+X039,Mathematics,Counting principles and combinations,39,0,foundational,1,1,3
+X040,Mathematics,Conditional probability,40,1,worked_derivation,1,8,4
+X041,Mathematics,Independence and dependence,41,0,foundational,1,1,3
+X042,Mathematics,Bayes' theorem,42,1,worked_derivation,1,7,4
+X043,Mathematics,Random variables and probability distributions,43,0,worked_derivation,1,3,4
+X044,Mathematics,Expectation and expected value,44,1,worked_derivation,1,7,4
+X045,Mathematics,"Variance, standard deviation and covariance",45,1,worked_derivation,1,8,4
+X046,Mathematics,"Bernoulli, binomial and categorical distributions",46,0,worked_derivation,1,3,4
+X047,Mathematics,Normal and lognormal distributions,47,0,worked_derivation,1,4,4
+X048,Mathematics,Poisson and exponential distributions,48,0,deep_dive,1,2,3
+X049,Mathematics,Law of large numbers and central limit theorem,49,0,foundational,1,1,3
+X050,Mathematics,Population versus sample,50,0,foundational,1,1,3
+X051,Mathematics,"Mean, median, quantiles and dispersion",51,0,foundational,1,0,3
+X052,Mathematics,"Histograms, box plots and distribution shape",52,0,foundational,1,1,3
+X053,Mathematics,Sampling strategies and selection bias,53,0,foundational,1,1,3
+X054,Mathematics,Estimators and sampling distributions,54,0,foundational,1,1,3
+X055,Mathematics,"Bias, variance and mean squared error",55,0,worked_derivation,1,3,4
+X056,Mathematics,Confidence intervals,56,0,foundational,2,0,3
+X057,Mathematics,Hypothesis testing and null hypotheses,57,0,deep_dive,2,2,3
+X058,Mathematics,"p-values, significance and effect size",58,0,foundational,2,0,3
+X059,Mathematics,Type I and Type II errors; statistical power,59,0,foundational,2,1,3
+X060,Mathematics,Bootstrap resampling,60,0,foundational,2,1,3
+X061,Mathematics,Correlation versus causation,61,0,foundational,2,0,3
+X062,Mathematics,Linear model residual analysis,62,0,foundational,2,0,3
+X063,Mathematics,Convex sets and convex functions,63,0,foundational,2,1,3
+X064,Mathematics,Constrained optimization and Lagrange multipliers,64,0,worked_derivation,2,2,4
+X065,Mathematics,Gradient descent as optimization,65,0,worked_derivation,2,2,4
+X066,Mathematics,Stochastic optimization intuition,66,0,foundational,2,1,3
+X067,Mathematics,Learning-rate and convergence concepts,67,0,foundational,2,0,3
+X068,Mathematics,Regularization as an optimization objective,68,0,worked_derivation,2,2,4
+X069,Mathematics,Entropy and information content,69,1,worked_derivation,2,9,4
+X070,Mathematics,Cross-entropy,70,1,worked_derivation,2,8,4
+X071,Mathematics,KL divergence,71,0,foundational,2,1,3
+X072,Mathematics,Maximum likelihood estimation,72,0,foundational,2,1,3
+X073,Mathematics,"Sets, relations and functions",73,0,foundational,2,0,3
+X074,Mathematics,Propositional logic and logical implication,74,0,foundational,2,1,3
+X075,Mathematics,Proof techniques: induction and contradiction,75,0,foundational,2,0,3
+X076,Mathematics,Combinatorics and elementary graph theory,76,0,foundational,3,1,3
+X077,Mathematics,Matrix conditioning and numerical stability,77,0,foundational,3,1,3
+X078,Mathematics,Floating-point arithmetic and rounding,78,0,foundational,3,0,3
+X079,Mathematics,Numerical differentiation and gradient checking,79,0,foundational,3,1,3
+X080,Mathematics,Numerical linear algebra and decomposition,80,0,foundational,3,0,3
+X081,Mathematics,Basic differential equations,81,0,foundational,3,0,3
+X082,Mathematics,Markov chains and transition matrices,82,0,foundational,3,0,3
+X083,Mathematics,Multivariate probability and covariance matrices,83,0,worked_derivation,3,3,4
+X084,Mathematics,Bayesian inference and posterior distributions,84,0,worked_derivation,3,3,4
+X085,Mathematics,Statistical learning theory and generalization bounds,85,0,worked_derivation,3,2,4
+A001,Agentic AI,What an AI agent is,1,1,deep_dive,4,8,3
+A002,Agentic AI,Agents versus workflows,2,1,deep_dive,4,8,3
+A003,Agentic AI,LLM capabilities and failure modes,3,0,deep_dive,4,2,3
+A004,Agentic AI,Tokens and context windows in applications,4,0,deep_dive,4,3,3
+A005,Agentic AI,"System, developer and user instructions",5,0,deep_dive,4,2,3
+A006,Agentic AI,Prompt design and task specification,6,1,deep_dive,4,6,3
+A007,Agentic AI,Few-shot prompting and examples,7,0,deep_dive,4,3,3
+A008,Agentic AI,Structured generation and JSON schemas,8,1,deep_dive,4,7,3
+A009,Agentic AI,Reasoning traces versus observable evidence,9,0,deep_dive,4,2,3
+A010,Agentic AI,LLM API request-response lifecycle,10,0,deep_dive,4,4,3
+A011,Agentic AI,"Model choice, cost, latency and quality",11,0,deep_dive,4,4,3
+A012,Agentic AI,Tool/function calling contracts,12,1,deep_dive,4,8,3
+A013,Agentic AI,Tool argument validation,13,0,deep_dive,4,6,3
+A014,Agentic AI,Tool execution and observation loops,14,0,deep_dive,4,5,3
+A015,Agentic AI,"Tool errors, retries and timeouts",15,1,worked_derivation,4,8,4
+A016,Agentic AI,Idempotency and side-effect control,16,0,deep_dive,4,3,3
+A017,Agentic AI,Parallel and sequential tool calls,17,0,deep_dive,4,5,3
+A018,Agentic AI,"MCP tools, resources and prompts",18,0,deep_dive,4,6,3
+A019,Agentic AI,External API authentication and secret handling,19,0,deep_dive,4,4,3
+A020,Agentic AI,Embeddings for retrieval,20,0,worked_derivation,4,9,4
+A021,Agentic AI,Text extraction and document parsing,21,0,deep_dive,4,2,3
+A022,Agentic AI,Document chunking and overlap,22,0,deep_dive,4,2,3
+A023,Agentic AI,Vector indexes and vector databases,23,0,deep_dive,4,5,3
+A024,Agentic AI,"Cosine similarity, dot product and distance",24,0,deep_dive,4,3,3
+A025,Agentic AI,"Keyword, semantic and hybrid search",25,0,deep_dive,4,2,3
+A026,Agentic AI,Reranking and top-k selection,26,0,deep_dive,4,2,3
+A027,Agentic AI,Grounded answers and source citations,27,1,deep_dive,4,8,3
+A028,Agentic AI,RAG evaluation and failure analysis,28,0,deep_dive,4,7,3
+A029,Agentic AI,Conversation state and session context,29,0,deep_dive,4,2,3
+A030,Agentic AI,Short-term versus long-term memory,30,0,deep_dive,4,4,3
+A031,Agentic AI,Memory summarization and compaction,31,0,deep_dive,4,4,3
+A032,Agentic AI,Persistent storage for agent state,32,0,deep_dive,4,7,3
+A033,Agentic AI,Semantic memory retrieval,33,0,deep_dive,4,7,3
+A034,Agentic AI,User preferences and consent,34,0,deep_dive,4,2,3
+A035,Agentic AI,Memory updates and conflict resolution,35,0,deep_dive,4,4,3
+A036,Agentic AI,State machines and deterministic transitions,36,0,deep_dive,4,2,3
+A037,Agentic AI,Task decomposition and dependency graphs,37,0,deep_dive,4,3,3
+A038,Agentic AI,Plan-act-observe loops,38,0,deep_dive,4,2,3
+A039,Agentic AI,Workflow orchestration frameworks,39,0,deep_dive,4,3,3
+A040,Agentic AI,Graph-based agent workflows,40,0,deep_dive,4,6,3
+A041,Agentic AI,Human-in-the-loop approvals,41,0,deep_dive,4,2,3
+A042,Agentic AI,"Checkpointing, resume and compensation",42,0,deep_dive,4,3,3
+A043,Agentic AI,Single-agent versus multi-agent trade-offs,43,0,deep_dive,4,5,3
+A044,Agentic AI,Agent role separation and delegation,44,0,deep_dive,4,4,3
+A045,Agentic AI,Multi-agent message passing and handoffs,45,0,deep_dive,4,5,3
+A046,Agentic AI,Task success metrics and acceptance tests,46,0,deep_dive,4,3,3
+A047,Agentic AI,Golden datasets and regression evaluations,47,0,deep_dive,4,5,3
+A048,Agentic AI,Trace inspection and observability,48,0,foundational,4,2,3
+A049,Agentic AI,Prompt injection and untrusted content,49,0,deep_dive,4,3,3
+A050,Agentic AI,Permissions and least-privilege tool access,50,0,deep_dive,4,4,3
+A051,Agentic AI,"Data privacy, retention and consent",51,0,foundational,4,1,3
+A052,Agentic AI,Hallucination checking and abstention,52,0,foundational,4,1,3
+A053,Agentic AI,"Guardrails, validators and schema enforcement",53,0,deep_dive,4,3,3
+A054,Agentic AI,Adversarial and reliability testing,54,0,foundational,4,2,3
+A055,Agentic AI,Human review and escalation policies,55,0,foundational,4,1,3
+A056,Agentic AI,Async execution and concurrency control,56,0,foundational,4,1,3
+A057,Agentic AI,Queue-backed and long-running agents,57,0,deep_dive,4,3,3
+A058,Agentic AI,Browser and computer-use agents,58,0,deep_dive,4,3,3
+A059,Agentic AI,Code-writing agents and test-driven loops,59,0,deep_dive,4,3,3
+A060,Agentic AI,Multi-step research and evidence provenance,60,0,foundational,4,1,3
+A061,Agentic AI,"Cost budgeting, caching and routing",61,0,foundational,4,1,3
+A062,Agentic AI,Agent deployment and monitoring,62,0,deep_dive,4,4,3
+A063,Agentic AI,Agent-to-agent protocol foundations,63,0,deep_dive,4,3,3
+A064,Agentic AI,Evaluation of multi-agent benefit,64,0,deep_dive,4,5,3
+A065,Agentic AI,Autonomy boundaries and accountable design,65,0,deep_dive,4,3,3
+E001,Python APIs and ML Systems,"Python syntax, expressions and types",1,0,deep_dive,0,3,3
+E002,Python APIs and ML Systems,"Variables, control flow and loops",2,0,deep_dive,0,3,3
+E003,Python APIs and ML Systems,"Functions, arguments and return values",3,1,deep_dive,0,7,3
+E004,Python APIs and ML Systems,"Lists, tuples, sets and dictionaries",4,0,deep_dive,0,3,3
+E005,Python APIs and ML Systems,List comprehensions and generators,5,0,deep_dive,0,3,3
+E006,Python APIs and ML Systems,"Modules, imports and package structure",6,1,deep_dive,0,7,3
+E007,Python APIs and ML Systems,File I/O and pathlib,7,0,deep_dive,0,3,3
+E008,Python APIs and ML Systems,Exceptions and error handling,8,1,deep_dive,0,6,3
+E009,Python APIs and ML Systems,"Classes, objects and dataclasses",9,0,deep_dive,0,3,3
+E010,Python APIs and ML Systems,Type hints and static checking basics,10,1,deep_dive,0,6,3
+E011,Python APIs and ML Systems,Virtual environments and dependencies,11,0,deep_dive,0,3,3
+E012,Python APIs and ML Systems,Python iterators and context managers,12,0,deep_dive,0,3,3
+E013,Python APIs and ML Systems,"Asyncio, coroutines and await",13,0,deep_dive,0,3,3
+E014,Python APIs and ML Systems,NumPy arrays and vectorized operations,14,1,worked_derivation,0,9,4
+E015,Python APIs and ML Systems,Pandas DataFrames and groupby,15,1,deep_dive,0,7,3
+E016,Python APIs and ML Systems,Time and space complexity (Big-O),16,1,worked_derivation,0,8,4
+E017,Python APIs and ML Systems,"Arrays, stacks, queues and linked lists",17,0,deep_dive,0,3,3
+E018,Python APIs and ML Systems,"Hash tables, dictionaries and sets internals",18,0,deep_dive,0,3,3
+E019,Python APIs and ML Systems,"Trees, binary search trees and heaps",19,0,deep_dive,0,4,3
+E020,Python APIs and ML Systems,"Graphs, BFS and DFS",20,1,worked_derivation,0,9,4
+E021,Python APIs and ML Systems,Sorting and binary search,21,0,deep_dive,1,2,3
+E022,Python APIs and ML Systems,Recursion and dynamic programming,22,0,deep_dive,1,3,3
+E023,Python APIs and ML Systems,Greedy algorithms and trade-offs,23,0,deep_dive,1,2,3
+E024,Python APIs and ML Systems,Object-oriented design and interfaces,24,0,deep_dive,1,2,3
+E025,Python APIs and ML Systems,"Operating systems, processes and threads",25,0,deep_dive,1,3,3
+E026,Python APIs and ML Systems,"CSV, JSON and Parquet formats",26,0,deep_dive,1,2,3
+E027,Python APIs and ML Systems,"Data types, schema design and validation",27,1,deep_dive,1,7,3
+E028,Python APIs and ML Systems,Relational database concepts,28,0,deep_dive,1,2,3
+E029,Python APIs and ML Systems,"SQL SELECT, WHERE and ORDER BY",29,0,deep_dive,1,3,3
+E030,Python APIs and ML Systems,SQL JOIN and GROUP BY,30,0,deep_dive,1,3,3
+E031,Python APIs and ML Systems,Database indexes and query plans,31,0,deep_dive,1,3,3
+E032,Python APIs and ML Systems,Transactions and ACID principles,32,0,deep_dive,1,2,3
+E033,Python APIs and ML Systems,SQLite and PostgreSQL fundamentals,33,0,deep_dive,1,3,3
+E034,Python APIs and ML Systems,Data visualization with Matplotlib,34,0,deep_dive,1,2,3
+E035,Python APIs and ML Systems,Statistical plots and diagnostic visualizations,35,0,deep_dive,1,2,3
+E036,Python APIs and ML Systems,Data pipelines and ETL basics,36,0,deep_dive,5,4,3
+E037,Python APIs and ML Systems,"Data privacy, governance and versioned datasets",37,0,deep_dive,5,2,3
+E038,Python APIs and ML Systems,"HTTP methods, status codes and headers",38,0,deep_dive,5,2,3
+E039,Python APIs and ML Systems,REST API resource design,39,0,deep_dive,5,3,3
+E040,Python APIs and ML Systems,"FastAPI routes, parameters and schemas",40,0,deep_dive,5,4,3
+E041,Python APIs and ML Systems,Pydantic validation and serialization,41,0,foundational,5,2,3
+E042,Python APIs and ML Systems,Authentication versus authorization,42,0,foundational,5,1,3
+E043,Python APIs and ML Systems,"API keys, environment variables and secret storage",43,0,deep_dive,5,5,3
+E044,Python APIs and ML Systems,Asynchronous API calls and timeouts,44,0,deep_dive,5,3,3
+E045,Python APIs and ML Systems,"Rate limits, retries and exponential backoff",45,0,foundational,5,1,3
+E046,Python APIs and ML Systems,Model inference endpoints and input contracts,46,0,foundational,5,1,3
+E047,Python APIs and ML Systems,Client-server architecture and frontend integration,47,0,foundational,5,1,3
+E048,Python APIs and ML Systems,"Git commits, branches and merging",48,0,foundational,5,2,3
+E049,Python APIs and ML Systems,GitHub repositories and pull requests,49,0,foundational,5,2,3
+E050,Python APIs and ML Systems,README writing and reproducible setup,50,0,foundational,5,2,3
+E051,Python APIs and ML Systems,Unit tests and pytest,51,0,foundational,5,0,3
+E052,Python APIs and ML Systems,Integration and API tests,52,0,foundational,5,1,3
+E053,Python APIs and ML Systems,"Debugging, logging and stack traces",53,0,foundational,5,2,3
+E054,Python APIs and ML Systems,"Code review, refactoring and style",54,0,foundational,5,0,3
+E055,Python APIs and ML Systems,Continuous integration fundamentals,55,0,foundational,5,0,3
+E056,Python APIs and ML Systems,Scientific notebooks versus production scripts,56,0,foundational,5,0,3
+E057,Python APIs and ML Systems,Experiment tracking and configuration,57,0,foundational,5,0,3
+E058,Python APIs and ML Systems,Model serialization and artifact registries,58,0,foundational,5,0,3
+E059,Python APIs and ML Systems,Data and model versioning,59,0,foundational,5,0,3
+E060,Python APIs and ML Systems,Reproducible environments and random seeds,60,0,foundational,5,1,3
+E061,Python APIs and ML Systems,Training pipelines and automated workflows,61,0,deep_dive,5,3,3
+E062,Python APIs and ML Systems,Model deployment strategies,62,0,foundational,5,0,3
+E063,Python APIs and ML Systems,"Monitoring predictions, errors and drift",63,0,deep_dive,5,5,3
+E064,Python APIs and ML Systems,Retraining triggers and rollback plans,64,0,foundational,5,0,3
+E065,Python APIs and ML Systems,Docker containers and images,65,0,foundational,5,1,3
+E066,Python APIs and ML Systems,"Model testing, fairness and responsible release",66,0,foundational,5,1,3
+E067,Python APIs and ML Systems,Linux shell and command-line workflows,67,0,foundational,5,1,3
+E068,Python APIs and ML Systems,"Networking basics, DNS and TLS",68,0,foundational,5,0,3
+E069,Python APIs and ML Systems,"Cloud compute, storage and cost concepts",69,0,deep_dive,5,3,3
+E070,Python APIs and ML Systems,"GPU hardware, memory and profiling",70,0,deep_dive,5,3,3
+E071,Python APIs and ML Systems,"Concurrency, queues and background jobs",71,0,foundational,5,0,3
+E072,Python APIs and ML Systems,Caching and latency optimization,72,0,deep_dive,5,2,3
+E073,Python APIs and ML Systems,"Service observability, metrics and tracing",73,0,foundational,5,1,3
+E074,Python APIs and ML Systems,Infrastructure configuration and deployment environments,74,0,foundational,5,0,3
+E075,Python APIs and ML Systems,Security principles and threat modelling,75,0,foundational,5,0,3
+E076,Python APIs and ML Systems,Software architecture and modular design,76,0,foundational,5,0,3
+E077,Python APIs and ML Systems,Research-paper reading and literature review,77,0,foundational,5,0,3
+E078,Python APIs and ML Systems,"Experiment design, baselines and ablation studies",78,0,foundational,5,0,3
+E079,Python APIs and ML Systems,Reproduction packages and technical reports,79,0,foundational,5,1,3
+E080,Python APIs and ML Systems,"Ethics, licensing and dataset/model documentation",80,0,foundational,5,0,3

@@ -1,0 +1,149 @@
+{
+  "catalog_topics": 400,
+  "lab_topics": 56,
+  "raw_event_rows": 6829,
+  "cleaned_event_rows": 6755,
+  "duplicate_rows_removed": 74,
+  "out_of_order_timestamp_pairs_raw": 3412,
+  "unique_learners": 72,
+  "overall_pass_rate": 0.47934863064396743,
+  "missingness_decomposition": {
+    "first_topic_attempts_total": 3132,
+    "prior_acc_topic_missing_on_first_attempt": 3132,
+    "prior_acc_topic_missing_on_repeat_telemetry": 60,
+    "first_learner_events_total": 72,
+    "prior_acc_all_missing_on_first_event": 72,
+    "prior_acc_all_missing_on_later_telemetry": 175,
+    "confidence_missing_total": 179
+  },
+  "leakage_feature_correlations_with_target": {
+    "post_session_quiz_score": 0.8319465742968126,
+    "next_attempt_passed_future": 0.44674362529228534,
+    "minutes_spent_in_session": -0.18414032457640966
+  },
+  "dag_summary": {
+    "num_lab_nodes": 56,
+    "num_edges": 60,
+    "num_roots": 9,
+    "roots": [
+      "A001",
+      "E003",
+      "E010",
+      "M009",
+      "X011",
+      "X017",
+      "X025",
+      "X040",
+      "X069"
+    ],
+    "num_leaves": 11,
+    "num_isolated_lab_nodes": 0,
+    "max_depth": 9,
+    "depth_distribution": {
+      "0": 9,
+      "1": 10,
+      "2": 10,
+      "3": 7,
+      "4": 6,
+      "5": 6,
+      "6": 5,
+      "7": 1,
+      "8": 1,
+      "9": 1
+    },
+    "backward_vs_relative_order_edges": [
+      {
+        "prerequisite": "D005",
+        "prereq_order": 5,
+        "dependent": "D002",
+        "dep_order": 2
+      },
+      {
+        "prerequisite": "M009",
+        "prereq_order": 9,
+        "dependent": "M003",
+        "dep_order": 3
+      },
+      {
+        "prerequisite": "M067",
+        "prereq_order": 67,
+        "dependent": "M047",
+        "dep_order": 47
+      }
+    ],
+    "cross_track_edges_count": 10,
+    "unmodeled_catalog_topics_count": 344
+  },
+  "cohorts": [
+    {
+      "cohort": "autumn_rollout",
+      "events": 2814,
+      "learners": 30,
+      "pass_rate": 0.44207533759772566,
+      "min_timestamp": "2026-08-31 06:43:00",
+      "max_timestamp": "2026-11-14 06:46:00",
+      "mean_difficulty": 2.2622601279317696
+    },
+    {
+      "cohort": "spring_pilot",
+      "events": 3941,
+      "learners": 42,
+      "pass_rate": 0.505962953565085,
+      "min_timestamp": "2026-06-01 19:27:00",
+      "max_timestamp": "2026-08-14 15:24:00",
+      "mean_difficulty": 2.217711240801827
+    }
+  ],
+  "monthly_progression": [
+    {
+      "cohort": "autumn_rollout",
+      "month": "2026-08",
+      "events": 7,
+      "pass_rate": 0.7142857142857143,
+      "mean_difficulty": 1.2857142857142858
+    },
+    {
+      "cohort": "autumn_rollout",
+      "month": "2026-09",
+      "events": 1287,
+      "pass_rate": 0.4887334887334887,
+      "mean_difficulty": 1.8484848484848484
+    },
+    {
+      "cohort": "autumn_rollout",
+      "month": "2026-10",
+      "events": 1381,
+      "pass_rate": 0.4011585807385952,
+      "mean_difficulty": 2.608979000724113
+    },
+    {
+      "cohort": "autumn_rollout",
+      "month": "2026-11",
+      "events": 139,
+      "pass_rate": 0.4028776978417266,
+      "mean_difficulty": 2.697841726618705
+    },
+    {
+      "cohort": "spring_pilot",
+      "month": "2026-06",
+      "events": 1655,
+      "pass_rate": 0.513595166163142,
+      "mean_difficulty": 1.7879154078549848
+    },
+    {
+      "cohort": "spring_pilot",
+      "month": "2026-07",
+      "events": 2016,
+      "pass_rate": 0.5,
+      "mean_difficulty": 2.519345238095238
+    },
+    {
+      "cohort": "spring_pilot",
+      "month": "2026-08",
+      "events": 270,
+      "pass_rate": 0.5037037037037037,
+      "mean_difficulty": 2.6
+    }
+  ],
+  "non_blind_holdout_caveat": "Descriptive statistics for autumn_rollout were inspected during data auditing. Therefore, autumn_rollout is a strictly isolated prospective holdout (zero fitting, tuning, or calibration access) rather than a completely blind evaluation set."
+}

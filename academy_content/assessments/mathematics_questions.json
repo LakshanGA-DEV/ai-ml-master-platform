@@ -1,0 +1,4813 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X001-01",
+    "topic_id": "X001",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Cohort A has 100 events with 80% pass rate; Cohort B has 300 events with 40% pass rate. What is the exact overall pass rate?",
+    "choices": [
+      "A. 60%",
+      "B. 50%",
+      "C. 55%",
+      "D. 45%"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X001-02",
+    "topic_id": "X001",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If a model predicts probability p = 0.80, what are the corresponding predicted odds p / (1 - p)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X001-03",
+    "topic_id": "X001",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A metric script computes `precision = tp / (tp + fp)` and crashes with ZeroDivisionError on a threshold where the model predicts all negatives. What is the cleanest engineering fix?",
+    "choices": [
+      "A. Explicitly guard `tp + fp == 0` with a documented policy (e.g., return 0.0 and log zero predicted positives).",
+      "B. Drop all negative samples.",
+      "C. Catch all Exceptions silently and return 1.0.",
+      "D. Add 1 to tp and fp always."
+    ],
+    "code_context": "precision = tp / (tp + fp)",
+    "estimated_required_knowledge": [
+      "X001",
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X002-01",
+    "topic_id": "X002",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Simplify (2e-3)^2 * (5e5) and express the exact result as a decimal number.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X002-02",
+    "topic_id": "X002",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In scaled dot-product attention, why do we divide QK^T by sqrt(d_k) rather than d_k?",
+    "choices": [
+      "A. Because d_k can be negative.",
+      "B. Because sqrt(d_k) is faster to compute than d_k.",
+      "C. Because the standard deviation of a sum of d_k unit-variance terms grows as sqrt(d_k), not d_k.",
+      "D. Because dividing by d_k makes gradients infinite."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X002",
+      "D056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X002-03",
+    "topic_id": "X002",
+    "difficulty": "Advanced",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under Xavier initialization for a layer with fan_in = 100 and fan_out = 100, what is the standard deviation sqrt(2 / (fan_in + fan_out))?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X003-01",
+    "topic_id": "X003",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do ML engineers maximize log-likelihood sum_i ln(p_i) instead of raw likelihood prod_i p_i?",
+    "choices": [
+      "A. Logs change the location of the maximum to a better point.",
+      "B. Raw likelihood cannot be differentiated.",
+      "C. Logs make non-convex problems convex.",
+      "D. Logs turn tiny products that underflow float64 into numerically stable sums while preserving the exact argmax."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X003-02",
+    "topic_id": "X003",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If a model's natural-log cross-entropy on a validation corpus is 1.6094 (\u2248 ln 5), what is its perplexity exp(CE)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X003",
+      "X070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X003-03",
+    "topic_id": "X003",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Evaluating `np.log(1 + np.exp(z))` on z = 800.0 returns `inf` in float64. Which algebraically equivalent expression avoids overflow?",
+    "choices": [
+      "A. 1 / (1 + np.exp(-z))",
+      "B. z + np.log(1 + np.exp(-z))",
+      "C. np.log(1) + np.log(np.exp(z))",
+      "D. np.exp(np.log(z))"
+    ],
+    "code_context": "loss = np.log(1.0 + np.exp(800.0))  # inf!",
+    "estimated_required_knowledge": [
+      "X003",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X004-01",
+    "topic_id": "X004",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which algebraic expansion enables vectorized pairwise squared Euclidean distance ||a - b||^2 via matrix multiplication?",
+    "choices": [
+      "A. ||a||^2 - ||b||^2",
+      "B. (||a|| - ||b||)^2",
+      "C. ||a||^2 + ||b||^2 + 2 a^T b",
+      "D. ||a||^2 + ||b||^2 - 2 a^T b"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X004",
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X004-02",
+    "topic_id": "X004",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given sum(x_i^2) = 120 and mean(x) = 4 across N = 5 samples, compute the population variance E[X^2] - (E[X])^2.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X004",
+      "X045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X004-03",
+    "topic_id": "X004",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Explain why computing variance via `np.mean(x**2) - np.mean(x)**2` can fail numerically on `x = 1e8 + np.array([1.0, 2.0, 3.0])`, and name the safer alternative.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X004",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X005-01",
+    "topic_id": "X005",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For linear classifier score z = 2*x_1 - 3*x_2 + 1, evaluate z at x = (2, 1).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X005-02",
+    "topic_id": "X005",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Solve the inequality -2*x + 6 >= 10 for the maximum valid value of x.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X005-03",
+    "topic_id": "X005",
+    "difficulty": "Advanced",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A logistic model outputs p = sigma(z). To classify as positive only when p >= 0.80, what minimum logit z is required (rounded to 4 decimal places)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X005",
+      "X003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X006-01",
+    "topic_id": "X006",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Find the exact minimizer w* of the convex quadratic f(w) = 2*w^2 - 8*w + 11.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X006-02",
+    "topic_id": "X006",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In second-order GBDT, a leaf minimizes f(w) = G*w + 0.5*(H + lambda)*w^2 with G = -3.0, H = 4.0, and lambda = 2.0. Compute the optimal leaf weight w*.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X006-03",
+    "topic_id": "X006",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You fit a degree-15 polynomial without regularization to 20 noisy data points. Train MSE drops to 0.001 while validation MSE explodes to 45.0. What phenomenon explains this?",
+    "choices": [
+      "A. High variance / overfitting (polynomial oscillation between training points)",
+      "B. Data leakage",
+      "C. Underfitting / high bias",
+      "D. Vanishing gradients"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X006",
+      "M012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X007-01",
+    "topic_id": "X007",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the exact range of the logistic sigmoid function sigma(z) = 1 / (1 + e^{-z}) over real inputs z in (-inf, +inf)?",
+    "choices": [
+      "A. (0, 1) open",
+      "B. (-1, 1) open",
+      "C. [0, 1] closed",
+      "D. [0, +inf)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X007-02",
+    "topic_id": "X007",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Is ReLU(x) = max(0, x) injective (one-to-one) on R?",
+    "choices": [
+      "A. Yes, because it is continuous.",
+      "B. No, all x <= 0 map to the same output 0.",
+      "C. Yes, every x maps to a unique output.",
+      "D. No, because it is unbounded."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X007-03",
+    "topic_id": "X007",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Calling `np.log(p)` on an array containing exact 0.0 produces `-inf`, breaking Brier/log-loss summaries. What is the standard domain-safe guard?",
+    "choices": [
+      "A. Clip p to [eps, 1 - eps] (e.g., eps=1e-7) before taking log.",
+      "B. Replace -inf with +100.",
+      "C. Take np.abs(p).",
+      "D. Delete all samples where p == 0."
+    ],
+    "code_context": "ll = -np.mean(y * np.log(p) + (1 - y) * np.log(1 - p))",
+    "estimated_required_knowledge": [
+      "X007",
+      "M048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X008-01",
+    "topic_id": "X008",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let f(x) = 3*x - 2 and g(x) = x^2. Compute the composite value (g o f)(4) = g(f(4)).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X008-02",
+    "topic_id": "X008",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does reversing `StandardScaler` and `log1p` in a pipeline (`log1p(StandardScaler(x))` instead of `StandardScaler(log1p(x))`) fail?",
+    "choices": [
+      "A. StandardScaler produces negative values (< -1), which fall outside the real domain x > -1 of log1p, producing NaNs.",
+      "B. StandardScaler removes all variance.",
+      "C. log1p only accepts integers.",
+      "D. Both orders give identical results."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X008",
+      "X007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X008-03",
+    "topic_id": "X008",
+    "difficulty": "Advanced",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A regression model predicts z_hat = log1p(price) = 2.302585. Invert the transform via expm1(z_hat) to recover predicted price.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X008",
+      "X003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-01",
+    "topic_id": "X009",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the slope m of the line passing through (2, 5) and (6, 13).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-02",
+    "topic_id": "X009",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the 4 points (1, 2), (2, 3), (3, 5), (4, 6), compute the exact 1D OLS slope m*.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-03",
+    "topic_id": "X009",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "On a reliability diagram (observed pass rate y vs. predicted probability x), a model follows y = 0.6*x + 0.2. What does this slope (< 1) indicate?",
+    "choices": [
+      "A. The model has ROC-AUC < 0.5.",
+      "B. The model is underconfident (predictions too close to 0.5).",
+      "C. The model is perfectly calibrated.",
+      "D. The model is overconfident (high predictions are too high and low predictions are too low)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X009",
+      "M048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-04",
+    "topic_id": "X009",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "In 1D linear regression predicting exam score from hours studied (observed range 5\u201320 hours), the fitted intercept is -12 points. Explain whether this invalidates the model and how centering x improves interpretability.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X010-01",
+    "topic_id": "X010",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a cosine annealing schedule lr(t) = lr_min + 0.5*(lr_max - lr_min)*(1 + cos(pi * t / T)) with lr_max = 0.1, lr_min = 0.0, what is lr(T / 2)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X010-02",
+    "topic_id": "X010",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must cyclical features like hour-of-day (0..23) be encoded with BOTH sin(2*pi*h/24) and cos(2*pi*h/24) rather than sin alone?",
+    "choices": [
+      "A. cos is faster to compute than sin.",
+      "B. sin can exceed 1.0.",
+      "C. sin alone is discontinuous at midnight.",
+      "D. sin alone is not injective over [0, 2*pi), mapping two distinct hours (e.g., 3:00 and 9:00) to identical values."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X010",
+      "X007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X010-03",
+    "topic_id": "X010",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A developer writes `np.cos(90)` expecting 0.0 and gets `-0.4481`. What caused the bug?",
+    "choices": [
+      "A. Float64 rounding error.",
+      "B. np.cos expects radians (pi/2), not degrees (90); use np.cos(np.deg2rad(90)).",
+      "C. Missing keepdims=True.",
+      "D. Cosine of 90 degrees is -0.4481."
+    ],
+    "code_context": "val = np.cos(90)  # -0.4480736...",
+    "estimated_required_knowledge": [
+      "X010",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-01",
+    "topic_id": "X011",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which NumPy shape represents a batch of 32 learner feature vectors, each having 12 features?",
+    "choices": [
+      "A. (32, 12)",
+      "B. (32,)",
+      "C. (12, 32, 1)",
+      "D. (12,)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-02",
+    "topic_id": "X011",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Normalize v = [6.0, 8.0] to a unit vector v_hat = v / ||v||_2. What is the first coordinate v_hat[0]?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-03",
+    "topic_id": "X011",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In NumPy, if `a` has shape (4, 1) and `b` has shape (1, 4), what is the shape of `a + b`?",
+    "choices": [
+      "A. (4, 4)",
+      "B. (4, 1)",
+      "C. ValueError",
+      "D. (4,)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X011",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-04",
+    "topic_id": "X011",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An embedding normalizer `E / np.linalg.norm(E, axis=1, keepdims=True)` outputs NaN for an empty document whose vector is all zeros. What is the cleanest fix?",
+    "choices": [
+      "A. Add 1.0 to every embedding coordinate.",
+      "B. Replace the denominator with `np.maximum(np.linalg.norm(E, axis=1, keepdims=True), 1e-12)`.",
+      "C. Drop NaN rows silently during search.",
+      "D. Multiply by 0."
+    ],
+    "code_context": "E_norm = E / np.linalg.norm(E, axis=1, keepdims=True)",
+    "estimated_required_knowledge": [
+      "X011",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-01",
+    "topic_id": "X012",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In plain Python (without NumPy), what does `[1, 2] + [3, 4]` evaluate to?",
+    "choices": [
+      "A. TypeError",
+      "B. [4, 6]",
+      "C. 10",
+      "D. [1, 2, 3, 4]"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-02",
+    "topic_id": "X012",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given weight vector w = [2.0, -1.0], gradient g = [0.5, -2.0], and learning rate lr = 0.2, compute the first coordinate of w_new = w - lr * g.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-03",
+    "topic_id": "X012",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which condition makes c_1*v_1 + c_2*v_2 + c_3*v_3 a convex combination of probability vectors?",
+    "choices": [
+      "A. Any real scalars c_i",
+      "B. c_1 + c_2 + c_3 = 0",
+      "C. c_i >= 0 for all i and c_1 + c_2 + c_3 = 1",
+      "D. c_1^2 + c_2^2 + c_3^2 = 1"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-04",
+    "topic_id": "X012",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An EMA momentum tracker computes m_t = 0.8 * m_{t-1} + 0.2 * g_t. If m_{t-1} = 1.0 and g_t = 0.0, what is m_t?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-01",
+    "topic_id": "X013",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the L1 norm ||v||_1 of v = [2.0, -5.0, 3.0].",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-02",
+    "topic_id": "X013",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A gradient vector g = [6.0, 8.0] is clipped to global L2 max_norm = 5.0. What is the first coordinate of the clipped gradient?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-03",
+    "topic_id": "X013",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does L1 regularization (lambda * ||w||_1) yield sparse models with exact zeros more often than L2 regularization (lambda * ||w||_2^2)?",
+    "choices": [
+      "A. L1 has a constant non-zero slope +/- lambda all the way to w_j = 0 (sharp corners on axes), whereas L2's slope 2*lambda*w_j vanishes as w_j -> 0.",
+      "B. L2 cannot shrink weights below 1.",
+      "C. L2 is non-convex.",
+      "D. L1 only penalizes positive weights."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-04",
+    "topic_id": "X013",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which inequality always holds for every vector v in R^d?",
+    "choices": [
+      "A. ||v||_2 <= ||v||_inf <= ||v||_1",
+      "B. ||v||_inf <= ||v||_2 <= ||v||_1",
+      "C. ||v||_1 <= ||v||_2 <= ||v||_inf",
+      "D. ||v||_2 = ||v||_1 / d"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-01",
+    "topic_id": "X014",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the dot product u^T v for u = [2.0, -1.0, 4.0] and v = [3.0, 5.0, 1.0].",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-02",
+    "topic_id": "X014",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Project u = [3.0, 1.0] onto v = [2.0, 0.0]. What is the first coordinate of proj_v(u)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-03",
+    "topic_id": "X014",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If u^T v = 0 for two non-zero vectors u and v in R^d, what is their geometric relationship?",
+    "choices": [
+      "A. One must be a scalar multiple of the other.",
+      "B. They point in opposite directions.",
+      "C. They are parallel.",
+      "D. They are orthogonal (angle = 90 degrees)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-04",
+    "topic_id": "X014",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "After projecting u = [4.0, 2.0] onto v = [3.0, 1.0] to get p = [4.2, 1.4], compute the dot product of the residual (u - p) with v.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X015-01",
+    "topic_id": "X015",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the cosine similarity between u = [1.0, 1.0] and v = [2.0, 2.0].",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X015-02",
+    "topic_id": "X015",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When all corpus and query embeddings are L2-normalized to unit length, which operation produces the exact same top-k ranking as cosine similarity?",
+    "choices": [
+      "A. Minimizing L1 norm of q.",
+      "B. Minimizing squared Euclidean distance ||q - d||_2^2 (or maximizing raw dot product q^T d).",
+      "C. Maximizing ||d||_2.",
+      "D. Taking element-wise minimum."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X015",
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X015-03",
+    "topic_id": "X015",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "In an offline RAG system with 50,000 document chunks of dimension 384, how do you optimize cosine-similarity search at query time without changing the mathematical ranking?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X015",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X016-01",
+    "topic_id": "X016",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For two 3D vectors u = (1, 0, 0) and v = (0, 1, 0), what is v x u (notice the reversed order)?",
+    "choices": [
+      "A. (0, 0, -1)",
+      "B. (0, 0, 0)",
+      "C. (1, 1, 0)",
+      "D. (0, 0, 1)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X016-02",
+    "topic_id": "X016",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the area of the parallelogram spanned by 3D vectors u = (3, 0, 0) and v = (0, 4, 0).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X016-03",
+    "topic_id": "X016",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If u x v = (0, 0, 0) for two non-zero 3D vectors u and v, what must be true?",
+    "choices": [
+      "A. u^T v = 0.",
+      "B. u and v have unit length.",
+      "C. u and v are perpendicular.",
+      "D. u and v are collinear (parallel or anti-parallel, sin(theta) = 0)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X017-01",
+    "topic_id": "X017",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A neural linear layer computes H = X @ W + b where batch X has shape (64, 128) and output H has shape (64, 32). What is the shape of W?",
+    "choices": [
+      "A. (32, 128)",
+      "B. (128, 64)",
+      "C. (64, 32)",
+      "D. (128, 32)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X017-02",
+    "topic_id": "X017",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a causal attention mask of shape (T, T) blocking future tokens j > i, which part of the matrix is masked out?",
+    "choices": [
+      "A. Strictly upper-triangular entries (j > i)",
+      "B. Strictly lower-triangular entries (j < i)",
+      "C. Only the last row",
+      "D. The main diagonal (j == i)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X017",
+      "D056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X017-03",
+    "topic_id": "X017",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Computing `np.diag(weights) @ X` on N = 50,000 samples crashes with MemoryError. Why, and what is the O(N*D) replacement?",
+    "choices": [
+      "A. X must be float32.",
+      "B. Use X.T @ np.diag(weights).",
+      "C. NumPy cannot multiply diagonal matrices.",
+      "D. np.diag allocates a 50,000 x 50,000 dense matrix (~20 GB in float64); use `weights[:, None] * X` instead."
+    ],
+    "code_context": "X_weighted = np.diag(weights) @ X  # MemoryError!",
+    "estimated_required_knowledge": [
+      "X017",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-01",
+    "topic_id": "X018",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let A = [[1, 2], [3, 4]] and B = [[2, 0], [1, 3]]. Compute entry (A @ B)[1, 0] (bottom-left entry, 0-indexed).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-02",
+    "topic_id": "X018",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Matrix X has shape (100, 50), A has shape (50, 4), and B has shape (4, 50). How many scalar multiplications does `(X @ A) @ B` take vs `X @ (A @ B)`? Enter the ratio `ops(X@(A@B)) / ops((X@A)@B)`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-03",
+    "topic_id": "X018",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which algebraic property holds for matrix multiplication?",
+    "choices": [
+      "A. Cancellation (AB = AC => B = C always)",
+      "B. Associative ((AB)C = A(BC))",
+      "C. Commutative (AB = BA)",
+      "D. AB = 0 implies A = 0 or B = 0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-04",
+    "topic_id": "X018",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A student implements a linear layer forward pass as `H = X * W + b` where X and W are both (4, 4) square matrices. No error is raised, yet gradients are completely wrong. Why?",
+    "choices": [
+      "A. Bias b cannot be added to a 4x4 matrix.",
+      "B. Square matrices cannot be multiplied.",
+      "C. Missing transpose on b.",
+      "D. `*` performs element-wise Hadamard multiplication instead of matrix multiplication `@`."
+    ],
+    "code_context": "H = X * W + b  # silent bug on square matrices!",
+    "estimated_required_knowledge": [
+      "X018",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-01",
+    "topic_id": "X019",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which identity correctly expands the transpose of a matrix product (A @ B)^T?",
+    "choices": [
+      "A. A^T @ B^T",
+      "B. A @ B^T",
+      "C. (B @ A)",
+      "D. B^T @ A^T"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-02",
+    "topic_id": "X019",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For X = [[1, 2], [3, 0], [0, 1]], compute the off-diagonal entry (X^T X)[0, 1].",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-03",
+    "topic_id": "X019",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is G = X^T X guaranteed to be positive semi-definite (v^T G v >= 0 for all v) for any real matrix X?",
+    "choices": [
+      "A. Because X^T X is diagonal.",
+      "B. Because v^T (X^T X) v = (Xv)^T (Xv) = ||Xv||_2^2 >= 0.",
+      "C. Because its determinant is always 1.",
+      "D. Because X has positive entries."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X019",
+      "X013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-04",
+    "topic_id": "X019",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When computing eigenvalues of a sample covariance matrix S in NumPy, why is `np.linalg.eigh(0.5*(S + S.T))` preferred over `np.linalg.eig(S)`?",
+    "choices": [
+      "A. eig requires sparse matrices.",
+      "B. eig does not work on 2D arrays.",
+      "C. eigh returns only the largest eigenvalue.",
+      "D. eigh exploits symmetry for faster execution and guarantees real eigenvalues without tiny complex imaginary noise."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X019",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X020-01",
+    "topic_id": "X020",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the rank of the 3x3 matrix whose columns are [1, 0, 0]^T, [0, 1, 0]^T, and [2, 3, 0]^T?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X020-02",
+    "topic_id": "X020",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A LoRA adapter updates a (1024, 1024) Transformer weight matrix via Delta_W = A @ B where A is (1024, 8) and B is (8, 1024). What is the maximum possible rank of Delta_W?",
+    "choices": [
+      "A. 8",
+      "B. 16",
+      "C. 1024",
+      "D. 512"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X020",
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X020-03",
+    "topic_id": "X020",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "You one-hot encode a 3-category `device` feature (phone, laptop, tablet) into 3 binary columns alongside an intercept column in unregularized OLS regression, and `np.linalg.solve(X.T @ X, X.T @ y)` raises LinAlgError: Singular matrix. Diagnose the rank issue and give two clean fixes.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X020",
+      "M018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X021-01",
+    "topic_id": "X021",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "To solve a full-rank linear system A x = b in NumPy, why is `np.linalg.solve(A, b)` preferred over `np.linalg.inv(A) @ b`?",
+    "choices": [
+      "A. `inv` returns integers.",
+      "B. `inv` only works on 2x2 matrices.",
+      "C. `solve` uses direct LU/Cholesky factorization, which is faster and more numerically accurate than forming A^{-1} explicitly.",
+      "D. `solve` works even when A is singular."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X021-02",
+    "topic_id": "X021",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Solve the 2x2 system 2x + y = 5 and x + 3y = 5 for x.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X021-03",
+    "topic_id": "X021",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Ridge regression `(X^T X + lambda I) w = X^T y` with `lambda > 0`, what does adding `lambda I` guarantee about the system matrix?",
+    "choices": [
+      "A. It removes the need for an intercept.",
+      "B. It becomes diagonal.",
+      "C. It becomes strictly positive definite and uniquely invertible even if X has collinear columns or D > N.",
+      "D. Its eigenvalues all become 0."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X021",
+      "X020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-01",
+    "topic_id": "X022",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the largest eigenvalue of the symmetric 2x2 matrix S = [[3, 1], [1, 3]].",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-02",
+    "topic_id": "X022",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A 3D covariance matrix has eigenvalues [6.0, 3.0, 1.0]. What fraction of total variance is retained by keeping the top 2 principal components?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-03",
+    "topic_id": "X022",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an RNN repeatedly multiplying hidden state by weight matrix W (h_t = W^t h_0), what happens if the largest eigenvalue magnitude |lambda_max| > 1?",
+    "choices": [
+      "A. Components along the dominant eigenvector grow exponentially (exploding activations/gradients).",
+      "B. Hidden states stay bounded by 1.",
+      "C. All eigenvalues converge to 0.",
+      "D. The matrix becomes orthogonal."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-04",
+    "topic_id": "X022",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does PCA fail to find true directions of maximum variance if you forget to subtract column means `X - X.mean(axis=0)` before computing `X.T @ X`?",
+    "choices": [
+      "A. Variance becomes zero.",
+      "B. `eigh` raises a ValueError on uncentered data.",
+      "C. All eigenvalues become negative.",
+      "D. The top eigenvector gets pulled toward the non-zero mean vector instead of the direction of greatest spread around the mean."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X023-01",
+    "topic_id": "X023",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For an arbitrary rectangular matrix X in R^{500 x 20}, why can we always compute its SVD `U Sigma V^T` even though its eigendecomposition does not exist?",
+    "choices": [
+      "A. Singular values can be complex.",
+      "B. SVD only works on symmetric matrices.",
+      "C. SVD pads X with zeros to 500x500.",
+      "D. Eigendecomposition requires a square matrix, whereas SVD factors any m x n real matrix into orthogonal U, V and non-negative singular values."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X023-02",
+    "topic_id": "X023",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If centered matrix X_c has singular values [5.0, 2.0, 1.0], what is the largest eigenvalue of X_c^T X_c?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X023",
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X023-03",
+    "topic_id": "X023",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Calling `np.linalg.svd(X)` on shape `(50000, 30)` crashes with MemoryError. Which single keyword argument fixes it?",
+    "choices": [
+      "A. `full_matrices=False` (thin SVD allocates (50000, 30) instead of (50000, 50000)).",
+      "B. `axis=0`",
+      "C. `compute_uv=True`",
+      "D. `hermitian=True`"
+    ],
+    "code_context": "U, s, Vt = np.linalg.svd(X)  # MemoryError!",
+    "estimated_required_knowledge": [
+      "X023",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X024-01",
+    "topic_id": "X024",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Shannon entropy -sum p_i ln(p_i), what value is assigned to 0 * ln(0) by continuity?",
+    "choices": [
+      "A. NaN",
+      "B. 1",
+      "C. -inf",
+      "D. 0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X024",
+      "X069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X024-02",
+    "topic_id": "X024",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can't gradient descent directly optimize 0-1 classification accuracy?",
+    "choices": [
+      "A. Accuracy cannot be computed on mini-batches.",
+      "B. 0-1 loss is always negative.",
+      "C. Gradient descent only works on integers.",
+      "D. 0-1 loss is discontinuous at the decision threshold and flat (derivative 0) everywhere else, giving zero gradient signal."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X024-03",
+    "topic_id": "X024",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does setting step size `h = 1e-16` break a float64 finite-difference gradient check `(f(x+h) - f(x-h)) / (2h)`?",
+    "choices": [
+      "A. In float64 (~15-17 digits), `x + 1e-16` rounds back to `x` (machine epsilon ~2.2e-16), making the numerator 0.0!",
+      "B. Division by 2h is illegal.",
+      "C. Smaller h is always more accurate in floating point.",
+      "D. `1e-16` overflows float64."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X024",
+      "E001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-01",
+    "topic_id": "X025",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the exact derivative of sigmoid sigma(z) evaluated at z = 0?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-02",
+    "topic_id": "X025",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(w) = 3*w^2 - 10*w + 4, compute f'(2).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-03",
+    "topic_id": "X025",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do deep networks with 10 stacked sigmoid hidden layers suffer from vanishing gradients?",
+    "choices": [
+      "A. Because max(sigma'(z)) = 0.25, multiplying 10 sigmoid derivatives shrinks gradients by at least 0.25^10 \u2248 1e-6.",
+      "B. Sigmoid has derivative > 1.",
+      "C. Sigmoid outputs negative numbers.",
+      "D. Sigmoid is discontinuous."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X025",
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-04",
+    "topic_id": "X025",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the central finite-difference estimate (f(2+h) - f(2-h))/(2h) for f(x) = x^2 at x = 2 with h = 0.5.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X026-01",
+    "topic_id": "X026",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Using the product rule, what is the derivative d/dp [-p * ln(p)] for p > 0?",
+    "choices": [
+      "A. -(ln(p) + 1)",
+      "B. -ln(p)",
+      "C. -1/p",
+      "D. 1 - ln(p)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X026-02",
+    "topic_id": "X026",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the derivative of f(x) = x * e^x at x = 0.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X026-03",
+    "topic_id": "X026",
+    "difficulty": "Advanced",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let J(w) = 0.5*(w - 3)^2 + 0.5*lambda*w^2 with lambda = 1.0. Using linearity of derivatives, find the exact minimizer w* where J'(w*) = 0.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-01",
+    "topic_id": "X027",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let L(w) = (2*w + 1)^2. Using the chain rule, compute dL/dw at w = 1.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-02",
+    "topic_id": "X027",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a 1-neuron graph z = w*x, a = z^2, L = 0.5*(a - y)^2 with x = 2, w = 0.5, y = 3, compute dL/dw.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-03",
+    "topic_id": "X027",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a residual block y = x + F(x), what is the gradient dL/dx by the multivariable chain rule?",
+    "choices": [
+      "A. dL/dy / (1 + F'(x))",
+      "B. dL/dy * F'(x)^2",
+      "C. dL/dy * F'(x)",
+      "D. dL/dy * (1 + F'(x)) \u2014 gradients from the skip branch and residual branch ADD together."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X027",
+      "D012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-04",
+    "topic_id": "X027",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a diamond graph where u = x^2, v = 3*x, and L = u + v, compute dL/dx at x = 2 by summing both paths.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X028-01",
+    "topic_id": "X028",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(x, y) = 3*x^2*y + 4*y, compute the partial derivative df/dx at (x=2, y=5).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X028-02",
+    "topic_id": "X028",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(w0, w1) = (w0 + 2*w1 - 5)^2 + 0.5*w1^2, compute df/dw1 at (w0=1, w1=1.5).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X028-03",
+    "topic_id": "X028",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a twice continuously differentiable loss function L(w), what does Clairaut's theorem guarantee about mixed partial derivatives?",
+    "choices": [
+      "A. All partial derivatives are positive.",
+      "B. The gradient is constant.",
+      "C. d^2 L / (dw_i dw_j) == d^2 L / (dw_j dw_i), so the Hessian matrix is always symmetric.",
+      "D. Mixed partials are always zero."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X028",
+      "X031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-01",
+    "topic_id": "X029",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(x, y) = x^2 + 3*y^2, compute the first coordinate (df/dx) of grad f at (2, 1).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-02",
+    "topic_id": "X029",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given grad f(x) = [4.0, 6.0] and unit vector u = [0.6, 0.8], compute the directional derivative D_u f = grad f^T u.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X029",
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-03",
+    "topic_id": "X029",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does stepping along `-grad f(x)` maximize the instantaneous rate of decrease of f among all unit directions?",
+    "choices": [
+      "A. By Cauchy-Schwarz, grad^T u = ||grad|| cos(theta) is minimized when cos(theta) = -1, i.e., u = -grad / ||grad||.",
+      "B. Because cosine is always negative.",
+      "C. Because gradients have unit length.",
+      "D. Because `-grad` always points directly at the global minimum."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X029",
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-04",
+    "topic_id": "X029",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Your unscaled feature matrix produces an elongated loss valley f(w1, w2) = w1^2 + 100*w2^2 where plain gradient descent oscillates wildly. Explain geometrically why this happens and give two standard engineering fixes.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X029",
+      "X031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X030-01",
+    "topic_id": "X030",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a vector-valued neural layer F: R^64 -> R^16, what is the shape of its Jacobian matrix J_F(x)?",
+    "choices": [
+      "A. (16, 16)",
+      "B. (16, 64)",
+      "C. (64, 16)",
+      "D. (64,)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X030-02",
+    "topic_id": "X030",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For softmax probabilities p = [0.5, 0.5], compute the diagonal entry J_{00} = dp_0 / dz_0 of the softmax Jacobian.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X030-03",
+    "topic_id": "X030",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does reverse-mode automatic differentiation (PyTorch/JAX) compute Vector-Jacobian Products (VJPs) instead of materializing full Jacobians for a 50,000-vocab softmax?",
+    "choices": [
+      "A. Softmax has no Jacobian.",
+      "B. VJPs are only approximate.",
+      "C. Jacobians cannot be multiplied by vectors.",
+      "D. Materializing a 50,000 x 50,000 Jacobian takes ~10\u201320 GB per token, whereas the VJP `p * (v - v^T p)` computes the exact same gradient in O(K) time and memory."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-01",
+    "topic_id": "X031",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(x, y) = 2*x^2 + 2*x*y + 3*y^2, compute the off-diagonal Hessian entry H_{01} = d^2 f / (dx dy).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-02",
+    "topic_id": "X031",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In second-order GBDT for binary log-loss, what is the exact sample Hessian h_i = d^2 L_BCE / dz_i^2 when predicted probability p_i = 0.2?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X031",
+      "X025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-03",
+    "topic_id": "X031",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "At a stationary point grad f(x*) = 0, the Hessian has eigenvalues [+3.0, +0.5, -1.2]. How is x* classified?",
+    "choices": [
+      "A. Strict local maximum",
+      "B. Global minimum",
+      "C. Saddle point",
+      "D. Strict local minimum"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X031",
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-04",
+    "topic_id": "X031",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Starting at x_0 = 0 for 1D convex quadratic f(x) = 3*x^2 - 12*x + 5, compute the exact 1-step Newton update x_1 = x_0 - f'(0) / f''(0).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X032-01",
+    "topic_id": "X032",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For which class of functions is `grad f(x*) = 0` guaranteed to identify a global minimum?",
+    "choices": [
+      "A. Smooth convex functions (like Ridge and L2 logistic regression)",
+      "B. Discontinuous step functions",
+      "C. All deep neural networks",
+      "D. Any continuous function"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X032-02",
+    "topic_id": "X032",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Find the positive critical point x > 0 of f(x) = x^3 - 12*x.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X032-03",
+    "topic_id": "X032",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You minimize f(w) = 2*w + 1 subject to w in [0, 1]. Although f'(w) = 2 is never zero, where does the constrained minimum occur?",
+    "choices": [
+      "A. At the boundary endpoint w = 0.",
+      "B. At w = 1.",
+      "C. At w = 0.5.",
+      "D. No minimum exists."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X033-01",
+    "topic_id": "X033",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Evaluate the 2nd-order Taylor approximation of e^x around x_0 = 0 (`1 + x + 0.5*x^2`) at x = 0.2.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X033-02",
+    "topic_id": "X033",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does XGBoost / second-order GBDT use Taylor series at each boosting iteration?",
+    "choices": [
+      "A. Approximates the loss L(y_i, F_{m-1}(x_i) + f_m(x_i)) to 2nd order using gradient g_i and Hessian h_i so every leaf has a closed-form optimal weight -G/(H + lambda).",
+      "B. Eliminates the need for a learning rate.",
+      "C. Replaces decision trees with sine waves.",
+      "D. Expands input features into degree-10 polynomials."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X033",
+      "X031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X033-03",
+    "topic_id": "X033",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can a full Newton step (eta = 1.0) diverge on a non-quadratic loss when far from the optimum?",
+    "choices": [
+      "A. Newton steps ignore the gradient.",
+      "B. Float64 cannot invert matrices.",
+      "C. Hessians are always singular.",
+      "D. The 2nd-order Taylor quadratic is only accurate locally; large steps leave its region of validity and can overshoot."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X034-01",
+    "topic_id": "X034",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Can a valid continuous probability density function p(x) have value p(0.2) = 4.0 > 1.0?",
+    "choices": [
+      "A. Only if p(x) is negative elsewhere.",
+      "B. No, probabilities and densities can never exceed 1.",
+      "C. Yes \u2014 density is probability per unit length (e.g., Uniform(0, 0.25) has p(x) = 4.0 while integrating to exact area 1.0).",
+      "D. Only for discrete distributions."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X034-02",
+    "topic_id": "X034",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the trapezoidal area under the 3-point ROC curve (FPR, TPR) = [(0.0, 0.0), (0.5, 0.8), (1.0, 1.0)].",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X034-03",
+    "topic_id": "X034",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `pr_auc_score` in our ML lab use step-wise Average Precision sum (R_k - R_{k-1}) * P_k instead of linear trapezoidal integration?",
+    "choices": [
+      "A. Average Precision is always smaller than 0.5.",
+      "B. PR curves have negative area.",
+      "C. Precision is a non-linear ratio of recall, so linear interpolation between PR points artificially inflates PR-AUC (especially with tied predictions).",
+      "D. Trapezoidal integration cannot run on NumPy arrays."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X034",
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X035-01",
+    "topic_id": "X035",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a continuous random variable X with CDF F(x), what is P(X = 3.0)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X035-02",
+    "topic_id": "X035",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An Exponential(lambda=1) wait time has CDF F(x) = 1 - e^{-x} (x >= 0). Compute P(0 <= X <= ln(2)) = F(ln 2) - F(0).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X035-03",
+    "topic_id": "X035",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does inverse-transform sampling generate random draws from a continuous distribution with invertible CDF F?",
+    "choices": [
+      "A. Draw U ~ Uniform(0, 1) and return F(U).",
+      "B. Draw U ~ Uniform(0, 1) and return X = F^{-1}(U).",
+      "C. Differentiate U.",
+      "D. Multiply U by the mean."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X036-01",
+    "topic_id": "X036",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When changing variables $x = g(u)$ inside a multivariable integral $\\int f(x)\\,dx$, which factor must multiply $f(g(u))$?",
+    "choices": [
+      "A) The trace of the Jacobian",
+      "B) The inverse of the Hessian",
+      "C) The absolute value of the Jacobian determinant $|\\det J_g(u)|$",
+      "D) The Frobenius norm of $J_g(u)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X036-02",
+    "topic_id": "X036",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Evaluate the double integral $\\int_0^1 \\int_0^2 x y \\, dy \\, dx$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X036-03",
+    "topic_id": "X036",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is Monte Carlo integration preferred over deterministic tensor-grid quadrature for a 30-dimensional Bayesian marginalization integral?",
+    "choices": [
+      "A) Monte Carlo error scales as $O(1/\\sqrt{N})$ independent of dimension $d$, whereas grid points grow exponentially as $m^d$",
+      "B) Grid quadrature cannot integrate smooth functions",
+      "C) Monte Carlo requires no random numbers",
+      "D) Monte Carlo always gives exact zero-error results"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X037-01",
+    "topic_id": "X037",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "By De Morgan's Law, the complement of $(A \\cup B)$ is equal to:",
+    "choices": [
+      "A) $A^c \\cap B^c$",
+      "B) $A \\cap B^c$",
+      "C) $\\Omega \\setminus (A \\cap B)$",
+      "D) $A^c \\cup B^c$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X037-02",
+    "topic_id": "X037",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Out of 100 users, 60 clicked email A, 45 clicked email B, and 20 clicked both. How many users clicked NEITHER email?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X037-03",
+    "topic_id": "X037",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If two events $A$ and $B$ have $P(A)=0.3$, $P(B)=0.4$, and are mutually exclusive ($A \\cap B = \\emptyset$), which statement is TRUE?",
+    "choices": [
+      "A) $P(A \\cup B) = 0.58$",
+      "B) $P(A \\mid B) = 0.3$",
+      "C) $A$ and $B$ are dependent because $P(A \\cap B) = 0 \\neq 0.12$",
+      "D) $A$ and $B$ are independent"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X037",
+      "X041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X038-01",
+    "topic_id": "X038",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given $P(A) = 0.55$, $P(B) = 0.35$, and $P(A \\cap B) = 0.20$, compute $P(A \\cup B)$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X038-02",
+    "topic_id": "X038",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Five monitoring checks each have a false-alarm probability of $0.01$ (with unknown dependence). What is the union-bound upper bound on the probability that at least one check fires a false alarm?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X038-03",
+    "topic_id": "X038",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which of the following is NOT one of Kolmogorov's three probability axioms?",
+    "choices": [
+      "A) $P(A) \\ge 0$ for all events $A$",
+      "B) $P(A \\cap B) = P(A)P(B)$ for all events $A, B$",
+      "C) $P(\\Omega) = 1$",
+      "D) Countable additivity for pairwise disjoint events"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X039-01",
+    "topic_id": "X039",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many distinct unordered subsets of 3 features can be selected from 10 candidate features?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X039-02",
+    "topic_id": "X039",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many distinct ordered top-3 recommendation slates can be formed from 6 unique items without repetition?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X039-03",
+    "topic_id": "X039",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should $\\binom{1000}{500} (0.5)^{1000}$ be evaluated using `gammaln` in log-space rather than `math.factorial` in `float64`?",
+    "choices": [
+      "A) `float64` overflows around $171!$, causing `inf * 0 = nan`",
+      "B) `math.factorial` is only defined up to 100",
+      "C) `gammaln` is faster only for $n < 10$",
+      "D) `0.5**1000` overflows to `+inf`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-01",
+    "topic_id": "X040",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $P(A \\cap B) = 0.18$ and $P(B) = 0.60$, what is $P(A \\mid B)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-02",
+    "topic_id": "X040",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A fraud detector has recall $P(\\hat{Y}=1 \\mid Y=1)=0.90$ and FPR $P(\\hat{Y}=1 \\mid Y=0)=0.02$ on traffic with $2\\%$ fraud ($P(Y=1)=0.02$). Compute $P(\\hat{Y}=1)$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-03",
+    "topic_id": "X040",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Continuing from Q-X040-02 ($P(Y=1)=0.02$, recall=$0.90$, FPR=$0.02$), compute the classifier's precision $P(Y=1 \\mid \\hat{Y}=1)$ rounded to 4 decimals.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-04",
+    "topic_id": "X040",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does an autoregressive language model factor the joint probability of a 4-token sequence $P(w_1, w_2, w_3, w_4)$?",
+    "choices": [
+      "A) $P(w_4\\mid w_1)P(w_3\\mid w_2)$",
+      "B) $P(w_1)P(w_2)P(w_3)P(w_4)$",
+      "C) $P(w_1)+P(w_2)+P(w_3)+P(w_4)$",
+      "D) $P(w_1)P(w_2\\mid w_1)P(w_3\\mid w_1,w_2)P(w_4\\mid w_1,w_2,w_3)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X041-01",
+    "topic_id": "X041",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which equation defines statistical independence of events $A$ and $B$?",
+    "choices": [
+      "A) $P(A \\cap B) = P(A) P(B)$",
+      "B) $P(A \\cap B) = 0$",
+      "C) $P(A \\mid B) = P(B \\mid A)$",
+      "D) $P(A \\cup B) = P(A) + P(B)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X041-02",
+    "topic_id": "X041",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let $X \\sim \\text{Uniform}(-1, 1)$ and $Y = X^2$. Which statement is TRUE?",
+    "choices": [
+      "A) $\\text{Cov}(X, Y) = 1$",
+      "B) $Y$ is independent of $|X|$",
+      "C) $\\text{Cov}(X, Y) = 0$ yet $X$ and $Y$ are deterministically dependent",
+      "D) $X$ and $Y$ are independent and uncorrelated"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X041",
+      "X045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X041-03",
+    "topic_id": "X041",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does treating 50 repeated page views from the same user as 50 independent trials corrupt an A/B test?",
+    "choices": [
+      "A) It breaks the linearity of expectation",
+      "B) It forces $p$-values to equal 1.0",
+      "C) It makes sample means biased",
+      "D) It violates i.i.d., causing standard errors to be underestimated and inflating false-positive rates"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X041",
+      "X053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-01",
+    "topic_id": "X042",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A rare defect occurs in 0.5% of circuit boards. A vision model has 96% sensitivity (true positive rate) and 4% false positive rate. Which statement best describes why precision is much lower than 96%?",
+    "choices": [
+      "A. The model's recall is uncalibrated.",
+      "B. Bayes' theorem requires balanced classes to be valid.",
+      "C. Sensitivity is always larger than precision.",
+      "D. The 4% false positives apply to the 99.5% healthy boards, overwhelming the true positives from the 0.5% defective boards."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X040",
+      "X042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-02",
+    "topic_id": "X042",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a phishing filter, 2% of incoming emails are phishing. The detector flags 90% of phishing emails and falsely flags 5% of legitimate emails. Compute the exact posterior probability P(Phishing | Flagged) rounded to 4 decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X040",
+      "X042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-03",
+    "topic_id": "X042",
+    "difficulty": "Advanced",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A learner's topic mastery parameter has prior Beta(2, 2). After observing 3 passes in 4 independent assessments, what is the Beta-Binomial posterior mean?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X042",
+      "X084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-04",
+    "topic_id": "X042",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Your fraud classifier was trained on a 50/50 balanced training sample, but production traffic has 0.5% fraud. Explain how to adjust predicted probabilities using Bayes' theorem without retraining, and identify what assumption must hold for this adjustment to remain calibrated.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X042",
+      "M047",
+      "M048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-01",
+    "topic_id": "X043",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the continuous PDF $f_X(x) = c x^2$ on $[0, 2]$ (and 0 elsewhere), find the normalizing constant $c$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-02",
+    "topic_id": "X043",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Using $f_X(x) = \\frac{3}{8}x^2$ on $[0, 2]$, compute $P(1 \\le X \\le 2)$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-03",
+    "topic_id": "X043",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For $X \\sim \\text{Uniform}(0, 0.25)$, what is $f_X(0.1)$ and $P(X = 0.1)$?",
+    "choices": [
+      "A) $f_X(0.1) = 4.0$ and $P(X = 0.1) = 0$",
+      "B) Invalid because PDF cannot exceed 1",
+      "C) $f_X(0.1) = 0.25$ and $P(X = 0.1) = 0.25$",
+      "D) $f_X(0.1) = 4.0$ and $P(X = 0.1) = 0.4$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-04",
+    "topic_id": "X043",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $U \\sim \\text{Uniform}(0, 1)$ and $F_X$ is a strictly increasing continuous CDF, what distribution does $X = F_X^{-1}(U)$ follow?",
+    "choices": [
+      "A) The distribution with CDF $F_X$",
+      "B) Standard Normal",
+      "C) Uniform on $[0, \\infty)$",
+      "D) Bernoulli(0.5)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-01",
+    "topic_id": "X044",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $\\mathbb{E}[X] = 4$ and $\\mathbb{E}[Y] = -3$ (with unknown correlation between $X$ and $Y$), compute $\\mathbb{E}[2X - 5Y + 7]$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-02",
+    "topic_id": "X044",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A false positive costs $15 and a false negative costs $60. What is the Bayes-optimal probability threshold $p^*$ for predicting class 1?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-03",
+    "topic_id": "X044",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "By Jensen's inequality, for any non-degenerate positive random variable $X$, how does $\\log(\\mathbb{E}[X])$ compare to $\\mathbb{E}[\\log(X)]$?",
+    "choices": [
+      "A) Depends on whether $X > 1$",
+      "B) $\\log(\\mathbb{E}[X]) < \\mathbb{E}[\\log(X)]$",
+      "C) They are always equal",
+      "D) $\\log(\\mathbb{E}[X]) > \\mathbb{E}[\\log(X)]$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-04",
+    "topic_id": "X044",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is a uniformly sampled mini-batch gradient $\\hat{g} = \\frac{1}{B}\\sum_{i \\in \\mathcal{B}} \\nabla \\ell_i(\\theta)$ an unbiased estimator of the full-dataset gradient $\\nabla L(\\theta)$?",
+    "choices": [
+      "A) Only when batch size $B > 1000$",
+      "B) Because $\\nabla L$ is convex",
+      "C) By linearity of expectation over uniformly sampled indices, $\\mathbb{E}[\\hat{g}] = \\nabla L(\\theta)$",
+      "D) Because gradients are always Gaussian"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X044",
+      "X066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-01",
+    "topic_id": "X045",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $\\text{Var}(X) = 5$, what is $\\text{Var}(3X - 10)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-02",
+    "topic_id": "X045",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An ensemble averages $B=10$ trees, each with variance $\\sigma^2 = 2.0$ and pairwise correlation $\\rho = 0.25$. Compute the variance of the ensemble average.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-03",
+    "topic_id": "X045",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given $\\text{Var}(X)=4$, $\\text{Var}(Y)=9$, and $\\text{Cov}(X,Y) = -3$, compute $\\text{Var}(X + Y)$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-04",
+    "topic_id": "X045",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can computing sample variance as `np.mean(x**2) - np.mean(x)**2` fail catastrophically in float64?",
+    "choices": [
+      "A) Subtracting two huge nearly equal numbers when $|\\mu| \\gg \\sigma$ causes catastrophic cancellation and can even produce negative variance",
+      "B) NumPy does not vectorize `x**2`",
+      "C) It is mathematically wrong for small numbers",
+      "D) It uses too much RAM"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X045",
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-01",
+    "topic_id": "X046",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A Binomial($n=100, p=0.2$) random variable has what variance?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-02",
+    "topic_id": "X046",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In 40 independent trials, 10 successes are observed. What is the MLE $\\hat{p}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-03",
+    "topic_id": "X046",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Minimizing multi-class cross-entropy loss with a softmax output layer is mathematically equivalent to:",
+    "choices": [
+      "A) Fitting a Poisson count model",
+      "B) Maximizing Gini impurity",
+      "C) Maximum Likelihood Estimation of a Categorical distribution",
+      "D) Minimizing L1 distance between logits"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X046",
+      "X070",
+      "X072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-04",
+    "topic_id": "X046",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You model daily click counts across accounts using Binomial($n, p$), but observed variance is 5x larger than $np(1-p)$. What is the best diagnosis?",
+    "choices": [
+      "A) Sample size is too large",
+      "B) Switch to Bernoulli",
+      "C) $p$ must be negative",
+      "D) Overdispersion from heterogeneous/correlated accounts \u2014 consider a Beta-Binomial or clustered standard errors"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-01",
+    "topic_id": "X047",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $X \\sim \\mathcal{N}(10, 4)$ and $Y \\sim \\mathcal{N}(5, 9)$ are independent, what is $\\text{Var}(X - Y)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-02",
+    "topic_id": "X047",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $\\ln Y \\sim \\mathcal{N}(\\mu=2.0, \\sigma^2=0.5)$, what is the exact expected value $\\mathbb{E}[Y]$ rounded to 3 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-03",
+    "topic_id": "X047",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the same Lognormal variable $\\ln Y \\sim \\mathcal{N}(2.0, 0.5)$, what is its exact median rounded to 3 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-04",
+    "topic_id": "X047",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "A regression model predicts $\\widehat{\\log(\\text{order\\_value})}$ with residual variance $\\hat{\\sigma}^2 = 0.36$. Explain why summing $\\exp(\\hat{y}_i)$ across orders systematically underestimates total revenue, and describe two ways to correct the back-transformation.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X047",
+      "M025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X048-01",
+    "topic_id": "X048",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Requests arrive as a Poisson process with rate $\\lambda = 4$ per minute. What is the expected waiting time (in minutes) until the next request?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X048-02",
+    "topic_id": "X048",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If $K_1 \\sim \\text{Poisson}(3)$ and $K_2 \\sim \\text{Poisson}(5)$ are independent, what is $\\text{Var}(K_1 + K_2)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X048-03",
+    "topic_id": "X048",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does the memoryless property of $T \\sim \\text{Exponential}(\\lambda)$ state?",
+    "choices": [
+      "A) $P(T > s + t) = P(T > s) + P(T > t)$",
+      "B) $\\mathbb{E}[T \\mid T > s] = 0$",
+      "C) Variance increases linearly with $s$",
+      "D) $P(T > s + t \\mid T > s) = P(T > t)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X049-01",
+    "topic_id": "X049",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A population has $\\sigma = 20$. For an i.i.d. sample of size $n = 100$, what is the standard error of the sample mean $\\bar{X}_n$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X049-02",
+    "topic_id": "X049",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "To cut the width of a CLT confidence interval in half, by what factor must you multiply the sample size $n$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X049-03",
+    "topic_id": "X049",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which condition is required for the classical Central Limit Theorem to guarantee $\\sqrt{n}(\\bar{X}_n - \\mu)/\\sigma \\xrightarrow{d} \\mathcal{N}(0, 1)$?",
+    "choices": [
+      "A) $n$ must be a power of 2",
+      "B) $X_i$ must be strictly positive",
+      "C) The raw observations $X_i$ must already be Normal",
+      "D) $X_i$ are i.i.d. with finite variance $\\sigma^2 < \\infty$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X050-01",
+    "topic_id": "X050",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does the unbiased sample variance $s^2 = \\frac{1}{n-1}\\sum_{i=1}^n (x_i - \\bar{x})^2$ divide by $n-1$ instead of $n$?",
+    "choices": [
+      "A) Because $\\bar{x}$ is estimated from the same sample, reducing squared deviations on average by factor $(n-1)/n$",
+      "B) Because $n$ could be zero",
+      "C) Only for non-Normal data",
+      "D) To make $s^2$ strictly smaller than $\\sigma^2$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X050-02",
+    "topic_id": "X050",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the unbiased sample variance (`ddof=1`) of the sample $[2, 4, 6, 8]$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X050-03",
+    "topic_id": "X050",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In NumPy, what is the default value of `ddof` in `np.var(x)` versus Pandas `Series.var()`?",
+    "choices": [
+      "A) NumPy defaults to `ddof=0` while Pandas defaults to `ddof=1`",
+      "B) NumPy defaults to `ddof=1` while Pandas defaults to `ddof=0`",
+      "C) Both default to `ddof=0`",
+      "D) Both default to `ddof=1`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X051-01",
+    "topic_id": "X051",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the sorted dataset $[1, 2, 3, 4, 5, 6, 1000]$, what is the sample median?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X051-02",
+    "topic_id": "X051",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is `RobustScaler` (subtracting median, dividing by IQR) preferred over `StandardScaler` on features with heavy outliers?",
+    "choices": [
+      "A) `RobustScaler` guarantees Gaussian outputs",
+      "B) `RobustScaler` drops outlier rows automatically",
+      "C) Median and IQR have high breakdown points so extreme outliers do not distort the scaling of normal observations",
+      "D) `StandardScaler` cannot handle negative numbers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X051",
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X051-03",
+    "topic_id": "X051",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a Normal distribution with $\\sigma = 10$, what is the approximate IQR ($1.349\\sigma$)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X052-01",
+    "topic_id": "X052",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which distribution feature can a standard box plot completely conceal?",
+    "choices": [
+      "A) The median",
+      "B) The interquartile range",
+      "C) Extreme outliers beyond $1.5\\times$IQR",
+      "D) Bimodality (two distinct peaks)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X052-02",
+    "topic_id": "X052",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A right-skewed revenue distribution (long upper tail) typically has:",
+    "choices": [
+      "A) Mean $<$ Median and negative skewness",
+      "B) Negative IQR",
+      "C) Mean $>$ Median and positive skewness",
+      "D) Mean $=$ Median and zero skewness"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X052-03",
+    "topic_id": "X052",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given $n = 1000$ observations and $\\text{IQR} = 5.0$, compute the Freedman-Diaconis histogram bin width $h = 2\\,\\text{IQR}\\,n^{-1/3}$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X053-01",
+    "topic_id": "X053",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A credit-risk model is trained exclusively on historically approved loan applicants. What bias does this introduce when scoring all new applicants?",
+    "choices": [
+      "A) Zero variance",
+      "B) Floating-point underflow",
+      "C) Sample selection bias (reject inference problem)",
+      "D) Multicollinearity"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X053-02",
+    "topic_id": "X053",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an IPW-debiased dataset, group A (mean 10) is sampled with propensity $0.5$ and group B (mean 30) with propensity $0.25$. What weight $1/e(x)$ is assigned to each sampled observation from group B?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X053-03",
+    "topic_id": "X053",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the primary danger of applying unclipped Inverse Propensity Weighting when some propensities $e(x)$ are near $0.001$?",
+    "choices": [
+      "A) Individual observations receive weights near $1000$, causing huge estimator variance",
+      "B) Sample size shrinks to zero",
+      "C) Weights become negative",
+      "D) The estimator becomes deterministic"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X054-01",
+    "topic_id": "X054",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the sampling distribution of an estimator $\\hat{\\theta}_n$?",
+    "choices": [
+      "A) The prior distribution over $\\theta$",
+      "B) The residual distribution of a regression model",
+      "C) The probability distribution of $\\hat{\\theta}_n$ across repeated random samples of size $n$",
+      "D) The histogram of a single dataset's raw values"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X054-02",
+    "topic_id": "X054",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Consider estimating the population mean $\\mu$ using only the very first observation $\\hat{\\theta} = X_1$, ignoring $X_2,\\dots,X_n$. Which property holds?",
+    "choices": [
+      "A) Unbiased and consistent",
+      "B) Biased and consistent",
+      "C) Neither unbiased nor consistent",
+      "D) Unbiased but NOT consistent"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X054-03",
+    "topic_id": "X054",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "On data drawn from a Gaussian $\\mathcal{N}(\\mu, \\sigma^2)$, how does the sampling variance of the sample mean compare to the sample median?",
+    "choices": [
+      "A) Sample median has zero variance",
+      "B) Both have identical variance",
+      "C) Sample median has lower variance",
+      "D) Sample mean has strictly lower variance (higher efficiency) than sample median"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-01",
+    "topic_id": "X055",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An estimator has $\\text{Bias}(\\hat{\\theta}) = -3.0$ and $\\text{Var}(\\hat{\\theta}) = 16.0$. Compute its Mean Squared Error.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-02",
+    "topic_id": "X055",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given $X \\sim \\mathcal{N}(\\theta=3, \\sigma^2=9)$, compute the MSE of the shrinkage estimator $\\hat{\\theta} = 0.5 X$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-03",
+    "topic_id": "X055",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In predictive MSE $\\mathbb{E}[(Y - \\hat{f}(x))^2] = \\text{Bias}^2 + \\text{Var} + \\sigma_\\epsilon^2$, what does $\\sigma_\\epsilon^2$ represent?",
+    "choices": [
+      "A) Optimization step-size error",
+      "B) Irreducible aleatoric noise variance in $Y$ given $x$ that no model can eliminate",
+      "C) Model parameter count",
+      "D) Training set size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X055",
+      "M012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-04",
+    "topic_id": "X055",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can Ridge regression ($\\lambda > 0$) achieve lower test MSE than unbiased OLS when features are collinear?",
+    "choices": [
+      "A) Ridge is always unbiased",
+      "B) Ridge increases model degrees of freedom",
+      "C) Ridge eliminates irreducible noise $\\sigma_\\epsilon^2$",
+      "D) Introducing a small shrinkage bias dramatically reduces estimator variance, lowering $\\text{Bias}^2 + \\text{Var}$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X055",
+      "X068",
+      "M028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X056-01",
+    "topic_id": "X056",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which statement correctly interprets a frequentist 95% confidence interval $[0.72, 0.78]$ for model accuracy?",
+    "choices": [
+      "A) The accuracy will increase by 95%",
+      "B) The true accuracy is a random variable with 95% chance of falling in $[0.72, 0.78]$",
+      "C) 95% of individual test predictions fall between 0.72 and 0.78",
+      "D) Over repeated random samples, 95% of intervals built by this procedure contain the fixed true accuracy"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X056-02",
+    "topic_id": "X056",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A sample of $n=100$ has mean $\\bar{x}=50.0$ and known $\\sigma=10.0$. Using $z=1.96$, what is the upper bound of the 95% CI?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X056-03",
+    "topic_id": "X056",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does the naive Wald CI $\\hat{p} \\pm 1.96\\sqrt{\\hat{p}(1-\\hat{p})/n}$ fail when 0 failures are observed in 30 trials?",
+    "choices": [
+      "A) It collapses to $[0, 0]$, absurdly claiming zero uncertainty about the true failure rate",
+      "B) It ignores $n$",
+      "C) It requires $z=3.0$",
+      "D) It produces negative probabilities only when $\\hat{p}=0.5$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X057-01",
+    "topic_id": "X057",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should Welch's $t$-test (`equal_var=False`) generally be preferred over Student's pooled $t$-test in online A/B tests?",
+    "choices": [
+      "A) Welch's test always produces smaller $p$-values",
+      "B) Student's test cannot be used when $n > 30$",
+      "C) Welch's test requires paired data",
+      "D) Welch's test does not assume equal variances between control and treatment groups"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X057-02",
+    "topic_id": "X057",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An experiment team checks a standard fixed-horizon $t$-test every day for 14 days and stops as soon as $p < 0.05$. What happens to the actual false-positive rate?",
+    "choices": [
+      "A) It stays exactly 5%",
+      "B) It inflates dramatically above 5% due to optional stopping (peeking)",
+      "C) It drops to 0.35%",
+      "D) It becomes negative"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X057",
+      "X058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X057-03",
+    "topic_id": "X057",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which test is specifically designed to compare binary classification error rates of two models evaluated on the *exact same* test instances?",
+    "choices": [
+      "A) Two-sample independent $t$-test",
+      "B) Kolmogorov-Smirnov test",
+      "C) McNemar's test on the $2\\times 2$ discordant prediction counts",
+      "D) One-sample z-test"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X058-01",
+    "topic_id": "X058",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the exact definition of a $p$-value?",
+    "choices": [
+      "A) One minus the effect size",
+      "B) The probability that the effect will replicate",
+      "C) The probability of observing a test statistic at least as extreme as the observed one, assuming $H_0$ is true",
+      "D) The probability that the null hypothesis $H_0$ is true"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X058-02",
+    "topic_id": "X058",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You run 20 independent hypothesis tests and apply a Bonferroni correction to maintain a Family-Wise Error Rate of $\\alpha = 0.05$. What per-test significance threshold must each test beat?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X058-03",
+    "topic_id": "X058",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With $n = 2{,}000{,}000$ per arm, a ranking change increases CTR from $4.000\\%$ to $4.015\\%$ with $p = 0.0002$. What should an ML engineer conclude?",
+    "choices": [
+      "A) The tiny $p$-value proves the effect size is huge",
+      "B) The effect is statistically significant, but practical significance (effect size vs engineering/latency cost) must be evaluated separately",
+      "C) The experiment was underpowered",
+      "D) $p < 0.001$ automatically mandates shipping"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X059-01",
+    "topic_id": "X059",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If a hypothesis test has a Type II error rate of $\\beta = 0.15$, what is its statistical power?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X059-02",
+    "topic_id": "X059",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Using the standard rule of thumb $n \\approx 16\\sigma^2 / \\Delta^2$ per arm ($\\alpha=0.05$, 80% power), estimate the required sample size per arm when $\\sigma = 5.0$ and MDE $\\Delta = 1.0$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X059-03",
+    "topic_id": "X059",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does CUPED (pre-experiment covariate adjustment) increase an A/B test's statistical power without adding more users?",
+    "choices": [
+      "A) It reduces outcome variance $\\sigma^2$ by subtracting variance explained by pre-experiment user behavior",
+      "B) It artificially doubles the sample size",
+      "C) It removes all control users",
+      "D) It raises $\\alpha$ from 0.05 to 0.20"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X060-01",
+    "topic_id": "X060",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a single bootstrap resample of size $n = 10{,}000$ drawn with replacement, approximately what fraction of original observations are NOT selected (out-of-bag), rounded to 3 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X060-02",
+    "topic_id": "X060",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When bootstrapping a 95% confidence interval for the difference in PR-AUC between Model A and Model B on the same test set, how should you resample?",
+    "choices": [
+      "A) Resample without replacement using 50% of rows",
+      "B) Draw the exact same bootstrap row indices for both models (paired bootstrap) and compute $\\text{PR-AUC}_B^* - \\text{PR-AUC}_A^*$ on each resample",
+      "C) Only resample positive labels",
+      "D) Draw independent resamples for Model A and Model B"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X060-03",
+    "topic_id": "X060",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does naive i.i.d. row bootstrap fail on daily financial time-series residuals with strong lag-1 autocorrelation?",
+    "choices": [
+      "A) Bootstrap cannot compute means",
+      "B) Shuffling individual days destroys temporal autocorrelation, underestimating standard error \u2014 block bootstrap should be used instead",
+      "C) Time series have infinite sample size",
+      "D) It requires Gaussian errors"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X061-01",
+    "topic_id": "X061",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a causal DAG $X \\leftarrow Z \\rightarrow Y$, what is $Z$ and why does it create spurious correlation between $X$ and $Y$?",
+    "choices": [
+      "A) $Z$ is a confounder (common cause) opening a backdoor path between $X$ and $Y$",
+      "B) $Z$ is an instrumental variable",
+      "C) $Z$ is a collider",
+      "D) $Z$ is a pure noise feature"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X061-02",
+    "topic_id": "X061",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a causal DAG $X \\rightarrow C \\leftarrow Y$ (where $X$ and $Y$ are independent causes of $C$), what happens if you condition on $C$?",
+    "choices": [
+      "A) It doubles the causal effect of $X$ on $Y$",
+      "B) It removes all bias",
+      "C) Conditioning on collider $C$ opens a spurious correlation (Berkson's / collider bias) between $X$ and $Y$",
+      "D) It leaves $X$ and $Y$ independent"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X061-03",
+    "topic_id": "X061",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which statement accurately describes Simpson's paradox in observational or aggregated experiment data?",
+    "choices": [
+      "A) A model with higher training loss has lower test loss",
+      "B) A sample mean exceeds the sample max",
+      "C) A variance becomes negative",
+      "D) An association observed in aggregated data reverses direction inside every subgroup due to a lurking confounder"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X062-01",
+    "topic_id": "X062",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an OLS regression with an intercept, what is the exact value of $X^T e$ (the dot product of every predictor column with the residual vector $e = y - \\hat{y}$)?",
+    "choices": [
+      "A) Equal to $n\\sigma^2$",
+      "B) Zero vector $\\mathbf{0}$",
+      "C) Always strictly positive",
+      "D) Equal to $R^2$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X062",
+      "M025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X062-02",
+    "topic_id": "X062",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A residuals-vs-fitted plot shows residuals tightly clustered near 0 for small $\\hat{y}$ and fanning out widely for large $\\hat{y}$. What violation is present?",
+    "choices": [
+      "A) Over-regularization",
+      "B) Zero leverage",
+      "C) Perfect multicollinearity",
+      "D) Heteroscedasticity (non-constant error variance)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X062",
+      "M026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X062-03",
+    "topic_id": "X062",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An OLS regression has $n = 200$ observations and $p = 6$ parameters (including intercept). What is the exact sum of all leverage values $\\sum_{i=1}^{200} h_{ii} = \\text{tr}(H)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X063-01",
+    "topic_id": "X063",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a twice-differentiable function $f: \\mathbb{R}^d \\to \\mathbb{R}$, which condition is necessary and sufficient for $f$ to be convex everywhere?",
+    "choices": [
+      "A) Its Hessian $\\nabla^2 f(x)$ is positive semidefinite ($\\nabla^2 f(x) \\succeq 0$) for all $x$",
+      "B) $f(x) \\ge 0$ for all $x$",
+      "C) Its determinant is negative",
+      "D) Its gradient is zero everywhere"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X063-02",
+    "topic_id": "X063",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does adding $\\frac{\\lambda}{2}\\|w\\|_2^2$ ($\\lambda > 0$) to a convex loss like logistic regression guarantee a *unique* global minimizer?",
+    "choices": [
+      "A) It shifts every Hessian eigenvalue upward by at least $\\lambda$, making the objective $\\lambda$-strongly convex",
+      "B) It makes the loss linear",
+      "C) It removes all training outliers",
+      "D) It forces $w = 0$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X063",
+      "X068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X063-03",
+    "topic_id": "X063",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which of the following ML training objectives is NON-CONVEX in its parameters?",
+    "choices": [
+      "A) L2-regularized logistic regression",
+      "B) Linear soft-margin SVM",
+      "C) Multi-layer neural network with ReLU hidden units",
+      "D) Ridge regression"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-01",
+    "topic_id": "X064",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Minimize $f(x_1, x_2) = x_1^2 + x_2^2$ subject to $x_1 + 2x_2 = 5$. What is the minimum objective value $f(x^*)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-02",
+    "topic_id": "X064",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In the same problem ($\\min x_1^2 + x_2^2$ s.t. $x_1 + 2x_2 - 5 = 0$), what is the optimal value of $x_2^*$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-03",
+    "topic_id": "X064",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under KKT complementary slackness $\\lambda_j g_j(x^*) = 0$ for an inequality constraint $g_j(x) \\le 0$, what must hold if $g_j(x^*) < 0$ (strictly inactive)?",
+    "choices": [
+      "A) The Lagrange multiplier must be $\\lambda_j = 0$",
+      "B) $\\lambda_j$ must be negative",
+      "C) $\\lambda_j$ must be strictly positive",
+      "D) $x^*$ cannot be optimal"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-04",
+    "topic_id": "X064",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Maximizing variance $v^T S v$ subject to $\\|v\\|_2^2 = 1$ using the Lagrangian $\\mathcal{L}(v, \\lambda) = v^T S v - \\lambda(v^T v - 1)$ yields which equation at stationarity?",
+    "choices": [
+      "A) $S v = \\lambda v$ (the symmetric eigenvalue equation)",
+      "B) $S^{-1} v = 0$",
+      "C) $S v = 0$",
+      "D) $v^T S v = 0$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X064",
+      "X022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-01",
+    "topic_id": "X065",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For $f(\\theta) = \\frac{1}{2} a \\theta^2$ with $a = 8.0$, what is the exact 1-step optimal learning rate $\\eta = 1/a$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-02",
+    "topic_id": "X065",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For $f(\\theta) = \\frac{1}{2} a \\theta^2$ with $a = 8.0$, above what learning rate $\\eta_{\\max} = 2/a$ does gradient descent strictly diverge?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-03",
+    "topic_id": "X065",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Starting at $\\theta_0 = 10.0$ on $f(\\theta) = 2\\theta^2$ (note $a=4$) with $\\eta = 0.2$, compute $\\theta_2$ after 2 gradient descent steps.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-04",
+    "topic_id": "X065",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does standardizing features before running gradient descent on linear/logistic regression dramatically accelerate convergence?",
+    "choices": [
+      "A) It eliminates the need for a learning rate",
+      "B) It reduces the Hessian condition number $\\kappa = L/\\mu$, turning narrow elongated valleys into nearly spherical bowls",
+      "C) It changes the global minimum of unregularized OLS",
+      "D) It makes the gradient equal to zero at step 0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X065",
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X066-01",
+    "topic_id": "X066",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is shuffling the training dataset at each epoch essential for mini-batch SGD?",
+    "choices": [
+      "A) Shuffling eliminates the need for validation sets",
+      "B) Without shuffling, ordered mini-batches (e.g., sorted by class or time) produce strongly biased gradient steps that oscillate",
+      "C) Shuffling makes the loss convex",
+      "D) Shuffling reduces GPU memory usage"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X066-02",
+    "topic_id": "X066",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Increasing mini-batch size from $B=16$ to $B=256$ reduces the standard deviation of the stochastic gradient estimate by what factor?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X066-03",
+    "topic_id": "X066",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens to constant-step-size SGD (with $\\eta$ never decayed) near the minimum $\\theta^*$ of a strongly convex objective with non-zero gradient noise?",
+    "choices": [
+      "A) Its variance becomes zero automatically",
+      "B) It converges to and orbits within a noise ball of radius $O(\\eta \\sigma_g^2 / B)$ rather than reaching $\\theta^*$ exactly",
+      "C) It always reaches exact machine precision $10^{-16}$",
+      "D) It always diverges to infinity"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X067-01",
+    "topic_id": "X067",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under cosine annealing $\\eta_t = \\eta_{\\min} + \\frac{1}{2}(\\eta_{\\max} - \\eta_{\\min})(1 + \\cos(\\pi t / T))$ with $\\eta_{\\max} = 0.01, \\eta_{\\min} = 0.00$, what is $\\eta_t$ at the midpoint $t = T/2$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X067-02",
+    "topic_id": "X067",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does Nesterov accelerated gradient outperform vanilla gradient descent on ill-conditioned convex objectives ($\\kappa = L/\\mu \\gg 1$)?",
+    "choices": [
+      "A) It computes the exact Hessian inverse at every step",
+      "B) It only works for $\\kappa = 1$",
+      "C) It reduces iteration complexity dependence from $O(\\kappa)$ to $O(\\sqrt{\\kappa})$",
+      "D) It removes the need for gradients"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X067-03",
+    "topic_id": "X067",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is linear learning-rate warmup commonly used at the start of AdamW training for deep transformers?",
+    "choices": [
+      "A) Warmup eliminates weight decay",
+      "B) AdamW cannot run at step 1 without warmup",
+      "C) Early gradient statistics ($v_t$) and random initial weights produce noisy, high-variance updates that can destabilize training if $\\eta$ starts at peak value",
+      "D) Warmup makes the dataset smaller"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-01",
+    "topic_id": "X068",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For 1D Ridge minimization $\\frac{1}{2}(w - 4.0)^2 + \\frac{\\lambda}{2} w^2$ with $\\lambda = 3.0$, compute the optimal weight $\\hat{w}_{\\text{L2}}$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-02",
+    "topic_id": "X068",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For 1D Lasso minimization $\\frac{1}{2}(w - 0.7)^2 + \\lambda |w|$ with $\\lambda = 1.0$, compute the optimal weight $\\hat{w}_{\\text{L1}}$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-03",
+    "topic_id": "X068",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under Bayesian MAP estimation, L1 (Lasso) regularization corresponds to placing which prior distribution on the weights $w$?",
+    "choices": [
+      "A) Zero-mean Gaussian prior",
+      "B) Uniform prior",
+      "C) Zero-mean Laplace (double-exponential) prior",
+      "D) Poisson prior"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X068",
+      "X084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-04",
+    "topic_id": "X068",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should the intercept/bias term $b$ be excluded from L1/L2 regularization penalties?",
+    "choices": [
+      "A) $b$ is always zero",
+      "B) Regularizing $b$ causes NaNs",
+      "C) Penalizing $b$ shrinks predictions toward zero rather than the target mean and makes the fit sensitive to shifting $y$ by a constant",
+      "D) The derivative of $b^2$ is undefined"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X068",
+      "M028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-01",
+    "topic_id": "X069",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the Shannon entropy (in bits) of the discrete distribution $P = [0.5, 0.25, 0.25]$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-02",
+    "topic_id": "X069",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the maximum possible Shannon entropy (in bits) of a categorical distribution over $K = 16$ classes?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-03",
+    "topic_id": "X069",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An autoregressive language model achieves an average token cross-entropy of $H = 3.0$ bits per token. What is its perplexity?",
+    "choices": [
+      "A) $\\log_2(3) \\approx 1.58$",
+      "B) $e^3 \\approx 20.09$",
+      "C) $3.0$",
+      "D) $2^3 = 8.0$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X069",
+      "X070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-04",
+    "topic_id": "X069",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A student writes `H = -np.sum(p * np.log2(p))` and gets `nan` on `p = np.array([1.0, 0.0])`. What is the exact cause and clean fix?",
+    "choices": [
+      "A) Replace `np.log2` with `np.log10`",
+      "B) `np.log2(1.0)` is `nan`",
+      "C) NumPy arrays cannot contain 0.0",
+      "D) `0.0 * np.log2(0.0)` produces `0.0 * -inf = nan`; filter `p = p[p > 0]` before taking logs"
+    ],
+    "code_context": "p = np.array([1.0, 0.0])\nH = -np.sum(p * np.log2(p))  # returns nan!",
+    "estimated_required_knowledge": [
+      "X069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-01",
+    "topic_id": "X070",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A binary classifier predicts $q = 0.5$ on an example whose true label is $y = 1$. Compute the binary cross-entropy loss in nats ($-\\ln q$) rounded to 4 decimals.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-02",
+    "topic_id": "X070",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given $H(P) = 0.60$ nats and $D_{\\text{KL}}(P \\| Q) = 0.25$ nats, what is the exact cross-entropy $H(P, Q)$ in nats?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-03",
+    "topic_id": "X070",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a fixed ground-truth data distribution $P$, minimizing cross-entropy $H(P, Q_\\theta)$ with respect to $\\theta$ is mathematically identical to:",
+    "choices": [
+      "A) Minimizing squared logit norm",
+      "B) Minimizing $D_{\\text{KL}}(Q_\\theta \\| P)$",
+      "C) Maximizing $H(P)$",
+      "D) Minimizing $D_{\\text{KL}}(P \\| Q_\\theta)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X070",
+      "X071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-04",
+    "topic_id": "X070",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should deep learning frameworks compute cross-entropy directly from raw logits via `log_softmax` rather than applying `softmax` followed by `np.log`?",
+    "choices": [
+      "A) `softmax` is non-differentiable",
+      "B) `log_softmax` changes the optimal weights",
+      "C) Raw logits are always bounded in $[0, 1]$",
+      "D) Log-sum-exp shifting avoids both `exp(large)` overflow and `log(0)` underflow to `-inf`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X070",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X071-01",
+    "topic_id": "X071",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which fundamental property does KL divergence $D_{\\text{KL}}(P \\| Q)$ satisfy?",
+    "choices": [
+      "A) $D_{\\text{KL}}(P \\| Q) \\ge 0$ with equality iff $P = Q$ almost everywhere, and it is asymmetric",
+      "B) $D_{\\text{KL}}$ satisfies the triangle inequality",
+      "C) $D_{\\text{KL}}$ can be negative when $Q$ has higher entropy",
+      "D) $D_{\\text{KL}}(P \\| Q) = D_{\\text{KL}}(Q \\| P)$ always"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X071-02",
+    "topic_id": "X071",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Using the closed-form Gaussian KL formula $D_{\\text{KL}}(\\mathcal{N}(\\mu, \\sigma^2) \\| \\mathcal{N}(0, 1)) = \\frac{1}{2}(\\sigma^2 + \\mu^2 - 1 - \\ln\\sigma^2)$, compute the KL divergence for $\\mu = 2.0, \\sigma = 1.0$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X071-03",
+    "topic_id": "X071",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In RLHF fine-tuning of a language model, why is a KL penalty $+\\beta D_{\\text{KL}}(\\pi_\\theta \\| \\pi_{\\text{ref}})$ subtracted from the reward?",
+    "choices": [
+      "A) To eliminate the need for a reward model",
+      "B) To force $\\pi_\\theta$ to become uniform over the vocabulary",
+      "C) To speed up tokenization",
+      "D) To prevent the fine-tuned policy from reward-hacking and drifting into incoherent outputs far from the pretrained reference model"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X072-01",
+    "topic_id": "X072",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Four i.i.d. waiting times from $\\text{Exponential}(\\lambda)$ are $[2.0, 4.0, 1.0, 3.0]$. What is the MLE $\\hat{\\lambda}_{\\text{MLE}}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X072-02",
+    "topic_id": "X072",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Minimizing Mean Absolute Error (L1 loss) in linear regression is equivalent to Maximum Likelihood Estimation under which noise distribution?",
+    "choices": [
+      "A) Poisson noise",
+      "B) Zero-mean Laplace noise",
+      "C) Zero-mean Gaussian noise",
+      "D) Uniform noise"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X072",
+      "M031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X072-03",
+    "topic_id": "X072",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do we maximize the *log*-likelihood $\\sum_{i=1}^n \\log p(x_i \\mid \\theta)$ rather than the raw likelihood product $\\prod_{i=1}^n p(x_i \\mid \\theta)$?",
+    "choices": [
+      "A) Raw likelihood has a different maximizer",
+      "B) Products cannot be differentiated",
+      "C) $\\log$ is strictly increasing (preserving the exact maximizer) while turning underflow-prone products into stable sums with additive gradients",
+      "D) Log-likelihood is always positive"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X073-01",
+    "topic_id": "X073",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which condition makes a function $f: A \\to B$ bijective (and therefore invertible)?",
+    "choices": [
+      "A) Surjective only",
+      "B) Continuous only",
+      "C) Both injective (one-to-one) and surjective (onto)",
+      "D) Injective only"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X073-02",
+    "topic_id": "X073",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is $f(x) = x^2$ with domain $\\mathbb{R}$ and codomain $\\mathbb{R}$ NOT bijective?",
+    "choices": [
+      "A) It fails both injectivity ($f(-2)=f(2)$) and surjectivity (no real $x$ maps to $-1$)",
+      "B) It fails only surjectivity",
+      "C) It fails only injectivity",
+      "D) It is undefined at $x=0$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X073-03",
+    "topic_id": "X073",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In feature hashing (mapping 100,000 unique token strings into 1,024 hash buckets), which function property is intentionally sacrificed?",
+    "choices": [
+      "A) Determinism",
+      "B) Injectivity (distinct tokens can collide into the same bucket)",
+      "C) Finite codomain",
+      "D) Function well-definedness"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X074-01",
+    "topic_id": "X074",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which statement is logically equivalent to the implication $P \\implies Q$?",
+    "choices": [
+      "A) The converse $Q \\implies P$",
+      "B) $P \\land \\neg Q$",
+      "C) The inverse $\\neg P \\implies \\neg Q$",
+      "D) The contrapositive $\\neg Q \\implies \\neg P$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X074-02",
+    "topic_id": "X074",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the logical negation of the quantified statement 'For all rows $i$, feature $x_i$ is non-null' ($\\forall i, P(i)$)?",
+    "choices": [
+      "A) No rows exist",
+      "B) For all rows $i$, feature $x_i$ is null",
+      "C) There exists at least one row $i$ where feature $x_i$ is null ($\\exists i, \\neg P(i)$)",
+      "D) At least half of rows are null"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X074-03",
+    "topic_id": "X074",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You want to select rows that are NOT (active AND high_risk) in Pandas. Which expression is logically equivalent to `~(df['active'] & df['high_risk'])`?",
+    "choices": [
+      "A) `(~df['active']) | (~df['high_risk'])`",
+      "B) `(~df['active']) & (~df['high_risk'])`",
+      "C) `df['active'] ^ df['high_risk']`",
+      "D) `df['active'] | df['high_risk']`"
+    ],
+    "code_context": "mask = ~(df['active'] & df['high_risk'])",
+    "estimated_required_knowledge": [
+      "X074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X075-01",
+    "topic_id": "X075",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What are the two mandatory components of a valid proof by mathematical induction for $\\forall n \\ge 1, P(n)$?",
+    "choices": [
+      "A) Checking $n=1, 2, 3$ only",
+      "B) Base case $P(1)$ and inductive step $\\forall k \\ge 1, P(k) \\implies P(k+1)$",
+      "C) Inductive step alone without a base case",
+      "D) Proving $P(100)$ only"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X075-02",
+    "topic_id": "X075",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a proof by contradiction of statement $Q$, what is the correct logical structure?",
+    "choices": [
+      "A) Assume $\\neg Q$ and derive a contradiction ($R \\land \\neg R$), thereby concluding $Q$ must be true",
+      "B) Assume $Q$ and show $Q$ is consistent with one example",
+      "C) Assume $\\neg Q$ and show $\\neg Q$ is complicated",
+      "D) Test $Q$ on 10,000 random inputs"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X075-03",
+    "topic_id": "X075",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "By induction, a full binary decision tree with $L = 16$ leaf nodes has how many TOTAL nodes (internal + leaves)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X076-01",
+    "topic_id": "X076",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A finite directed graph admits a valid topological ordering if and only if:",
+    "choices": [
+      "A) It is a complete graph",
+      "B) Every vertex has degree 2",
+      "C) It has an even number of edges",
+      "D) It is a Directed Acyclic Graph (contains no directed cycles)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X076-02",
+    "topic_id": "X076",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An undirected graph has 12 edges. By the Handshaking Lemma, what is the exact sum of vertex degrees $\\sum_{v \\in V} \\deg(v)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X076-03",
+    "topic_id": "X076",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Kahn's topological sort algorithm, how do you detect that a curriculum prerequisite graph contains a directed cycle?",
+    "choices": [
+      "A) The graph has more than 10 edges",
+      "B) Two vertices have the same out-degree",
+      "C) The first vertex has in-degree 0",
+      "D) The queue empties before all $|V|$ vertices have been output (output length $< |V|$)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X076",
+      "E024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X077-01",
+    "topic_id": "X077",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A full-rank matrix $X$ has 2-norm condition number $\\kappa_2(X) = 10^4$. What is the exact condition number of the normal-equations matrix $X^T X$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X077-02",
+    "topic_id": "X077",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Matrix $A = 0.01 I_{20}$ has $\\det(A) = 10^{-40}$. What is its 2-norm condition number $\\kappa_2(A)$?",
+    "choices": [
+      "A) $20.0$",
+      "B) $0.01$",
+      "C) $10^{40}$ (horribly ill-conditioned)",
+      "D) $1.0$ (perfectly conditioned, despite the tiny determinant)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X077-03",
+    "topic_id": "X077",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which method solves an ill-conditioned OLS problem $\\min_w \\|Xw - y\\|_2^2$ with the highest numerical accuracy?",
+    "choices": [
+      "A) Unscaled vanilla gradient descent",
+      "B) Computing Cramer's rule with determinants",
+      "C) Forming $X^TX$ and calling `np.linalg.inv(X.T @ X) @ X.T @ y`",
+      "D) QR or SVD decomposition (`np.linalg.lstsq`) directly on $X$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X077",
+      "X080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X078-01",
+    "topic_id": "X078",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `bfloat16` require far less gradient loss scaling during neural network training than IEEE `float16`?",
+    "choices": [
+      "A) `float16` cannot represent negative numbers",
+      "B) `bfloat16` keeps the same 8-bit exponent range as `float32` ($\\sim 10^{38}$), whereas `float16` overflows above $65{,}504$",
+      "C) `bfloat16` uses 32 bits per number",
+      "D) `bfloat16` has more mantissa precision than `float16`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X078-02",
+    "topic_id": "X078",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In IEEE 754 `float64`, why does `(1e16 + 1.0) - 1e16` evaluate to `0.0` instead of `1.0`?",
+    "choices": [
+      "A) `1e16` has ULP spacing $> 1.0$, so `1.0` is lost to rounding when added to `1e16`",
+      "B) `1e16` overflows `float64`",
+      "C) Python truncates floats to ints",
+      "D) Subtraction is undefined for large floats"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X078-03",
+    "topic_id": "X078",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In `float32`, `np.exp(100.0)` overflows to `inf` (max `float32` is $\\approx 3.4\\times 10^{38}$, $\\ln(3.4\\times 10^{38}) \\approx 88.7$). How do you compute softmax stably on logits `[100.0, 101.0, 99.0]`?",
+    "choices": [
+      "A) Clip logits at 0",
+      "B) Divide logits by 100",
+      "C) Replace `exp` with `z**2`",
+      "D) Subtract `np.max(logits)` before exponentiating: `exp(z - max(z)) / sum(exp(z - max(z)))`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X078",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X079-01",
+    "topic_id": "X079",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the truncation error order of the central finite-difference formula $\\frac{f(x+h) - f(x-h)}{2h}$ for smooth $f$?",
+    "choices": [
+      "A) $O(h^2)$ because the second-derivative $h^2$ Taylor terms cancel identically",
+      "B) $O(h)$",
+      "C) Exact zero error for any $h > 0$",
+      "D) $O(1)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X079-02",
+    "topic_id": "X079",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When running a finite-difference `gradcheck` on a custom neural-network layer, which precision and step size $h$ should you use?",
+    "choices": [
+      "A) `float32` with $h = 1.0$",
+      "B) `float64` with $h = 10^{-16}$",
+      "C) `float16` with $h = 10^{-12}$",
+      "D) `float64` with central difference step $h \\approx 10^{-6}$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X079",
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X079-03",
+    "topic_id": "X079",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can `gradcheck` report a false failure on a ReLU layer if an input element happens to equal `0.0`?",
+    "choices": [
+      "A) ReLU overflows in `float64`",
+      "B) ReLU has a non-differentiable kink at $0$, so $(f(0+h)-f(0-h))/(2h) = 0.5$ disagrees with a subgradient of $0$ or $1$",
+      "C) ReLU has infinite gradient at $0$",
+      "D) Central difference cannot be used on piecewise functions anywhere"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X080-01",
+    "topic_id": "X080",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which matrix factorization is fastest and most natural for solving a symmetric positive definite (SPD) linear system $(X^TX + \\lambda I)w = X^Ty$?",
+    "choices": [
+      "A) Cholesky factorization $A = L L^T$ ($\\approx \\frac{1}{3}n^3$ flops)",
+      "B) Explicit matrix inversion",
+      "C) Gram-Schmidt on $A^{-1}$",
+      "D) General eigendecomposition"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X080-02",
+    "topic_id": "X080",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An SPD matrix $A$ has Cholesky factor $L$ with diagonal entries $[2.0, e, e^2]$ (where $e = \\exp(1)$). What is $\\ln\\det(A)$ rounded to 4 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X080-03",
+    "topic_id": "X080",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `np.log(np.linalg.det(K))` frequently fail on a $500\\times 500$ Gaussian Process covariance matrix $K$?",
+    "choices": [
+      "A) SPD matrices have negative determinants",
+      "B) `det` is only defined for $2\\times 2$ matrices",
+      "C) `np.log` cannot accept `float64`",
+      "D) The product of 500 eigenvalues overflows to `inf` or underflows to `0.0` before `np.log` is applied; use `2*sum(log(diag(cholesky(K))))` or `slogdet` instead"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X080",
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X081-01",
+    "topic_id": "X081",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the decay ODE $y'(t) = -5 y(t)$ with $y(0) = 1$, above what Forward Euler step size $h_{\\max}$ does the numerical solution diverge?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X081-02",
+    "topic_id": "X081",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which classical numerical ODE integrator corresponds directly to standard gradient descent $\\theta_{t+1} = \\theta_t - \\eta \\nabla L(\\theta_t)$ on the gradient-flow ODE $\\dot{\\theta} = -\\nabla L(\\theta)$?",
+    "choices": [
+      "A) Backward implicit Euler",
+      "B) Simpson's quadrature rule",
+      "C) Classical 4th-order Runge-Kutta (RK4)",
+      "D) Forward (explicit) Euler method with step size $h = \\eta$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X081",
+      "X065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X081-03",
+    "topic_id": "X081",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When halving step size $h \\to h/2$, by approximately what factor does the global truncation error of classical RK4 ($O(h^4)$) shrink?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X082-01",
+    "topic_id": "X082",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a row-stochastic Markov transition matrix $P$ (each row sums to 1), which equation defines a stationary distribution row vector $\\pi$?",
+    "choices": [
+      "A) $P \\pi = 0$",
+      "B) $\\pi P = 0$",
+      "C) $\\pi P = \\pi$ with $\\pi_i \\ge 0$ and $\\sum_i \\pi_i = 1$",
+      "D) $P^2 = I$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X082-02",
+    "topic_id": "X082",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the 2-state row-stochastic chain $P = [[0.8, 0.2], [0.3, 0.7]]$, what is the stationary probability $\\pi_1$ of state 1?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X082-03",
+    "topic_id": "X082",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does the 2-state Markov chain $P = [[0, 1], [1, 0]]$ fail to converge to its stationary distribution $\\pi = [0.5, 0.5]$ when started at $\\mu_0 = [1, 0]$?",
+    "choices": [
+      "A) Its rows do not sum to 1",
+      "B) It is periodic (period 2), so $\\mu_t$ alternates forever between $[1, 0]$ and $[0, 1]$",
+      "C) It has no stationary distribution",
+      "D) It is non-Markovian"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-01",
+    "topic_id": "X083",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given bivariate Gaussian $\\mathbf{X} \\sim \\mathcal{N}(\\mathbf{0}, [[4, 2], [2, 4]])$, what is the conditional mean $\\mathbb{E}[X_1 \\mid X_2 = 4]$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-02",
+    "topic_id": "X083",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the same bivariate Gaussian $\\Sigma = [[4, 2], [2, 4]]$, what is the conditional variance $\\text{Var}(X_1 \\mid X_2 = 4)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-03",
+    "topic_id": "X083",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If random vector $\\mathbf{X}$ has covariance matrix $\\Sigma$, what is the covariance matrix of the affine transform $A\\mathbf{X} + \\mathbf{b}$?",
+    "choices": [
+      "A) $A^T \\Sigma A$",
+      "B) $A^2 \\Sigma$",
+      "C) $A \\Sigma + \\mathbf{b}$",
+      "D) $A \\Sigma A^T$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-04",
+    "topic_id": "X083",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do you draw samples from $\\mathcal{N}(\\boldsymbol{\\mu}, \\Sigma)$ given a standard normal generator $\\mathbf{z} \\sim \\mathcal{N}(\\mathbf{0}, I)$?",
+    "choices": [
+      "A) Compute Cholesky factor $\\Sigma = L L^T$ and return $\\boldsymbol{\\mu} + L \\mathbf{z}$",
+      "B) Return $\\boldsymbol{\\mu} + \\Sigma \\mathbf{z}$",
+      "C) Multiply each element of $\\mathbf{z}$ by $\\text{diag}(\\Sigma)$",
+      "D) Return $\\boldsymbol{\\mu} + \\Sigma^{-1} \\mathbf{z}$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X083",
+      "X080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-01",
+    "topic_id": "X084",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Starting with prior $\\theta \\sim \\text{Beta}(2, 18)$, you observe $k = 6$ successes in $n = 20$ independent trials. What is the posterior mean $\\mathbb{E}[\\theta \\mid \\mathcal{D}]$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-02",
+    "topic_id": "X084",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a Normal-Normal conjugate model with prior $\\mathcal{N}(\\mu_0=0, \\tau_0^2=4)$ and $n=3$ observations summing to $\\sum x_i = 12$ with known observation variance $\\sigma^2=4$, compute the posterior mean $\\mu_n$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-03",
+    "topic_id": "X084",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does Bayesian updating produce the exact same posterior whether you process 100 i.i.d. observations in one batch or update sequentially 10 observations at a time?",
+    "choices": [
+      "A) Only for Gaussian distributions",
+      "B) By Bayes' rule and conditional independence of observations given $\\theta$, likelihoods multiply associatively so yesterday's posterior becomes today's exact prior",
+      "C) Because priors are ignored after batch 1",
+      "D) Only when sample size is even"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X084",
+      "X042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-04",
+    "topic_id": "X084",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does Thompson Sampling use the Bayesian posterior $p(\\theta_a \\mid \\mathcal{D})$ in a multi-armed bandit?",
+    "choices": [
+      "A) Always pick the arm with highest prior mean",
+      "B) At each round, draw one sample $\\tilde{\\theta}_a \\sim p(\\theta_a \\mid \\mathcal{D})$ per arm and pull the arm with largest $\\tilde{\\theta}_a$, naturally balancing exploration and exploitation",
+      "C) Always pick the arm with largest variance",
+      "D) Pull arms uniformly at random forever"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-01",
+    "topic_id": "X085",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Using the finite-class PAC bound $\\epsilon = \\sqrt{\\frac{\\ln(2M/\\delta)}{2n}}$ with $M = 100, n = 2000, \\delta = 0.05$, compute $\\epsilon$ rounded to 4 decimals.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-02",
+    "topic_id": "X085",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the exact VC dimension of a linear classifier (hyperplane with intercept $\\text{sign}(w^T x + b)$) in $\\mathbb{R}^d$ when $d = 10$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-03",
+    "topic_id": "X085",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does repeatedly iterating on hyperparameters using the final test set invalidate the single-model ($M=1$) Hoeffding generalization guarantee?",
+    "choices": [
+      "A) Adaptive selection over $M$ tried models introduces selection bias (multiple comparisons), inflating the true generalization gap by a $\\sqrt{\\ln M}$ factor (or worse under adaptivity)",
+      "B) It changes the loss from 0-1 to MSE",
+      "C) It makes Hoeffding's inequality invalid for bounded losses",
+      "D) It shrinks the training set"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X085",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-04",
+    "topic_id": "X085",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "According to the finite-class PAC bound $\\epsilon = \\sqrt{\\frac{\\ln(2M/\\delta)}{2n}}$, how does doubling the number of candidate models $M$ compare to halving the desired error tolerance $\\epsilon$?",
+    "choices": [
+      "A) Doubling $M$ requires $4\\times$ more data",
+      "B) Neither affects sample size $n$",
+      "C) Halving $\\epsilon$ only requires $\\ln 2$ more data",
+      "D) Doubling $M$ adds only a tiny additive $\\ln 2$ inside the square root, whereas halving $\\epsilon$ requires quadrupling ($4\\times$) the sample size $n$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "X085"
+    ]
+  }
+]

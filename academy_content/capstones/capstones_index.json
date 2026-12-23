@@ -1,0 +1,256 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-01",
+    "slug": "leakage_proof_churn_engine",
+    "title": "Leakage-Proof Subscription Churn & Renewal Early-Warning Engine",
+    "difficulty": "Intermediate",
+    "topic_ids": [
+      "M011",
+      "M023",
+      "M038",
+      "M048",
+      "M071"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-01_leakage_proof_churn_engine.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-02",
+    "slug": "multi_horizon_demand_forecasting",
+    "title": "Leakage-Proof Multi-Horizon Hierarchical Demand Forecasting Engine",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "M023",
+      "M048",
+      "M071",
+      "E015",
+      "X045"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-02_multi_horizon_demand_forecasting.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-03",
+    "slug": "calibrated_credit_risk_and_fairness_engine",
+    "title": "Calibrated Credit-Default Risk Engine with Subgroup Fairness & Reject-Inference Audit",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "M023",
+      "M024",
+      "M034",
+      "M069",
+      "M084",
+      "M085",
+      "E066"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-03_calibrated_credit_risk_and_fairness_engine.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-04",
+    "slug": "end_to_end_mlops_registry_drift_and_rollback",
+    "title": "End-to-End Local MLOps Pipeline: Versioned Registry, FastAPI Inference, Drift Monitor & Auto-Rollback",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "E027",
+      "E032",
+      "E040",
+      "E058",
+      "E061",
+      "E062",
+      "E063",
+      "E064",
+      "M078"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-04_end_to_end_mlops_registry_drift_and_rollback.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-05",
+    "slug": "from_scratch_autograd_framework",
+    "title": "From-Scratch Reverse-Mode Automatic Differentiation & Mini Deep Learning Framework",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "D011",
+      "X027",
+      "X031",
+      "E014",
+      "E016"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-05_from_scratch_autograd_framework.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-06",
+    "slug": "parameter_efficient_adaptation_and_quantized_serving",
+    "title": "Parameter-Efficient Adaptation (LoRA), Group-Wise Quantization & Controlled RAG-vs-FT Evaluation",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "D071",
+      "D072",
+      "D073",
+      "D074",
+      "D076",
+      "D077",
+      "D083",
+      "D084"
+    ],
+    "compute_tier": "cpu_core_optional_gpu",
+    "markdown_path": "capstones/CAP-06_parameter_efficient_adaptation_and_quantized_serving.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-07",
+    "slug": "mini_language_model_attention_inspector",
+    "title": "Tiny Character-Level Transformer and Attention Inspector",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "D005",
+      "D011",
+      "D012",
+      "D013",
+      "D017",
+      "D055",
+      "D056",
+      "D057",
+      "D058",
+      "D060",
+      "D064"
+    ],
+    "compute_tier": "cpu_core_optional_gpu",
+    "markdown_path": "capstones/CAP-07_mini_language_model_attention_inspector.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-08",
+    "slug": "verifiable_citation_rag_system",
+    "title": "Verifiable Citation-Grounded Scientific Literature RAG System",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "D073",
+      "A027",
+      "E014",
+      "E027"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-08_verifiable_citation_rag_system.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-09",
+    "slug": "sandboxed_code_review_bug_triage",
+    "title": "Evidence-Grounded Code Review and Bug-Triage Agent",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "A001",
+      "A002",
+      "A005",
+      "A009",
+      "A012",
+      "A013",
+      "A014",
+      "A015",
+      "A036",
+      "A041",
+      "A046",
+      "A049",
+      "A050",
+      "D077"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-09_sandboxed_code_review_bug_triage.md",
+    "status": "completed",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-10",
+    "slug": "multi_agent_ablation",
+    "title": "Debate-and-Verify Research Synthesis with Controlled Multi-Agent Ablations",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "A016",
+      "A017",
+      "A018",
+      "A021",
+      "A022",
+      "A023",
+      "A024",
+      "A025",
+      "A043",
+      "A046",
+      "A047",
+      "A048",
+      "A052"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-10_multi_agent_ablation.md",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-11",
+    "slug": "offline_model_registry_rollback",
+    "title": "Offline Model Registry, Shadow Evaluation and Verified Rollback Service",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "M048",
+      "M051",
+      "M054",
+      "M055",
+      "D029",
+      "D030",
+      "D031",
+      "D032",
+      "A016",
+      "A017",
+      "A019"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-11_offline_model_registry_rollback.md",
+    "required_sections_verified": true
+  },
+  {
+    "schema_version": "1.0.0",
+    "capstone_id": "CAP-12",
+    "slug": "uncertainty_aware_triage_research_benchmark",
+    "title": "Uncertainty-Aware Triage Decision-Support Research Benchmark",
+    "difficulty": "Advanced",
+    "topic_ids": [
+      "M048",
+      "M066",
+      "M069",
+      "M084",
+      "M085",
+      "D077",
+      "A046",
+      "A047",
+      "A052"
+    ],
+    "compute_tier": "cpu_only",
+    "markdown_path": "capstones/CAP-12_uncertainty_aware_triage_research_benchmark.md",
+    "required_sections_verified": true
+  }
+]

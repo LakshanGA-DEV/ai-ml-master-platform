@@ -1,0 +1,57 @@
+topic_id,track,topic_name,base_difficulty_1_to_5
+M003,Machine Learning,Supervised learning,1
+M009,Machine Learning,"Features, labels and samples",1
+M011,Machine Learning,"Training, validation and test sets",2
+M012,Machine Learning,"Generalization, bias and variance",2
+M015,Machine Learning,Exploratory data analysis,2
+M016,Machine Learning,Missing-data mechanisms,2
+M017,Machine Learning,Missing-value imputation,2
+M018,Machine Learning,Categorical encoding,2
+M023,Machine Learning,Data leakage and target leakage,3
+M024,Machine Learning,Dataset splitting and cross-validation,3
+M037,Machine Learning,Binary and multiclass classification,4
+M038,Machine Learning,Logistic regression,4
+M047,Machine Learning,Class imbalance and resampling,5
+M048,Machine Learning,Probability calibration,5
+M056,Machine Learning,ML pipelines and preprocessing leakage,5
+M067,Machine Learning,"Classification metrics: precision, recall and F1",5
+M070,Machine Learning,Stratification and grouped validation,5
+M071,Machine Learning,Time-aware validation and backtesting,5
+M078,Machine Learning,Concept drift and online learning,5
+M080,Machine Learning,Adaptive learning and knowledge tracing,5
+D002,Deep Learning,Perceptrons and linear units,1
+D003,Deep Learning,Multilayer perceptrons (MLPs),1
+D005,Deep Learning,"Tensor shapes, ranks and batches",1
+D010,Deep Learning,Forward propagation,1
+D011,Deep Learning,"Loss functions: MSE, cross-entropy and BCE",2
+D012,Deep Learning,Backpropagation intuition,2
+D015,Deep Learning,Gradient descent and stochastic gradients,2
+D027,Deep Learning,Training and validation loops,3
+X011,Mathematics,Scalars and vectors,2
+X014,Mathematics,Dot products and projections,2
+X017,Mathematics,"Matrices, shapes and notation",2
+X018,Mathematics,Matrix addition and multiplication,2
+X025,Mathematics,Derivatives and rates of change,3
+X027,Mathematics,Chain rule,3
+X040,Mathematics,Conditional probability,4
+X042,Mathematics,Bayes' theorem,4
+X044,Mathematics,Expectation and expected value,5
+X045,Mathematics,"Variance, standard deviation and covariance",5
+X069,Mathematics,Entropy and information content,5
+X070,Mathematics,Cross-entropy,5
+A001,Agentic AI,What an AI agent is,1
+A002,Agentic AI,Agents versus workflows,1
+A006,Agentic AI,Prompt design and task specification,1
+A008,Agentic AI,Structured generation and JSON schemas,1
+A012,Agentic AI,Tool/function calling contracts,2
+A015,Agentic AI,"Tool errors, retries and timeouts",2
+A027,Agentic AI,Grounded answers and source citations,3
+E003,Python APIs and ML Systems,"Functions, arguments and return values",1
+E006,Python APIs and ML Systems,"Modules, imports and package structure",1
+E008,Python APIs and ML Systems,Exceptions and error handling,1
+E010,Python APIs and ML Systems,Type hints and static checking basics,1
+E014,Python APIs and ML Systems,NumPy arrays and vectorized operations,2
+E015,Python APIs and ML Systems,Pandas DataFrames and groupby,2
+E016,Python APIs and ML Systems,Time and space complexity (Big-O),2
+E020,Python APIs and ML Systems,"Graphs, BFS and DFS",2
+E027,Python APIs and ML Systems,"Data types, schema design and validation",3

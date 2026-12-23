@@ -59,3 +59,5 @@ service-account*.json
 .vercel/
 .netlify/
 supabase/.temp/
+/outputs/reports/reference_metrics.json
+.ruff_cache/

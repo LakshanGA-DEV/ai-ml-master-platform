@@ -1,0 +1,4742 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M001-01",
+    "topic_id": "M001",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How are Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning (DL) related?",
+    "choices": [
+      "A) AI, ML, and DL are completely disjoint fields",
+      "B) ML is a subset of DL, which is a subset of AI",
+      "C) DL is a subset of ML, which is a subset of AI",
+      "D) Deep Learning excludes gradient-based learning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M001-02",
+    "topic_id": "M001",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You have a clean 40,000-row tabular dataset with 35 heterogeneous numeric and categorical features and a tight CPU latency budget. Which model family is typically the strongest first serious benchmark?",
+    "choices": [
+      "A) Unsupervised $k$-means clustering",
+      "B) A 1-billion-parameter transformer trained from scratch",
+      "C) Gradient-boosted decision trees (GBDT) alongside a regularized linear baseline",
+      "D) Pure random guessing"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M001-03",
+    "topic_id": "M001",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the primary architectural advantage of Deep Learning over classical ML on raw image, audio, and text inputs?",
+    "choices": [
+      "A) Deep learning requires less data than linear regression",
+      "B) Multi-layer neural networks learn hierarchical feature representations directly from raw unstructured inputs rather than relying on hand-crafted features",
+      "C) Deep learning has a closed-form matrix inverse solution",
+      "D) Deep learning never overfits"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M002-01",
+    "topic_id": "M002",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An LLM is pretrained on trillions of unlabeled web tokens by predicting the next token $w_t$ from preceding tokens $w_{<t}$. Which ML paradigm is this?",
+    "choices": [
+      "A) Reinforcement learning with human labels",
+      "B) Supervised learning requiring human-annotated labels for every token",
+      "C) Self-supervised learning",
+      "D) Classical unsupervised clustering"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M002",
+      "M006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M002-02",
+    "topic_id": "M002",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which ML paradigm is required when an agent's chosen action affects future states and yields delayed cumulative rewards?",
+    "choices": [
+      "A) Static OLS regression",
+      "B) Naive Bayes",
+      "C) Reinforcement learning",
+      "D) Unsupervised PCA"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M002",
+      "M007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M002-03",
+    "topic_id": "M002",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You have 500 expert-labeled radiology scans and 50,000 unlabeled scans from the same hospitals. Which paradigm directly targets combining both pools?",
+    "choices": [
+      "A) Semi-supervised learning (e.g., pseudo-labeling or consistency regularization)",
+      "B) Unsupervised $k$-means replacing all labels",
+      "C) Supervised learning on the 50,000 unlabeled scans alone",
+      "D) Pure reinforcement learning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M002",
+      "M005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M003-01",
+    "topic_id": "M003",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In supervised learning, what is the difference between Empirical Risk $\\hat{R}_n(f)$ and Population Risk $R(f)$?",
+    "choices": [
+      "A) Empirical risk is always larger than population risk",
+      "B) Empirical risk is average loss on the finite training sample, whereas population risk is expected loss over the true unseen data distribution $P(X,Y)$",
+      "C) They are always numerically equal",
+      "D) Population risk is computed on the training set"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M003",
+      "X085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M003-02",
+    "topic_id": "M003",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does a 60-day fraud chargeback delay create a dangerous bug if you train a supervised fraud classifier on yesterday's transactions?",
+    "choices": [
+      "A) Chargeback labels are continuous",
+      "B) Yesterday's rows cannot be standardized",
+      "C) Yesterday's transactions have too many features",
+      "D) Yesterday's truly fraudulent transactions haven't been reported as chargebacks yet, so they are falsely labeled as `0` (legitimate)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M003",
+      "M013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M003-03",
+    "topic_id": "M003",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A 1D linear model $\\hat{y} = 2x + 1$ is evaluated on 3 points $(x, y) \\in \\{(1, 4), (2, 5), (3, 6)\\}$. Compute its empirical Mean Squared Error (MSE).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M004-01",
+    "topic_id": "M004",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must numeric features be standardized before running Euclidean $k$-means clustering?",
+    "choices": [
+      "A) Without scaling, a feature with large numeric range (e.g., annual income in dollars) dominates Euclidean distances and drowns out smaller-scale features",
+      "B) Standardization guarantees convex global optimality",
+      "C) Scaling automatically selects the optimal $k$",
+      "D) $k$-means cannot accept numbers greater than 10"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M004",
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M004-02",
+    "topic_id": "M004",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can running Lloyd's $k$-means algorithm twice with different random seeds produce different cluster assignments?",
+    "choices": [
+      "A) Euclidean distance is random",
+      "B) The $k$-means objective is non-convex, so Lloyd's algorithm converges to a local minimum depending on centroid initialization",
+      "C) $k$-means uses labels randomly",
+      "D) NumPy sorting is non-deterministic"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M004-03",
+    "topic_id": "M004",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When visualizing high-dimensional embeddings with UMAP or t-SNE, which interpretation is INVALID?",
+    "choices": [
+      "A) Measuring exact global Euclidean distance between two far-apart clusters on the 2D plot as true original-space distance",
+      "B) Checking for tight local clusters of duplicate records",
+      "C) Coloring points by known metadata to spot obvious data slices",
+      "D) Inspecting whether nearby points share similar local neighborhoods"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M005-01",
+    "topic_id": "M005",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is confirmation bias in semi-supervised pseudo-labeling (self-training)?",
+    "choices": [
+      "A) Pseudo-labels become continuous",
+      "B) The model refuses to use labeled data",
+      "C) The model assigns confident wrong pseudo-labels to unlabeled points and then retrains on its own errors, reinforcing them",
+      "D) The validation set becomes too large"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M005-02",
+    "topic_id": "M005",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a semi-supervised pipeline, what happens if you accidentally include the validation set inside the unlabeled pool $\\mathcal{D}_U$?",
+    "choices": [
+      "A) It causes a division-by-zero error",
+      "B) It introduces transductive data leakage into validation, making validation metrics optimistically biased relative to truly unseen production data",
+      "C) Nothing, because validation labels weren't used",
+      "D) It turns the task into reinforcement learning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M005",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M005-03",
+    "topic_id": "M005",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does consistency regularization (e.g., FixMatch) exploit unlabeled data?",
+    "choices": [
+      "A) It maximizes prediction entropy on every input",
+      "B) It discards 90% of labeled data",
+      "C) It clusters labels into two groups",
+      "D) It penalizes disagreement between the model's prediction on a weakly augmented unlabeled input and a strongly augmented version of the same input"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M006-01",
+    "topic_id": "M006",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is representation collapse in self-supervised learning?",
+    "choices": [
+      "A) Having too many negative samples",
+      "B) A trivial degenerate solution where the encoder maps every input to the exact same constant embedding vector",
+      "C) Running out of disk space",
+      "D) Reaching 100% linear-probe accuracy"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M006-02",
+    "topic_id": "M006",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In contrastive InfoNCE loss, what is the effect of using a smaller temperature $\\tau$ (e.g., $0.07$ vs $1.0$)?",
+    "choices": [
+      "A) It eliminates the positive pair",
+      "B) It turns cosine similarity into L1 distance",
+      "C) It makes all negatives equally weighted regardless of similarity",
+      "D) It sharpens the softmax distribution, focusing gradient weight more strongly on hard negative examples close to the query"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M006-03",
+    "topic_id": "M006",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If a query embedding has similarity `0.0` with its positive key AND similarity `0.0` with all $K=7$ negative keys (8 total candidates), what is the exact InfoNCE loss in nats rounded to 4 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M007-01",
+    "topic_id": "M007",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An RL agent receives rewards $[2.0, 4.0, 10.0]$ at $t=0, 1, 2$ with discount factor $\\gamma = 0.5$. Compute the discounted return $G_0$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M007-02",
+    "topic_id": "M007",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an MDP, what does the action-value function $Q^\\pi(s, a)$ represent?",
+    "choices": [
+      "A) The number of actions available in state $s$",
+      "B) The expected discounted return starting from state $s$, taking action $a$, and thereafter following policy $\\pi$",
+      "C) The immediate one-step reward $R(s, a)$ only",
+      "D) The probability of transitioning to state $s$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M007-03",
+    "topic_id": "M007",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is reward hacking in reinforcement learning (including RLHF)?",
+    "choices": [
+      "A) The discount factor becomes negative",
+      "B) The agent refuses to explore",
+      "C) The policy becomes deterministic too slowly",
+      "D) The agent discovers unintended behaviors that achieve high proxy reward scores while failing the true human objective"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M008-01",
+    "topic_id": "M008",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the target values $Y = [2, 3, 4, 5, 36]$, what constant prediction $c$ minimizes Mean Absolute Error (MAE)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M008-02",
+    "topic_id": "M008",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For the same target values $Y = [2, 3, 4, 5, 36]$, what constant prediction $c$ minimizes Mean Squared Error (MSE)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M008-03",
+    "topic_id": "M008",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "On a dataset with $99.5\\%$ negative examples and $0.5\\%$ fraud, a trivial model that predicts `0` for every row achieves what accuracy and what recall?",
+    "choices": [
+      "A) $0.5\\%$ accuracy and $100\\%$ recall",
+      "B) $99.5\\%$ accuracy and $99.5\\%$ recall",
+      "C) $99.5\\%$ accuracy and $0\\%$ recall",
+      "D) $50\\%$ accuracy and $50\\%$ recall"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M008-04",
+    "topic_id": "M008",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should binary classification pipelines output calibrated continuous probabilities $p(x) \\in (0, 1)$ before applying a decision threshold rather than hardcoding a threshold of $0.5$?",
+    "choices": [
+      "A) Probabilities are faster to store than booleans",
+      "B) Separating probability estimation from thresholding lets you apply the Bayes-optimal cost threshold $C_{\\text{FP}}/(C_{\\text{FP}}+C_{\\text{FN}})$ without retraining the model",
+      "C) Threshold $0.5$ is mathematically invalid for logistic regression",
+      "D) Hard labels cannot be evaluated"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M008",
+      "X044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M009-01",
+    "topic_id": "M009",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the 'time-machine test' when auditing candidate feature columns for a tabular prediction model?",
+    "choices": [
+      "A) Testing whether a feature is normally distributed",
+      "B) Verifying that every feature value could be computed strictly from data available *before* the prediction anchor timestamp in live production",
+      "C) Checking if the feature has zero correlation with the target",
+      "D) Ensuring all timestamps are in UTC+0 only"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M009",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M009-02",
+    "topic_id": "M009",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should an auto-incrementing database `customer_id` NOT be passed as a numeric input feature to a decision tree or linear model?",
+    "choices": [
+      "A) It causes floating-point underflow",
+      "B) IDs have zero variance",
+      "C) Trees cannot split on integers",
+      "D) It encodes arbitrary ingestion/sign-up order or identity memorization that fails to generalize to new customers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M009-03",
+    "topic_id": "M009",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When a design matrix $X \\in \\mathbb{R}^{n \\times d}$ has more linearly independent features than samples ($d > n$), what happens to unregularized OLS?",
+    "choices": [
+      "A) OLS finds a unique globally optimal generalization vector",
+      "B) $X^TX$ is singular and infinitely many weight vectors achieve zero training error, severely overfitting without regularization",
+      "C) Features are automatically dropped",
+      "D) Training MSE becomes infinite"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M009",
+      "X077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M010-01",
+    "topic_id": "M010",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which of the following is a *hyperparameter* rather than a learned model *parameter*?",
+    "choices": [
+      "A) The L2 regularization strength $\\lambda$ in Ridge regression",
+      "B) The learned weight matrix $W_1$ of a trained neural network",
+      "C) The fitted slope vector $\\hat{w}$ in Ridge regression",
+      "D) The learned split threshold inside a fitted CART decision tree node"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M010-02",
+    "topic_id": "M010",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens if you choose a decision tree's `max_depth` hyperparameter by minimizing *training* error?",
+    "choices": [
+      "A) It always picks `max_depth=1`",
+      "B) Training error is independent of `max_depth`",
+      "C) It always selects the deepest tree that memorizes training noise, maximizing overfitting",
+      "D) It automatically finds the optimal bias-variance tradeoff"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M010",
+      "M012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M010-03",
+    "topic_id": "M010",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does randomized hyperparameter search typically outperform full Cartesian grid search given the same budget of 30 evaluations across 6 hyperparameters?",
+    "choices": [
+      "A) Random search tests 30 distinct values along every important axis instead of wasting budget repeating the same few grid levels across unimportant axes",
+      "B) Random search always evaluates fewer models",
+      "C) Random search ignores validation metrics",
+      "D) Grid search cannot handle continuous numbers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M011-01",
+    "topic_id": "M011",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the distinct role of the Validation split versus the Test (Holdout) split?",
+    "choices": [
+      "A) Test is used to fit `StandardScaler`",
+      "B) Both are used interchangeably for hyperparameter tuning",
+      "C) Validation guides model/feature/hyperparameter/threshold selection; Test is evaluated ONCE after all choices are frozen to estimate true generalization",
+      "D) Validation trains weights while Test tunes learning rate"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M011-02",
+    "topic_id": "M011",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You have 12 months of daily customer transactions (multiple rows per customer) and want to predict next-month churn. Why is a standard random 80/20 row split invalid?",
+    "choices": [
+      "A) It guarantees class imbalance",
+      "B) It leaks future dates and the same customer's nearby days into both train and test, severely overestimating real production accuracy",
+      "C) It prevents training a linear model",
+      "D) Random splitting is too slow in Pandas"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M011",
+      "M024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M011-03",
+    "topic_id": "M011",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does a holdout mutation-invariance unit test verify zero test-set leakage in a training pipeline?",
+    "choices": [
+      "A) Verify no NaNs exist in `test_df`",
+      "B) Print the length of `train_df` and `test_df`",
+      "C) Check that test accuracy is lower than train accuracy",
+      "D) Corrupt all holdout features and labels, re-run the entire preprocessing + training pipeline, and assert every fitted parameter is bitwise/numerically identical"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M011",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M012-01",
+    "topic_id": "M012",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "At point $x$, a regression model has $\\text{Bias}(\\hat{f}(x)) = -2.0$, $\\text{Var}(\\hat{f}(x)) = 1.5$, and irreducible noise variance $\\sigma_\\epsilon^2 = 0.5$. Compute its expected test MSE at $x$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M012",
+      "X055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M012-02",
+    "topic_id": "M012",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model achieves 32% training error and 33% validation error (while human/Bayes error is ~5%). Which diagnosis and action is most effective?",
+    "choices": [
+      "A) High bias (underfitting) — increase model capacity, engineer richer features, or reduce excessive regularization",
+      "B) High variance — increase L2 regularization",
+      "C) High variance (overfitting) — collect 10x more training rows",
+      "D) Irreducible noise — nothing can improve the model"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M012-03",
+    "topic_id": "M012",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A deep decision tree achieves 1% training error and 28% validation error. Which remedies directly target this regime?",
+    "choices": [
+      "A) Add polynomial degree-5 interaction features without regularization",
+      "B) Increase regularization (`max_depth` cap, `min_samples_leaf`), bag/ensemble (Random Forest), or add more training data",
+      "C) Train for more epochs on the same small dataset",
+      "D) Remove regularization and grow deeper trees"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M012-04",
+    "topic_id": "M012",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can no regression model—no matter how large the training set or flexible the architecture—achieve expected test MSE below $\\sigma_\\epsilon^2$?",
+    "choices": [
+      "A) Gradient descent stops early",
+      "B) Floating-point precision limits MSE to $\\sigma_\\epsilon^2$",
+      "C) $\\sigma_\\epsilon^2 = \\text{Var}(Y \\mid X)$ is irreducible aleatoric noise inherent in $Y$ given available features $X$",
+      "D) Cross-validation always adds $\\sigma_\\epsilon^2$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M012",
+      "X055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M013-01",
+    "topic_id": "M013",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In fraud alerting, a false positive costs $10 and a false negative costs $200. Model A has (FP=20, FN=2) and Model B has (FP=4, FN=8). How much LOWER is Model A's total cost than Model B's?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M013-02",
+    "topic_id": "M013",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can optimizing a news recommender purely for immediate click-through rate (CTR) harm long-term business retention?",
+    "choices": [
+      "A) CTR is a regression target",
+      "B) Clicks cannot be logged accurately",
+      "C) Proxy-target misalignment: optimizing short-term clicks rewards sensational clickbait that degrades user trust and long-term retention",
+      "D) Classification models cannot predict clicks"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M013-03",
+    "topic_id": "M013",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When building a 30-day subscription churn model on June 1, what is the latest anchor snapshot date whose training labels are fully mature?",
+    "choices": [
+      "A) July 1",
+      "B) May 31",
+      "C) June 1",
+      "D) May 2 (at least 30 days prior to June 1 so the full 30-day outcome window has elapsed)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M014-01",
+    "topic_id": "M014",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Two human annotators agree on $p_o = 0.80$ of examples while expected chance agreement is $p_e = 0.50$. Compute Cohen's kappa $\\kappa = (p_o - p_e)/(1 - p_e)$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M014-02",
+    "topic_id": "M014",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is training directly against a mutable production OLTP database table (where rows are updated in place) a major provenance and leakage risk?",
+    "choices": [
+      "A) SQL tables cannot be exported to Pandas",
+      "B) OLTP tables never contain missing values",
+      "C) In-place updates overwrite historical feature values with future state and prevent reproducing the exact training snapshot later",
+      "D) It makes models train too fast"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M014",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M014-03",
+    "topic_id": "M014",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should a reproducible dataset provenance record (Data Card / manifest) include?",
+    "choices": [
+      "A) Only the best model's test accuracy",
+      "B) Raw user passwords",
+      "C) Exact source query/version, snapshot timestamp, SHA-256 checksum, sampling/filtering rules, schema, licensing, and known coverage gaps",
+      "D) Only the filename and row count"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M014",
+      "E037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M015-01",
+    "topic_id": "M015",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "During EDA on a medical dataset, you notice `blood_pressure` has a minimum of `-999` occurring in 8% of rows. What is this and how should you handle it?",
+    "choices": [
+      "A) A sentinel missing-value code — convert `-999` to `NaN`, add a missingness indicator, and apply train-only imputation",
+      "B) Replace `-999` with `0`",
+      "C) Leave `-999` as a valid number so the model learns from it",
+      "D) Delete the entire `blood_pressure` column immediately without checking"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M015",
+      "M017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M015-02",
+    "topic_id": "M015",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should exploratory data analysis (EDA) be conducted on the development/training split rather than the final blind test set?",
+    "choices": [
+      "A) Test sets cannot be loaded into Pandas",
+      "B) Test sets never contain outliers",
+      "C) Inspecting the test set and adjusting cleaning, features, or outlier rules based on it leaks test-set information into modeling decisions",
+      "D) EDA only works on large files"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M015",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M015-03",
+    "topic_id": "M015",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which critical anomaly is completely missed if your EDA only runs `df.describe()` on numeric columns?",
+    "choices": [
+      "A) Duplicate primary keys, temporal target-rate drift, and high-cardinality/unseen categorical values",
+      "B) Column means",
+      "C) Column min/max",
+      "D) Column medians"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M016-01",
+    "topic_id": "M016",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an income survey, high-earning respondents systematically refuse to report their salary. Which missingness mechanism is this?",
+    "choices": [
+      "A) Zero-variance missingness",
+      "B) MNAR (Missing Not At Random), because missingness depends on the unobserved income value itself",
+      "C) MCAR (Missing Completely At Random)",
+      "D) MAR (Missing At Random)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M016-02",
+    "topic_id": "M016",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does MAR (Missing At Random) formally mean in Rubin's taxonomy?",
+    "choices": [
+      "A) Missingness is completely unrelated to every variable in the dataset",
+      "B) Missingness depends strictly on the unobserved value $X_{\\text{mis}}$",
+      "C) Exactly 50% of values are missing",
+      "D) Missingness probability depends only on *other observed variables* $X_{\\text{obs}}$, not on the unobserved value $X_{\\text{mis}}$ itself"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M016-03",
+    "topic_id": "M016",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does adding a binary `col_is_missing` indicator alongside median imputation often boost accuracy on real-world tabular datasets?",
+    "choices": [
+      "A) Under MAR/MNAR, the fact that a field is missing frequently carries strong predictive signal about the target",
+      "B) It reduces the number of columns",
+      "C) It eliminates the need for train-only imputation",
+      "D) It converts MNAR into MCAR mathematically"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M016",
+      "M017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M017-01",
+    "topic_id": "M017",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When imputing missing numeric values with the column median in a train/test workflow, how must the median be computed?",
+    "choices": [
+      "A) Compute one median on the full dataset before splitting",
+      "B) Compute the median strictly on the training split and apply that exact training median to both train and test",
+      "C) Replace all NaNs with 0",
+      "D) Compute one median on train and a separate median on test"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M017",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M017-02",
+    "topic_id": "M017",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What statistical distortion does single mean/median imputation introduce when 25% of a feature column is missing?",
+    "choices": [
+      "A) It removes all outliers",
+      "B) It makes the feature strictly Gaussian",
+      "C) It doubles the feature's variance",
+      "D) It artificially shrinks the feature's variance and attenuates its correlations with other variables"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M017-03",
+    "topic_id": "M017",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do modern gradient-boosted tree libraries (XGBoost, LightGBM) handle missing numeric values natively?",
+    "choices": [
+      "A) They always replace NaN with 0.0",
+      "B) At each split, they evaluate sending NaNs to the left vs right child and learn the optimal default branch direction during training",
+      "C) They drop every row containing a NaN",
+      "D) They crash if any NaN is present"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M017",
+      "M034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M018-01",
+    "topic_id": "M018",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is mapping nominal city names `{'Chennai': 0, 'Mumbai': 1, 'Delhi': 2}` to raw integers harmful for linear regression or KNN?",
+    "choices": [
+      "A) It imposes a fake numerical ordering and distance (`Delhi` is treated as $2\\times$ `Mumbai` and further from `Chennai`)",
+      "B) It creates too many columns",
+      "C) It causes target leakage",
+      "D) Linear models cannot accept integers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M018-02",
+    "topic_id": "M018",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Empirical-Bayes target encoding $\\hat{e}_c = \\frac{S_c + m\\bar{y}}{n_c + m}$ with global prior $\\bar{y} = 0.20$ and $m = 10$, what encoded value is assigned to an UNSEEN category ($n_c = 0, S_c = 0$) at test time?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M018-03",
+    "topic_id": "M018",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must target encoding on the training split be computed using out-of-fold or leave-one-out aggregation rather than full-train group means?",
+    "choices": [
+      "A) Leave-one-out eliminates the need for smoothing $m$",
+      "B) Full-train means are slower to compute",
+      "C) Including row $i$'s own label $y_i$ in its own encoded feature causes severe self-target leakage, especially on rare categories",
+      "D) Full-train means produce negative probabilities"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M018",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M019-01",
+    "topic_id": "M019",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A training column has mean $\\mu_{\\text{tr}} = 50.0$ and std $\\sigma_{\\text{tr}} = 10.0$. What is the standardized z-score of a test observation $x_{\\text{test}} = 65.0$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M019-02",
+    "topic_id": "M019",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which model family is invariant to strictly monotonic single-feature rescaling (e.g., converting meters to millimeters)?",
+    "choices": [
+      "A) Ridge and Lasso regression",
+      "B) $k$-Nearest Neighbors (Euclidean)",
+      "C) Decision trees, Random Forests, and GBDTs",
+      "D) RBF-kernel Support Vector Machines"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M019-03",
+    "topic_id": "M019",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does unscaled Ridge regression unfairly favor a feature measured in millimeters ($x_2 = 1000 x_1$) over an identical feature measured in meters ($x_1$)?",
+    "choices": [
+      "A) Matrix inversion only works on large numbers",
+      "B) Millimeters have lower variance",
+      "C) Achieving the same prediction requires a $1000\\times$ smaller weight on $x_2$, incurring a $10^6\\times$ smaller L2 penalty $\\lambda w_2^2$",
+      "D) Ridge ignores features with values $< 10$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M019",
+      "X068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M019-04",
+    "topic_id": "M019",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A train-only z-score scaler produces `NaN` in column `is_beta_feature` because all training rows had value `0.0`. What is the clean production fix?",
+    "choices": [
+      "A) Detect `std == 0.0` during `fit()` and replace `std` with `1.0` so `(x - mean) / 1.0` outputs finite `0.0` without dividing by zero",
+      "B) Replace `NaN` with `inf`",
+      "C) Add random noise to the test set",
+      "D) Refit `std` on the test set"
+    ],
+    "code_context": "std = X_train.std(axis=0)\nX_train_scaled = (X_train - X_train.mean(axis=0)) / std  # NaN if std == 0!",
+    "estimated_required_knowledge": [
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M020-01",
+    "topic_id": "M020",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can ordinary z-score outlier detection $|(x_i - \\bar{x})/s| > 3$ miss an extreme outlier on a small dataset?",
+    "choices": [
+      "A) Standard deviation is unaffected by outliers",
+      "B) Z-scores only work on binary data",
+      "C) The masking effect: the extreme outlier inflates both $\\bar{x}$ and $s$, pulling its own z-score below 3; use median/MAD modified z-score instead",
+      "D) Ordinary z-scores are always negative"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M020",
+      "X051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M020-02",
+    "topic_id": "M020",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is deleting legitimate high-value outlier rows from the *test* set a serious evaluation mistake?",
+    "choices": [
+      "A) Removing outliers increases test MSE",
+      "B) It causes target leakage into training",
+      "C) It artificially inflates offline test performance by hiding real extreme cases that the model will still face in production",
+      "D) Test sets must always have the same length as train sets"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M020",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M020-03",
+    "topic_id": "M020",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You want to cap extreme numeric feature values at the 1st and 99th percentiles (winsorization) before fitting a linear model. How should the clip bounds be determined?",
+    "choices": [
+      "A) Compute `[p01, p99]` on the entire dataset before splitting",
+      "B) Compute `[p01, p99]` strictly on the training split and apply those exact fixed bounds to clip train, validation, and test",
+      "C) Drop all rows outside `[p01, p99]` in test",
+      "D) Compute separate quantiles on each split"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M020",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M021-01",
+    "topic_id": "M021",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is encoding hour-of-day $h \\in \\{0, \\dots, 23\\}$ as $(\\sin(2\\pi h/24), \\cos(2\\pi h/24))$ superior to raw integers for linear or distance-based models?",
+    "choices": [
+      "A) Trees cannot split on integers",
+      "B) It guarantees Gaussian errors",
+      "C) It reduces feature count from 1 to 0",
+      "D) It preserves circular continuity so 23:00 and 00:00 are adjacent instead of maximally far apart"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M021-02",
+    "topic_id": "M021",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A developer computes `df['avg_7d_spend'] = df.groupby('user')['spend'].rolling(7).mean()` on daily rows to predict today's spend. What is the bug?",
+    "choices": [
+      "A) `groupby` sorts in reverse order",
+      "B) Mean cannot be rolled over 7 days",
+      "C) `rolling(7)` only works on hourly data",
+      "D) Missing `.shift(1)` — the rolling window includes today's target `spend` inside its own feature (contemporaneous leakage)"
+    ],
+    "code_context": "df['avg_7d_spend'] = df.groupby('user')['spend'].transform(lambda s: s.rolling(7).mean())",
+    "estimated_required_knowledge": [
+      "M021",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M021-03",
+    "topic_id": "M021",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is 'train-serving skew' in feature engineering?",
+    "choices": [
+      "A) Using `float64` instead of `float32`",
+      "B) Having more training rows than test rows",
+      "C) Right skewness of a feature histogram",
+      "D) Subtle logic, library, or aggregation mismatches between offline feature-generation SQL/Python code and live online inference pipelines"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M022-01",
+    "topic_id": "M022",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does selecting the top-20 features most correlated with $y$ on the *entire* dataset before running 5-fold cross-validation invalidate the CV score?",
+    "choices": [
+      "A) Correlation cannot be computed on 20 features",
+      "B) It leaks validation-fold targets into feature selection, causing severe optimistic CV bias even on pure random noise",
+      "C) It turns regression into classification",
+      "D) It reduces training set size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M022",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M022-02",
+    "topic_id": "M022",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is validation permutation importance generally more trustworthy than default tree impurity (MDI) importance for feature selection?",
+    "choices": [
+      "A) Impurity importance is measured in-sample and systematically biased toward high-cardinality continuous/ID features, whereas permutation importance measures true out-of-sample loss degradation",
+      "B) Impurity importance is always zero for numeric features",
+      "C) Permutation importance ignores feature interactions",
+      "D) Permutation importance requires no validation data"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M022-03",
+    "topic_id": "M022",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Suppose two identical copy features $x_1$ and $x_2 = x_1$ are both highly predictive in a fitted Random Forest. What happens when you compute single-column permutation importance for $x_1$ alone?",
+    "choices": [
+      "A) Permutation importance crashes",
+      "B) Its importance doubles",
+      "C) Its importance appears artificially low because the model can still rely on the unpermuted duplicate $x_2$",
+      "D) Both features get negative infinity"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M023-01",
+    "topic_id": "M023",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A subscription churn model achieves 0.995 validation AUC after adding a column `days_since_account_closed`. What is the most likely explanation?",
+    "choices": [
+      "A) The dataset has too few rows",
+      "B) Severe target leakage — `days_since_account_closed` is only populated *after* churn has already occurred and is unavailable at prediction time",
+      "C) The model discovered a breakthrough behavioral pattern",
+      "D) The learning rate was tuned optimally"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M023-02",
+    "topic_id": "M023",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A singleton training category ($n_c = 1$) has label $y_i = 1$, global prior $\\bar{y} = 0.20$, and Empirical-Bayes smoothing $m = 4.0$. What value does a leakage-free Leave-One-Out encoder assign to that row?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M023",
+      "M018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M023-03",
+    "topic_id": "M023",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which of the following is an example of *preprocessing leakage* rather than post-outcome target leakage?",
+    "choices": [
+      "A) Using L2 regularization",
+      "B) Computing `StandardScaler` mean and std on the combined train+test matrix before splitting",
+      "C) Including `fraud_investigation_outcome` as a feature",
+      "D) Using a stratified split on i.i.d. data"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M023",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M023-04",
+    "topic_id": "M023",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How can you automatically prove in a unit test that a preprocessing + modeling pipeline has zero holdout leakage?",
+    "choices": [
+      "A) Assert that test accuracy is at least 1% lower than train accuracy",
+      "B) Fit twice on the exact same development data",
+      "C) Check that `test_df` has no missing values",
+      "D) Run the full fit twice — once with original holdout data and once with severely corrupted holdout features and flipped holdout labels — and assert all fitted parameters are identical"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M023",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M024-01",
+    "topic_id": "M024",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A medical dataset contains 5,000 chest X-rays from 800 patients (multiple scans per patient). Which cross-validation splitter prevents patient-identity leakage?",
+    "choices": [
+      "A) Random 80/20 row split",
+      "B) Leave-One-Image-Out CV",
+      "C) Standard shuffled `KFold` over image rows",
+      "D) `GroupKFold` (or `StratifiedGroupKFold`) grouped by `patient_id`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M024-02",
+    "topic_id": "M024",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does taking the highest 5-fold CV score across 100 hyperparameter trials overestimate the true out-of-sample performance of the winning model?",
+    "choices": [
+      "A) Hyperparameters cannot be tuned with CV",
+      "B) Selection bias (winner's curse): the max of 100 noisy CV estimates picks models that got lucky on those specific folds; Nested CV removes this bias",
+      "C) 5-fold CV always overestimates by 50%",
+      "D) More trials shrink the training folds"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M024",
+      "X085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M024-03",
+    "topic_id": "M024",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When forecasting 14-day-ahead daily retail demand via rolling-origin cross-validation, why is an embargo gap between train origin $T$ and validation origin $T_{\\text{val}}$ needed?",
+    "choices": [
+      "A) To enable shuffling",
+      "B) To force constant variance",
+      "C) To ensure multi-step target horizons ($t + 14$) from late training rows do not overlap into the validation evaluation window",
+      "D) To make the dataset smaller"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M024-04",
+    "topic_id": "M024",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Nested CV with $K_{\\text{out}} = 5$ outer folds, $K_{\\text{in}} = 4$ inner folds, and $10$ candidate hyperparameter configs, how many inner model fits are trained in total?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M025-01",
+    "topic_id": "M025",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under what condition can the coefficient of determination $R^2 = 1 - \\frac{\\sum (y_i - \\hat{y}_i)^2}{\\sum (y_i - \\bar{y})^2}$ be strictly negative?",
+    "choices": [
+      "A) Whenever $y$ contains negative numbers",
+      "B) On out-of-sample test data (or without an intercept) when the model's squared error is worse than simply predicting the constant mean $\\bar{y}$",
+      "C) Never; $R^2$ is mathematically guaranteed to lie in $[0, 1]$ everywhere",
+      "D) Whenever $d > 1$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M025-02",
+    "topic_id": "M025",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Geometrically, what is the OLS fitted vector $\\hat{y} = X\\hat{w}$?",
+    "choices": [
+      "A) A vector orthogonal to $\\text{col}(X)$",
+      "B) The orthogonal projection of $y$ onto the column space $\\text{col}(X)$, minimizing Euclidean distance $\\|y - \\hat{y}\\|_2$",
+      "C) An eigenvector of $X^TX$",
+      "D) The L1 median of $X$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M025-03",
+    "topic_id": "M025",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens to *training* $R^2$ of an unregularized OLS model if you append 5 columns of pure random Gaussian noise?",
+    "choices": [
+      "A) OLS automatically drops noise columns",
+      "B) Training $R^2$ can never decrease (and almost surely increases slightly), even though test error gets worse",
+      "C) Training $R^2$ drops to zero",
+      "D) Training $R^2$ stays mathematically unchanged"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M026-01",
+    "topic_id": "M026",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does the Gauss-Markov Theorem guarantee when linearity, exogeneity, full rank, homoscedasticity, and uncorrelated errors hold?",
+    "choices": [
+      "A) OLS is BLUE — the Best (minimum variance) Linear Unbiased Estimator of $w$",
+      "B) Residuals must be Gaussian",
+      "C) OLS has lower test MSE than Ridge regression",
+      "D) Training error is zero"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M026-02",
+    "topic_id": "M026",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When regressing feature $x_j$ on all other predictors, you obtain $R_j^2 = 0.96$. Compute its Variance Inflation Factor $\\text{VIF}_j = 1 / (1 - R_j^2)$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M026-03",
+    "topic_id": "M026",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If OLS errors are heteroscedastic (non-constant variance) while linearity and exogeneity still hold, what is the exact impact on OLS?",
+    "choices": [
+      "A) Slope estimates $\\hat{w}$ remain unbiased, but ordinary OLS standard errors and $p$-values become invalid (use HC3 robust SEs)",
+      "B) Slope estimates become completely biased",
+      "C) $X^TX$ becomes singular",
+      "D) Predictions become constant"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M026",
+      "X062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M027-01",
+    "topic_id": "M027",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can a degree-3 polynomial regression $y = w_0 + w_1 x + w_2 x^2 + w_3 x^3$ still be solved globally using OLS or Ridge normal equations?",
+    "choices": [
+      "A) Cubic functions are always convex",
+      "B) $x^2$ and $x^3$ are orthogonal",
+      "C) It is nonlinear in the input $x$, but strictly *linear in the parameters* $w$, keeping the squared-loss objective convex",
+      "D) Normal equations work for any non-convex neural network"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M027-02",
+    "topic_id": "M027",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many polynomial terms (including intercept, linear, quadratic, and pairwise interactions) are produced by a degree-$2$ expansion of $d = 5$ features, $\\binom{d+p}{p}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M027",
+      "X039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M027-03",
+    "topic_id": "M027",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why are natural cubic splines generally preferred over global degree-8 polynomials for modeling smooth nonlinear 1D effects?",
+    "choices": [
+      "A) Splines are immune to target leakage",
+      "B) Natural splines stay piecewise smooth with linear boundary tails, avoiding global Runge oscillation and wild boundary extrapolation",
+      "C) Natural splines have zero parameters",
+      "D) Global polynomials cannot fit quadratics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M028-01",
+    "topic_id": "M028",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In terms of the SVD $X = U\\Sigma V^T$, how does Ridge regression with penalty $\\lambda > 0$ transform each singular direction $u_j$?",
+    "choices": [
+      "A) It amplifies small singular values",
+      "B) It shrinks every direction by the exact same constant $0.5$",
+      "C) It shrinks each direction by factor $\\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$, damping noisy low-variance directions ($\\sigma_j^2 \\ll \\lambda$) far more than strong signal directions",
+      "D) It sets all singular values equal to $\\lambda$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M028",
+      "X023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M028-02",
+    "topic_id": "M028",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A design matrix $X$ has two singular values $\\sigma_1 = 4.0$ and $\\sigma_2 = 1.0$. Compute the effective degrees of freedom $\\text{df}(\\lambda) = \\sum \\frac{\\sigma_j^2}{\\sigma_j^2 + \\lambda}$ of Ridge regression at $\\lambda = 4.0$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M028-03",
+    "topic_id": "M028",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When implementing Ridge regression $(X^TX + \\lambda D)w = X^Ty$ with an intercept in column 0, what must the diagonal matrix $D$ be?",
+    "choices": [
+      "A) $D = 0$",
+      "B) $D = \\text{diag}(1, 0, \\dots, 0)$",
+      "C) $D = I$ penalizing all columns including the intercept",
+      "D) $D = \\text{diag}(0, 1, 1, \\dots, 1)$ so the intercept is NOT penalized"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M028",
+      "X068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M029-01",
+    "topic_id": "M029",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For an orthogonal standardized design matrix ($\\frac{1}{n}X^TX = I$) with OLS correlations $z = [2.5, -0.3, 0.4, -1.8]$, how many non-zero weights remain under Lasso at $\\lambda = 0.5$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M029-02",
+    "topic_id": "M029",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is a known weakness of pure L1 Lasso when a dataset has $d = 500$ features, $n = 80$ rows, and groups of strongly correlated predictive features?",
+    "choices": [
+      "A) Lasso requires $d < n$ to run",
+      "B) Lasso can select at most $n$ features and tends to pick one feature arbitrarily from each correlated group while zeroing out the others",
+      "C) Lasso cannot produce any zero weights",
+      "D) Lasso is non-convex"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M029",
+      "M030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M029-03",
+    "topic_id": "M029",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is cyclic coordinate descent with soft-thresholding preferred over naive subgradient descent for solving Lasso?",
+    "choices": [
+      "A) Coordinate descent uses second-order Hessian inversion",
+      "B) Subgradient descent cannot handle linear models",
+      "C) Coordinate descent ignores $\\lambda$",
+      "D) Coordinate descent has exact closed-form 1D soft-thresholding updates that produce exact zeros rapidly without step-size tuning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M030-01",
+    "topic_id": "M030",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Elastic Net $\\frac{1}{2n}\\|Xw-y\\|_2^2 + \\lambda(\\alpha\\|w\\|_1 + \\frac{1-\\alpha}{2}\\|w\\|_2^2)$, what model do you recover at $\\alpha = 0$ versus $\\alpha = 1$?",
+    "choices": [
+      "A) Both recover unregularized OLS",
+      "B) $\\alpha = 0.5$ recovers OLS",
+      "C) $\\alpha = 0$ recovers Ridge (pure L2); $\\alpha = 1$ recovers Lasso (pure L1)",
+      "D) $\\alpha = 0$ recovers Lasso; $\\alpha = 1$ recovers Ridge"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M030-02",
+    "topic_id": "M030",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Using the 1D standardized Elastic Net update $w = \\frac{\\text{sign}(z)\\max(0, |z| - \\lambda\\alpha)}{1 + \\lambda(1-\\alpha)}$ with $z = 3.0, \\lambda = 2.0, \\alpha = 0.5$, compute $w$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M030-03",
+    "topic_id": "M030",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does Elastic Net exhibit the 'grouping effect' on strongly correlated predictors while pure Lasso does not?",
+    "choices": [
+      "A) Elastic Net runs $k$-means first",
+      "B) The strictly convex L2 term $\\frac{1-\\alpha}{2}\\|w\\|_2^2$ penalizes putting all weight on one correlated feature, encouraging shared weights across the group while L1 zeroes out unrelated noise",
+      "C) Elastic Net disables L1 completely",
+      "D) Elastic Net multiplies correlated columns together"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M031-01",
+    "topic_id": "M031",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does Huber loss $L_\\delta(r)$ combine the best properties of MSE and MAE?",
+    "choices": [
+      "A) It drops all rows with $|r| > \\delta$",
+      "B) It is quadratic and smooth near $r=0$ ($|r| \\le \\delta$) for fast convergence/efficiency, and linear for $|r| > \\delta$ so outlier gradients are capped at $\\pm\\delta$",
+      "C) It is cubic for large residuals",
+      "D) It is non-convex"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M031-02",
+    "topic_id": "M031",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With Huber threshold $\\delta = 2.0$, what is the derivative $L'_\\delta(r)$ at residual $r = 100.0$ versus OLS squared-loss derivative $\\frac{d}{dr}(\\frac{1}{2}r^2)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M031-03",
+    "topic_id": "M031",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Can Huber or L1 regression alone protect against an extreme outlier in an input *feature* $x_i$ (high leverage)?",
+    "choices": [
+      "A) Yes — Huber loss automatically winsorizes $X$",
+      "B) No — Huber/L1 only bound target ($y$) residual pull; extreme $X$-leverage outliers still distort fits unless features are winsorized or RANSAC/bounded-influence methods are used",
+      "C) Leverage does not affect linear regression",
+      "D) Yes — L1 loss is immune to all $X$ and $Y$ outliers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M031",
+      "M020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M032-01",
+    "topic_id": "M032",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A CART regression tree node has 4 targets $y = [2, 4, 10, 12]$ (parent SSE $= 68$). Splitting into $y_L = [2, 4]$ and $y_R = [10, 12]$ yields what exact SSE reduction?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M032-02",
+    "topic_id": "M032",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A CART regression tree is trained on $y = 3x + 5$ for $x \\in [0, 10]$. What will it predict when asked to extrapolate at $x = 25$?",
+    "choices": [
+      "A) `NaN`",
+      "B) Zero",
+      "C) Exactly $3(25) + 5 = 80$",
+      "D) A flat constant equal to the mean $y$ of the rightmost training leaf ($\\le 35$), failing to extrapolate the rising linear trend"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M032-03",
+    "topic_id": "M032",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In cost-complexity pruning $\\text{SSE}(T) + \\alpha |T|$, what happens to the pruned tree as $\\alpha$ increases?",
+    "choices": [
+      "A) Larger $\\alpha$ switches SSE to Gini",
+      "B) $\\alpha$ has no effect on tree size",
+      "C) Larger $\\alpha$ penalizes leaf count $|T|$ more strongly, pruning away weak splits to produce smaller, lower-variance trees",
+      "D) Larger $\\alpha$ grows deeper trees"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M032-04",
+    "topic_id": "M032",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is CART's greedy top-down splitting algorithm considered a heuristic rather than a globally optimal tree solver?",
+    "choices": [
+      "A) Greedy splitting always achieves 0% test error",
+      "B) CART picks random thresholds without evaluating SSE",
+      "C) CART cannot split on continuous features",
+      "D) Finding the globally optimal multi-level tree over all partitions is NP-complete, so CART picks the best myopic split at each node one level at a time"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M033-01",
+    "topic_id": "M033",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A Random Forest averages $B = 50$ trees, each with variance $\\sigma^2 = 8.0$ and pairwise correlation $\\rho = 0.20$. Compute the ensemble variance $\\rho\\sigma^2 + \\frac{1-\\rho}{B}\\sigma^2$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M033",
+      "X045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M033-02",
+    "topic_id": "M033",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the specific mathematical reason Random Forests sample a random subset of `max_features` at every split rather than using all $d$ features like plain bagging?",
+    "choices": [
+      "A) It eliminates bootstrap sampling",
+      "B) It reduces training bias to zero",
+      "C) It decorrelates trees by lowering pairwise correlation $\\rho$, breaking through plain bagging's $\\rho\\sigma^2$ variance floor",
+      "D) It enables linear extrapolation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M033-03",
+    "topic_id": "M033",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Does increasing `n_estimators` (number of trees $B$) from 100 to 1,000 cause a Random Forest to overfit?",
+    "choices": [
+      "A) Only for regression, not classification",
+      "B) No — averaging more i.i.d. trees monotonically reduces variance toward $\\rho\\sigma^2$ without increasing bias or overfitting",
+      "C) Yes — bias grows linearly with $B$",
+      "D) Yes — Random Forests always overfit above 200 trees"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M033-04",
+    "topic_id": "M033",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is Out-Of-Bag (OOB) validation error misleading on a panel dataset with 30 daily rows per customer?",
+    "choices": [
+      "A) Row-level bootstrap puts some days of Customer A in-bag and other days of Customer A out-of-bag, leaking customer identity and future dates",
+      "B) OOB uses only 10% of data",
+      "C) OOB always overestimates error",
+      "D) OOB only works for linear models"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M033",
+      "M024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M034-01",
+    "topic_id": "M034",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Gradient-Boosted Regression Trees under squared loss $\\frac{1}{2}(y - F(x))^2$, what target values is the $m$-th tree $h_m$ fitted to?",
+    "choices": [
+      "A) The squared residuals $(y_i - F_{m-1}(x_i))^2$",
+      "B) The raw original target $y_i$ every round",
+      "C) Random bootstrap permutations of $y_i$",
+      "D) The current negative gradients, which equal the exact residuals $r_i = y_i - F_{m-1}(x_i)$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M034-02",
+    "topic_id": "M034",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In XGBoost's regularized second-order leaf formula $w_j^* = -\\frac{\\sum_{i \\in I_j} g_i}{\\sum_{i \\in I_j} h_i + \\lambda}$, suppose a leaf has $\\sum g_i = -12.0$, $\\sum h_i = 4.0$, and L2 regularization $\\lambda = 2.0$. Compute $w_j^*$.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M034-03",
+    "topic_id": "M034",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do Random Forests and Gradient Boosted Trees differ in their primary error-reduction mechanism and base-tree depth?",
+    "choices": [
+      "A) Random Forests use shallow trees to reduce bias; GBDTs use deep trees in parallel to reduce variance",
+      "B) Random Forests average *deep* trees in parallel to reduce *variance*; GBDTs add *shallow* trees sequentially to reduce *bias*",
+      "C) Neither uses decision trees",
+      "D) Both build trees sequentially on residuals"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M034",
+      "M033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M034-04",
+    "topic_id": "M034",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must GBDT early stopping (`early_stopping_rounds`) monitor a dedicated validation fold rather than the final test set?",
+    "choices": [
+      "A) GBDTs never overfit",
+      "B) Validation sets cannot compute RMSE",
+      "C) Choosing `best_iteration` on the test set leaks test information into model selection; unlike Random Forests, GBDTs overfit as rounds grow",
+      "D) Early stopping only works on training loss"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M034",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M035-01",
+    "topic_id": "M035",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the pinball loss $L_\\tau(y, \\hat{q}) = \\max(\\tau(y-\\hat{q}), (\\tau-1)(y-\\hat{q}))$ at $\\tau = 0.9$ for a single observation $y = 20$ when prediction is $\\hat{q} = 10$ (under-prediction).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M035-02",
+    "topic_id": "M035",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In inventory planning, running out of stock costs $90 per unit while holding an extra unsold unit costs $10 per unit. Which conditional quantile $\\tau^*$ minimizes expected cost?",
+    "choices": [
+      "A) $\\tau^* = 0.50$ (the median)",
+      "B) $\\tau^* = 10 / (90 + 10) = 0.10$",
+      "C) $\\tau^* = 90 / (90 + 10) = 0.90$ (the 90th percentile of demand)",
+      "D) $\\tau^* = 1.00$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M035",
+      "X044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M035-03",
+    "topic_id": "M035",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should raw quantile regression intervals $[\\hat{q}_{0.10}(x), \\hat{q}_{0.90}(x)]$ be paired with Conformalized Quantile Regression (CQR) on a calibration fold?",
+    "choices": [
+      "A) Raw quantile models can under-cover out-of-sample (e.g., 68% instead of 80%); CQR adds a single calibrated margin $Q_{1-\\alpha}$ guaranteeing finite-sample marginal coverage under exchangeability",
+      "B) CQR eliminates the need for a test set",
+      "C) Raw quantile regression cannot predict medians",
+      "D) CQR replaces all features with constants"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M036-01",
+    "topic_id": "M036",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does multioutput regression predict?",
+    "choices": [
+      "A. A cluster index without labels",
+      "B. Only one binary label",
+      "C. Only missing values",
+      "D. Multiple continuous targets per input"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M036-02",
+    "topic_id": "M036",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "One multioutput regression example has true values (2,10) and predictions (3,8). What is the mean squared error across targets?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M036-03",
+    "topic_id": "M036",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a comparison between independent and shared multioutput models with per-target metrics and leakage-safe splits.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M037-01",
+    "topic_id": "M037",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which task uses softmax probabilities summing to one?",
+    "choices": [
+      "A. Mutually exclusive multiclass classification",
+      "B. Independent multilabel tagging",
+      "C. Unsupervised PCA",
+      "D. Regression of temperature"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M037",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M037-02",
+    "topic_id": "M037",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A photo can contain both a dog and a person. Which output structure is appropriate?",
+    "choices": [
+      "A. One scalar with squared error only",
+      "B. A single mandatory argmax",
+      "C. Independent sigmoid probabilities for tags",
+      "D. No labels"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M037",
+      "M011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M037-03",
+    "topic_id": "M037",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Specify an evaluation protocol for imbalanced multilabel classification including per-label thresholds and data splitting.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M037-04",
+    "topic_id": "M037",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A binary classifier uses rule p>=0.6. For probabilities (0.2,0.6,0.9,0.59) and labels (0,1,0,1), count the true positives.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M038-01",
+    "topic_id": "M038",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a binary logistic regression model, feature x_1 has weight w_1 = 0.6931 (ln 2). Holding all other features constant, increasing x_1 by 1 unit:",
+    "choices": [
+      "A. Doubles the predicted odds p / (1 - p).",
+      "B. Halves the log-loss.",
+      "C. Increases predicted probability p by 0.6931.",
+      "D. Doubles the predicted probability p."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M038-02",
+    "topic_id": "M038",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a single example with z = 0.0 (so p = 0.5), x_1 = 2.0, true label y = 0, and no regularization (lambda = 0), compute the gradient dL/dw_1 of binary cross-entropy.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M038",
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M038-03",
+    "topic_id": "M038",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens to unregularized (lambda = 0) logistic regression weights when the training data are perfectly linearly separable?",
+    "choices": [
+      "A. The Hessian becomes strictly positive definite everywhere.",
+      "B. Weights diverge toward infinity in norm while predicted probabilities approach 0 and 1.",
+      "C. The intercept becomes zero.",
+      "D. Weights converge to a unique finite MLE."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M038-04",
+    "topic_id": "M038",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "You fit an L2-regularized logistic regression on a dataset where Feature A is annual income in dollars (range 20,000–200,000) and Feature B is prior accuracy (range 0–1), without scaling. Explain why L2 regularization distorts the learned model and how to fix it safely.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M038",
+      "M056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M039-01",
+    "topic_id": "M039",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For three equal logits, what is the softmax probability of each class?",
+    "choices": [
+      "A. 1",
+      "B. 1/3",
+      "C. 0",
+      "D. 1/2"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M039-02",
+    "topic_id": "M039",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For three equal logits, what is the softmax probability for one class? Provide a decimal rounded to four places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M039-03",
+    "topic_id": "M039",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Derive the gradient of multinomial cross-entropy with respect to logits and describe a stable implementation.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M039-04",
+    "topic_id": "M039",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Calculate the second-class softmax probability for logits (0, ln(2), ln(3)), using natural logarithms. Round to four decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M040-01",
+    "topic_id": "M040",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the predicted class for labels A, A and B with K=3 majority voting?",
+    "choices": [
+      "A. B",
+      "B. Unknown by definition",
+      "C. A",
+      "D. 3"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M040-02",
+    "topic_id": "M040",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the primary reason to scale numerical features for Euclidean KNN?",
+    "choices": [
+      "A. A large-range feature can dominate distances",
+      "B. All distances become zero",
+      "C. KNN requires labels summing to 1",
+      "D. It removes the need to set K"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M040-03",
+    "topic_id": "M040",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Build a KNN experiment varying K and feature scaling with validation folds and a held-out test set.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M041-01",
+    "topic_id": "M041",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Gaussian Naive Bayes usually assumes what conditional distribution for a continuous feature?",
+    "choices": [
+      "A. Gaussian within each class",
+      "B. A transformer embedding",
+      "C. Poisson regardless of feature",
+      "D. Uniform only"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M041-02",
+    "topic_id": "M041",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Class priors are 0.8 and 0.2 and both classes give identical likelihood 0.3. What is the posterior probability of the first class?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M041-03",
+    "topic_id": "M041",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Demonstrate how correlated inputs can double-count evidence under naive Bayes and compare calibration against logistic regression.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M041-04",
+    "topic_id": "M041",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A Gaussian Naive Bayes class has feature mean 2 and variance 4. At x=4, calculate squared standardized distance (x-mean)^2/variance.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M042-01",
+    "topic_id": "M042",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For word counts (2,1,0), vocabulary=3 and alpha=1, what probability is assigned to the third word?",
+    "choices": [
+      "A. 1/2",
+      "B. 0",
+      "C. 1/6",
+      "D. 1/3"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M042-02",
+    "topic_id": "M042",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For token counts (2,1,0) with vocabulary size 3 and Laplace alpha=1, what is the smoothed probability of the third token? Give four decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M042-03",
+    "topic_id": "M042",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Compare count-based Multinomial Naive Bayes with TF-IDF+logistic regression on a time-based text split.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M043-01",
+    "topic_id": "M043",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the Gini impurity of a node split 50/50 between two classes?",
+    "choices": [
+      "A. 0",
+      "B. 0.5",
+      "C. 0.25",
+      "D. 1"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M043-02",
+    "topic_id": "M043",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a binary classification node with equal proportions of both classes, what is Gini impurity?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M043-03",
+    "topic_id": "M043",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Walk through selecting the first classification-tree split and compare train and validation performance as maximum depth increases.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M044-01",
+    "topic_id": "M044",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the forest vote for trees predicting A, A and B?",
+    "choices": [
+      "A. Both equally",
+      "B. Unknown always",
+      "C. B",
+      "D. A"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M044-02",
+    "topic_id": "M044",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does copying one identical tree 100 times not give the usual variance-reduction benefit?",
+    "choices": [
+      "A. Identical errors are perfectly correlated",
+      "B. All trees become linear",
+      "C. Bootstrap is forbidden",
+      "D. Votes cannot be counted"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M044-03",
+    "topic_id": "M044",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Compare an individual tree with a random forest under multiple random seeds, controlling depth and documenting calibration.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M045-01",
+    "topic_id": "M045",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For positive label y=+1 and score f=0.4, what is hinge loss?",
+    "choices": [
+      "A. 0.6",
+      "B. 0.4",
+      "C. 1.4",
+      "D. 0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M045-02",
+    "topic_id": "M045",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For positive class y=+1 and SVM decision score 0.4, what is hinge loss?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M045-03",
+    "topic_id": "M045",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Compare linear SVM and logistic regression on a sparse text dataset with leakage-safe tuning, margins and calibration metrics.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M046-01",
+    "topic_id": "M046",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does a valid kernel replace in a kernel SVM?",
+    "choices": [
+      "A. The inner product between implicit feature vectors",
+      "B. The final test set",
+      "C. All parameter regularization",
+      "D. The need to choose a loss function"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M046-02",
+    "topic_id": "M046",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Evaluate K(2,3)=(1+2*3)^2 for a scalar polynomial kernel.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M046-03",
+    "topic_id": "M046",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for kernel methods intuition in this setting: Classify nonlinear shapes in small datasets while keeping the optimization expressed through pairwise similarities. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M047-01",
+    "topic_id": "M047",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is wrong with applying SMOTE before making train/test folds?",
+    "choices": [
+      "A. SMOTE only accepts binary features",
+      "B. It always makes recall zero",
+      "C. It changes the number of classes",
+      "D. Synthetic neighbors can carry information across the partition"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M047-02",
+    "topic_id": "M047",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model predicts every observation negative when 100 of 1000 are actually positive. What is positive-class recall as a percentage?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M047-03",
+    "topic_id": "M047",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for class imbalance and resampling in this setting: Rare machine failures, fraud alerts and defect inspection with cost-sensitive false negatives. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M047",
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M047-04",
+    "topic_id": "M047",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A classifier detects 18 of 30 true positives and wrongly flags 12 negatives. Calculate positive-class precision as a fraction.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M048-01",
+    "topic_id": "M048",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which metric directly measures accuracy of predicted probabilities?",
+    "choices": [
+      "A. Plain ROC-AUC alone",
+      "B. Number of tree leaves",
+      "C. Top-1 accuracy alone",
+      "D. Brier score"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M048-02",
+    "topic_id": "M048",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the Brier score of predictions (0.8,0.3) for outcomes (1,0).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M048-03",
+    "topic_id": "M048",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for probability calibration in this setting: Forecast incident risk, customer churn or equipment failure when probability is used to allocate intervention budgets. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M048",
+      "M038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M048-04",
+    "topic_id": "M048",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A reliability bin contains 20 predictions of probability 0.7 and 12 positive outcomes. Calculate the absolute gap between mean probability and observed frequency.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M049-01",
+    "topic_id": "M049",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does correlation among bagged models limit variance reduction?",
+    "choices": [
+      "A. Averaging can only work for neural networks",
+      "B. Bagging always increases model bias",
+      "C. Correlated prediction errors remain even after averaging",
+      "D. Every bootstrap sample must contain each row exactly once"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M049-02",
+    "topic_id": "M049",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Three independent predictors each have error variance 9. What is variance of their equally weighted average?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M049-03",
+    "topic_id": "M049",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for bagging and bootstrap aggregation in this setting: Stabilize high-variance tree predictions without needing the strongly sequential fitting of boosting. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M050-01",
+    "topic_id": "M050",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What target is fitted in squared-loss gradient boosting after an initial predictor?",
+    "choices": [
+      "A. A shuffled test label",
+      "B. Residuals of the current predictions",
+      "C. Only the global training mean",
+      "D. An independent feature scale"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M050-02",
+    "topic_id": "M050",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A boosting model predicts 3, target is 7, and the fitted residual learner predicts 4. What is the updated prediction at learning rate 0.25?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M050-03",
+    "topic_id": "M050",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for boosting intuition in this setting: Structured/tabular supervised tasks with nonlinear interactions and moderately sized training data. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M051-01",
+    "topic_id": "M051",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In second-order gradient boosting, what does the summed Hessian approximate?",
+    "choices": [
+      "A. The full covariance matrix of the dataset",
+      "B. The number of features seen at prediction time",
+      "C. Local curvature of the loss in a leaf",
+      "D. The test-set class prevalence"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M051-02",
+    "topic_id": "M051",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a second-order leaf with sum gradients G=-2, sum Hessians H=4 and lambda=1, calculate optimal leaf weight.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M051-03",
+    "topic_id": "M051",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for gradient boosting (gbdt) in this setting: Gradient-boosted risk models on heterogeneously typed tabular predictors and missingness patterns. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M051-04",
+    "topic_id": "M051",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A second-order boosting leaf has summed gradient G=6, summed Hessian H=3 and lambda=3. Compute leaf weight -G/(H+lambda).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M052-01",
+    "topic_id": "M052",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the primary role of the leaf penalty lambda in regularized boosting?",
+    "choices": [
+      "A. It prevents any training error",
+      "B. It calibrates final probabilities automatically",
+      "C. It shrinks the magnitude of fitted leaf adjustments",
+      "D. It sets the number of input columns"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M052-02",
+    "topic_id": "M052",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For gradient sum G=-3, Hessian sum H=2 and lambda=1, compute unshrunk optimal leaf weight.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M052-03",
+    "topic_id": "M052",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for xgboost fundamentals in this setting: Customer retention or credit-risk benchmarks where reproducible baseline comparisons matter. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M053-01",
+    "topic_id": "M053",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which action best reduces categorical target leakage when comparing GBDT libraries?",
+    "choices": [
+      "A. Compute target means from all rows once",
+      "B. Fit categorical encoders only inside training splits or use leakage-aware ordered methods",
+      "C. Use the test labels to order categories",
+      "D. Select the library with the highest reported benchmark only"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M053-02",
+    "topic_id": "M053",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A full binary tree has maximum depth 3. What is the maximum possible number of leaves?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M053-03",
+    "topic_id": "M053",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for lightgbm or catboost fundamentals in this setting: High-cardinality merchant/category predictors and large tabular datasets with categorical variables. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M054-01",
+    "topic_id": "M054",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which statement about random hyperparameter search is correct?",
+    "choices": [
+      "A. It removes the need for held-out evaluation",
+      "B. It can explore more unique values of influential parameters than an equally sized fixed grid",
+      "C. Every sampled trial must outperform a grid trial",
+      "D. It guarantees the global optimum"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M054-02",
+    "topic_id": "M054",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A grid considers 3 depths, 4 learning rates and 5 penalties. How many model combinations are in the grid?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M054-03",
+    "topic_id": "M054",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for hyperparameter search: grid and random in this setting: Choose classifier regularization and depth budgets under constrained training time. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M055-01",
+    "topic_id": "M055",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does acquisition uncertainty contribute to Bayesian optimization?",
+    "choices": [
+      "A. It forces selection of the smallest model",
+      "B. It turns surrogate predictions into observed validation scores",
+      "C. It encourages exploration of poorly measured but promising settings",
+      "D. It guarantees zero overfitting"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M055-02",
+    "topic_id": "M055",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Candidate B has surrogate mean 0.76 and uncertainty 0.08. With UCB kappa=1, what is its acquisition score?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M055-03",
+    "topic_id": "M055",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for bayesian hyperparameter optimization in this setting: Expensive deep-learning tuning when each training run consumes limited CPU/GPU resources. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M055-04",
+    "topic_id": "M055",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For maximization, UCB=mean+kappa*standard_deviation. A has mean 0.80 and std 0.02; B has mean 0.75 and std 0.08. With kappa=2 calculate UCB(B)-UCB(A).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M056-01",
+    "topic_id": "M056",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A dataset has 1,000 rows split 80/20 into train/test. Standardizing all 1,000 rows before splitting leaks how many test rows' statistics into the training scaler?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M056-02",
+    "topic_id": "M056",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **ML pipelines and preprocessing leakage** (M056)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on ML pipelines and preprocessing leakage",
+      "D) Assuming unsupervised transforms (PCA, StandardScaler, median imputation) are safe to fit on train+test because they do not touch $y$."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M056-03",
+    "topic_id": "M056",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **ML pipelines and preprocessing leakage** (M056) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming unsupervised transforms (PCA, StandardScaler, median imputation) are safe to fit `.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M056-04",
+    "topic_id": "M056",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **ML pipelines and preprocessing leakage** (M056), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) ML pipelines and preprocessing leakage requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "B) Use `sklearn.pipeline.Pipeline` + `ColumnTransformer` or explicit custom `fit(X_tr, y_tr)` / `transform(X)` classes; never call `fit_transfo",
+      "C) Holdout data should be merged into training before fitting parameters",
+      "D) Asymptotic memory and latency are always O(1) independent of input or context size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M057-01",
+    "topic_id": "M057",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In K-means with $k=4$ clusters, $n=500$ points, and $d=10$ features, how many scalar distance-dimension operations $n \\cdot k \\cdot d$ occur per assignment step?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M057-02",
+    "topic_id": "M057",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **K-means clustering** (M057)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on K-means clustering",
+      "B) Running $k$-means on unscaled mixed-unit features.",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M057-03",
+    "topic_id": "M057",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **K-means clustering** (M057) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Running $k$-means on unscaled mixed-unit features.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M058-01",
+    "topic_id": "M058",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Agglomerative hierarchical clustering starts with $n = 50$ singleton clusters. How many merge steps are required to reach $k = 5$ clusters?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M058-02",
+    "topic_id": "M058",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Hierarchical clustering** (M058)?",
+    "choices": [
+      "A) Using Ward linkage with non-Euclidean distances (Ward's variance identity requires Euclidean space).",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Hierarchical clustering",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M058-03",
+    "topic_id": "M058",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Hierarchical clustering** (M058) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Using Ward linkage with non-Euclidean distances (Ward's variance identity requires Euclide`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M059-01",
+    "topic_id": "M059",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A point has 3 neighbors within radius $\\varepsilon$ (including itself), and `min_samples = 5`. If it lies within $\\varepsilon$ of a core point, how many clusters can it be assigned to (as a border point)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M059-02",
+    "topic_id": "M059",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **DBSCAN and density clustering** (M059)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Assuming DBSCAN handles wildly varying cluster densities well (fixed global $\\epsilon$ fails; use HDBSCAN).",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Enforcing deterministic seeds and explicit unit tests on DBSCAN and density clustering"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M059-03",
+    "topic_id": "M059",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **DBSCAN and density clustering** (M059) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming DBSCAN handles wildly varying cluster densities well (fixed global $\\epsilon$ fai`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M060-01",
+    "topic_id": "M060",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A point has mean intra-cluster distance $a = 0.2$ and nearest other-cluster distance $b = 0.8$. What is its Silhouette coefficient $s = (b - a) / \\max(a, b)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M060-02",
+    "topic_id": "M060",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Cluster evaluation and validity** (M060)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Cluster evaluation and validity",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Using raw Rand Index instead of Adjusted Rand Index (unadjusted RI stays high even for random partitions!).",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M060-03",
+    "topic_id": "M060",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Cluster evaluation and validity** (M060) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Using raw Rand Index instead of Adjusted Rand Index (unadjusted RI stays high even for ran`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M061-01",
+    "topic_id": "M061",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A covariance matrix has eigenvalues $[6.0, 3.0, 1.0]$. What fraction of total variance is explained by the top 2 principal components?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M061-02",
+    "topic_id": "M061",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Principal component analysis** (M061)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Enforcing deterministic seeds and explicit unit tests on Principal component analysis",
+      "C) Assuming top principal components are automatically the most predictive features for supervised target $y$ (PCA is unsupervised and can discard low-variance features that strongly predict $y$!).",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M061-03",
+    "topic_id": "M061",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Principal component analysis** (M061) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming top principal components are automatically the most predictive features for super`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M062-01",
+    "topic_id": "M062",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A $100 \\times 50$ matrix is approximated by rank-$k = 5$ truncated SVD ($U_k \\Sigma_k V_k^T$). How many total scalar entries are stored across $U_k$, $\\Sigma_k$, and $V_k^T$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M062-02",
+    "topic_id": "M062",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Singular-value decomposition in ML** (M062)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Singular-value decomposition in ML",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Centering a huge sparse TF-IDF matrix before SVD (destroys sparsity and blows up RAM — use uncentered Truncated SVD!).",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M062-03",
+    "topic_id": "M062",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Singular-value decomposition in ML** (M062) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Centering a huge sparse TF-IDF matrix before SVD (destroys sparsity and blows up RAM — use`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M063-01",
+    "topic_id": "M063",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Isolation Forest, if average path length is $E[h(x)] = c(n)$ (equal to the expected BST path length), what is the anomaly score $s(x, n) = 2^{-E[h(x)]/c(n)}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M063-02",
+    "topic_id": "M063",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Anomaly detection with Isolation Forest** (M063)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on Anomaly detection with Isolation Forest",
+      "D) Treating `contamination` as a magic unsupervised accuracy parameter (it only sets a raw score cutoff quantile — always validate thresholds on labeled anomalies!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M063-03",
+    "topic_id": "M063",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Anomaly detection with Isolation Forest** (M063) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Treating `contamination` as a magic unsupervised accuracy parameter (it only sets a raw sc`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M064-01",
+    "topic_id": "M064",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Out of 1,000 baskets, 200 contain bread, 100 contain butter, and 50 contain both. What is the lift $\\frac{P(A \\cap B)}{P(A)P(B)}$ of `{bread} -> {butter}`?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M064-02",
+    "topic_id": "M064",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Association rules and market-basket patterns** (M064)?",
+    "choices": [
+      "A) Mistaking high Confidence for genuine association (if 90% of all baskets contain milk, `caviar => milk` has 90% confidence even if Lift $\\le 1$!).",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Enforcing deterministic seeds and explicit unit tests on Association rules and market-basket patterns"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M064-03",
+    "topic_id": "M064",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Association rules and market-basket patterns** (M064) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Mistaking high Confidence for genuine association (if 90% of all baskets contain milk, `ca`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M065-01",
+    "topic_id": "M065",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A recommender factorizes a $1000 \\times 500$ rating matrix with latent dimension $k = 20$. How many latent parameters exist in $U \\in \\mathbb{R}^{1000\\times 20}$ and $V \\in \\mathbb{R}^{500\\times 20}$ combined?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M065-02",
+    "topic_id": "M065",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Matrix factorization for recommenders** (M065)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Matrix factorization for recommenders",
+      "B) Treating unobserved interactions as explicit zero ratings in plain SVD (conflates 'never saw item' with 'disliked item'!).",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M065-03",
+    "topic_id": "M065",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Matrix factorization for recommenders** (M065) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Treating unobserved interactions as explicit zero ratings in plain SVD (conflates 'never s`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M066-01",
+    "topic_id": "M066",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model has $\\text{SS}_{\\text{res}} = 24$ and total sum of squares $\\text{SS}_{\\text{tot}} = 80$. What is its $R^2 = 1 - \\text{SS}_{\\text{res}}/\\text{SS}_{\\text{tot}}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M066-02",
+    "topic_id": "M066",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Regression metrics: MAE, MSE, RMSE and R²** (M066)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Using MAPE on datasets containing zero or near-zero demand ($y_i=0$ causes division by zero!).",
+      "D) Enforcing deterministic seeds and explicit unit tests on Regression metrics: MAE, MSE, RMSE and R²"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M066-03",
+    "topic_id": "M066",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Regression metrics: MAE, MSE, RMSE and R²** (M066) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Using MAPE on datasets containing zero or near-zero demand ($y_i=0$ causes division by zer`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M066-04",
+    "topic_id": "M066",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Regression metrics: MAE, MSE, RMSE and R²** (M066), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Holdout data should be merged into training before fitting parameters",
+      "C) Regression metrics: MAE, MSE, RMSE and R² requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "D) Match evaluation metric to training loss and business cost; report RMSE, MAE, WAPE, and slice-level residual diagnostics together."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M067-01",
+    "topic_id": "M067",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A classifier achieves Precision $= 0.80$ and Recall $= 0.50$. What is its $F_1$ score $\\frac{2 P R}{P + R}$, rounded to 3 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M067-02",
+    "topic_id": "M067",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Classification metrics: precision, recall and F1** (M067)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Enforcing deterministic seeds and explicit unit tests on Classification metrics: precision, recall and F1",
+      "C) Reporting micro-F1 on a 98%-majority multi-class task and missing 0% recall on rare classes.",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M067-03",
+    "topic_id": "M067",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Classification metrics: precision, recall and F1** (M067) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Reporting micro-F1 on a 98%-majority multi-class task and missing 0% recall on rare classe`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M067-04",
+    "topic_id": "M067",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Classification metrics: precision, recall and F1** (M067), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Guard zero denominators (`tp+fp == 0` -> precision `0.0`), report both macro and per-class precision/recall/F1 on imbalanced multi-class tas",
+      "C) Classification metrics: precision, recall and F1 requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M068-01",
+    "topic_id": "M068",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For binary decisions with $C_{\\text{FP}} = 1$ and $C_{\\text{FN}} = 9$, what is the Bayes-optimal probability threshold $t^* = \\frac{C_{\\text{FP}}}{C_{\\text{FP}} + C_{\\text{FN}}}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M068-02",
+    "topic_id": "M068",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Confusion matrices and threshold selection** (M068)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Confusion matrices and threshold selection",
+      "B) Leaving threshold hardcoded at $\\tau = 0.50$ regardless of class imbalance or asymmetric FP/FN costs.",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M068-03",
+    "topic_id": "M068",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Confusion matrices and threshold selection** (M068) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Leaving threshold hardcoded at $\\tau = 0.50$ regardless of class imbalance or asymmetric F`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M069-01",
+    "topic_id": "M069",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A dataset has 1% positive class prevalence. What is the expected PR-AUC (Average Precision) of a completely random classifier?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M069-02",
+    "topic_id": "M069",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **ROC-AUC and precision-recall curves** (M069)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Enforcing deterministic seeds and explicit unit tests on ROC-AUC and precision-recall curves",
+      "C) Assuming high ROC-AUC (0.95) implies high precision on a 0.5%-prevalence dataset.",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M069-03",
+    "topic_id": "M069",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **ROC-AUC and precision-recall curves** (M069) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming high ROC-AUC (0.95) implies high precision on a 0.5%-prevalence dataset.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M069-04",
+    "topic_id": "M069",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **ROC-AUC and precision-recall curves** (M069), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Holdout data should be merged into training before fitting parameters",
+      "B) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "C) Use stepwise Average Precision (`average_precision_score`) rather than trapezoidal interpolation of PR curves (trapezoidal PR-AUC can be ove",
+      "D) ROC-AUC and precision-recall curves requires zero validation data or baseline comparison because its outputs are self-verifying"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M070-01",
+    "topic_id": "M070",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You have 1,000 rows from 20 patients (50 rows each) and run 5-fold GroupKFold by patient. How many unique patients appear in each validation fold?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M070-02",
+    "topic_id": "M070",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Stratification and grouped validation** (M070)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Stratification and grouped validation",
+      "B) Using `StratifiedKFold` on multi-row-per-user logs without grouping.",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M070-03",
+    "topic_id": "M070",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Stratification and grouped validation** (M070) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Using `StratifiedKFold` on multi-row-per-user logs without grouping.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M070-04",
+    "topic_id": "M070",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Stratification and grouped validation** (M070), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Always ask 'what is the generalization unit at inference time?' — if scoring new users/patients/documents, group by that ID.",
+      "B) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "C) Holdout data should be merged into training before fitting parameters",
+      "D) Stratification and grouped validation requires zero validation data or baseline comparison because its outputs are self-verifying"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M071-01",
+    "topic_id": "M071",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In expanding-window backtesting with 24 monthly periods, initial train size 12, horizon 1, and embargo gap 1, how many non-overlapping test origins can be evaluated?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M071-02",
+    "topic_id": "M071",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Time-aware validation and backtesting** (M071)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Time-aware validation and backtesting",
+      "D) Evaluating time-series models with shuffled K-fold CV."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M071-03",
+    "topic_id": "M071",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Time-aware validation and backtesting** (M071) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Evaluating time-series models with shuffled K-fold CV.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M071-04",
+    "topic_id": "M071",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Time-aware validation and backtesting** (M071), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Use expanding windows when historical patterns stay stationary and sliding windows when older regimes have drifted; keep the final temporal",
+      "B) Time-aware validation and backtesting requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M072-01",
+    "topic_id": "M072",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model has 1.5% training error and 14.0% validation error (Bayes floor $\\approx 1.0\\%$). What is the generalization gap (variance gap) in percentage points?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M072-02",
+    "topic_id": "M072",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Learning curves and error analysis** (M072)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Collecting 5x more data when learning curves have already converged to a high-bias plateau.",
+      "C) Enforcing deterministic seeds and explicit unit tests on Learning curves and error analysis",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M072-03",
+    "topic_id": "M072",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Learning curves and error analysis** (M072) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Collecting 5x more data when learning curves have already converged to a high-bias plateau`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M073-01",
+    "topic_id": "M073",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model's validation RMSE is 2.0 before permutation and rises to 3.2 after shuffling feature $x_j$. What is the permutation importance increase $\\Delta\\text{RMSE}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M073-02",
+    "topic_id": "M073",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Feature importance and permutation importance** (M073)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Feature importance and permutation importance",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Trusting default tree MDI importance on noisy high-cardinality features."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M073-03",
+    "topic_id": "M073",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Feature importance and permutation importance** (M073) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Trusting default tree MDI importance on noisy high-cardinality features.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M074-01",
+    "topic_id": "M074",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a linear model with baseline $E[f(X)] = 10.0$ and SHAP values $\\phi_1 = +3.5, \\phi_2 = -1.5, \\phi_3 = +0.5$, what is the exact predicted value $f(x)$ by SHAP efficiency?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M074-02",
+    "topic_id": "M074",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **SHAP and local explainability basics** (M074)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Enforcing deterministic seeds and explicit unit tests on SHAP and local explainability basics",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Interpreting a positive SHAP value for feature $j$ as proof that intervening on $j$ will causally change $Y$."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M074-03",
+    "topic_id": "M074",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **SHAP and local explainability basics** (M074) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Interpreting a positive SHAP value for feature $j$ as proof that intervening on $j$ will c`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M075-01",
+    "topic_id": "M075",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Running a 4-hyperparameter grid with 3 values each across 5-fold CV requires how many total model fits?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M075-02",
+    "topic_id": "M075",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Experiment tracking and reproducibility** (M075)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Tracking only metrics while omitting dataset SHA-256 or Git commit SHA.",
+      "C) Enforcing deterministic seeds and explicit unit tests on Experiment tracking and reproducibility",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M075-03",
+    "topic_id": "M075",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Experiment tracking and reproducibility** (M075) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Tracking only metrics while omitting dataset SHA-256 or Git commit SHA.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M076-01",
+    "topic_id": "M076",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an AR(1) process $y_t = 0.8 y_{t-1} + \\epsilon_t$ with current value $y_t = 10$, what is the 2-step-ahead point forecast $\\hat{y}_{t+2|t}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M076-02",
+    "topic_id": "M076",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Time-series forecasting foundations** (M076)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Skipping the Seasonal Naive baseline (complex neural forecasters frequently fail to beat Seasonal Naive on noisy series!).",
+      "C) Enforcing deterministic seeds and explicit unit tests on Time-series forecasting foundations",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M076-03",
+    "topic_id": "M076",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Time-series forecasting foundations** (M076) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Skipping the Seasonal Naive baseline (complex neural forecasters frequently fail to beat S`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M077-01",
+    "topic_id": "M077",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A user has 4 relevant items total; a recommender returns 2 of them in its top-5 list. What is `Recall@5`?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M077-02",
+    "topic_id": "M077",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Recommendation-system evaluation** (M077)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Using RMSE on predicted ratings to select top-$K$ ranking models (low rating RMSE correlates poorly with top-$K$ NDCG/CTR!).",
+      "C) Enforcing deterministic seeds and explicit unit tests on Recommendation-system evaluation",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M077-03",
+    "topic_id": "M077",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Recommendation-system evaluation** (M077) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Using RMSE on predicted ratings to select top-$K$ ranking models (low rating RMSE correlat`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M078-01",
+    "topic_id": "M078",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An online learner uses exponential forgetting with decay $\\lambda = 0.9$. What weight does an observation from 2 steps ago receive relative to the current step ($1.0$)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M078-02",
+    "topic_id": "M078",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Concept drift and online learning** (M078)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Concept drift and online learning",
+      "D) Multiplying probabilities directly by $\\pi_{\\text{prod}}/\\pi_{\\text{tr}}$ instead of adjusting odds (can yield probabilities $> 1$!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M078-03",
+    "topic_id": "M078",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Concept drift and online learning** (M078) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Multiplying probabilities directly by $\\pi_{\\text{prod}}/\\pi_{\\text{tr}}$ instead of adjus`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M078-04",
+    "topic_id": "M078",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Concept drift and online learning** (M078), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Diagnose *which* shift occurred before acting: upstream logging bug -> fix pipeline; label shift -> prior-odds recalibration; concept drift",
+      "B) Holdout data should be merged into training before fitting parameters",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Concept drift and online learning requires zero validation data or baseline comparison because its outputs are self-verifying"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M079-01",
+    "topic_id": "M079",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under binary uncertainty sampling, at what predicted positive probability $p \\in [0,1]$ is Shannon entropy $H(p)$ maximized?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M079-02",
+    "topic_id": "M079",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Active learning and human labelling** (M079)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Evaluating model accuracy on actively queried validation examples (severely biased!).",
+      "D) Enforcing deterministic seeds and explicit unit tests on Active learning and human labelling"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M079-03",
+    "topic_id": "M079",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Active learning and human labelling** (M079) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Evaluating model accuracy on actively queried validation examples (severely biased!).`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M080-01",
+    "topic_id": "M080",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In BKT with prior $P(L_0) = 0.2$, slip $s = 0.1$, and guess $g = 0.25$, what is the probability of a correct first response $P(C_1)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M080-02",
+    "topic_id": "M080",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Adaptive learning and knowledge tracing** (M080)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Adaptive learning and knowledge tracing",
+      "B) Updating BKT independently on every repeated click of the same question (artificially inflates mastery confidence to 0.999!).",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M080-03",
+    "topic_id": "M080",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Adaptive learning and knowledge tracing** (M080) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Updating BKT independently on every repeated click of the same question (artificially infl`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M080-04",
+    "topic_id": "M080",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Adaptive learning and knowledge tracing** (M080), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Adaptive learning and knowledge tracing requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "B) Treat a multi-question quiz as one mastery-update occasion, combine mastery uncertainty with forgetting-curve decay for spaced revision, and",
+      "C) Holdout data should be merged into training before fitting parameters",
+      "D) Asymptotic memory and latency are always O(1) independent of input or context size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M081-01",
+    "topic_id": "M081",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An MDP receives constant reward $r = 2$ every step forever with discount factor $\\gamma = 0.8$. What is the exact infinite-horizon discounted return $G = \\sum_{t=0}^\\infty \\gamma^t r$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M081-02",
+    "topic_id": "M081",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Markov decision processes** (M081)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Markov decision processes",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Setting $\\gamma = 1$ in a continuing (non-episodic) MDP where Bellman contraction breaks and returns diverge."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M081-03",
+    "topic_id": "M081",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Markov decision processes** (M081) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Setting $\\gamma = 1$ in a continuing (non-episodic) MDP where Bellman contraction breaks a`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M082-01",
+    "topic_id": "M082",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Q-learning with $Q(s,a) = 4.0$, $\\alpha = 0.5$, reward $r = 2.0$, $\\gamma = 0.9$, and $\\max_{a'} Q(s',a') = 10.0$, what is the updated $Q_{\\text{new}}(s,a)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M082-02",
+    "topic_id": "M082",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Q-learning and exploration/exploitation** (M082)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on Q-learning and exploration/exploitation",
+      "D) Assuming Q-learning with neural function approximation retains tabular convergence guarantees (off-policy + bootstrapping + function approximation = the 'deadly triad' can diverge!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M082-03",
+    "topic_id": "M082",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Q-learning and exploration/exploitation** (M082) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming Q-learning with neural function approximation retains tabular convergence guarant`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M083-01",
+    "topic_id": "M083",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Treated units have outcome mean 14.0 and control units have outcome mean 10.0 in a randomized experiment with zero confounding. What is the estimated ATE?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M083-02",
+    "topic_id": "M083",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Causal inference and confounding** (M083)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Causal inference and confounding",
+      "B) Believing observational unconfoundedness can be 'proven' from data alone (it is an untestable domain assumption about unobserved confounders!).",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M083-03",
+    "topic_id": "M083",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Causal inference and confounding** (M083) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Believing observational unconfoundedness can be 'proven' from data alone (it is an untesta`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M084-01",
+    "topic_id": "M084",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A binary classifier predicts $p = 0.8$ on 100 samples where 60 are positive ($y=1$) and 40 are negative ($y=0$). What is its Brier score $\\frac{1}{n}\\sum (p - y)^2$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M084-02",
+    "topic_id": "M084",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Uncertainty estimation and calibration** (M084)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Selecting between Platt and Isotonic using Brier/ECE measured on the *exact same* samples used to fit them (Isotonic always wins in-sample and overfits!).",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Enforcing deterministic seeds and explicit unit tests on Uncertainty estimation and calibration"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M084-03",
+    "topic_id": "M084",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Uncertainty estimation and calibration** (M084) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Selecting between Platt and Isotonic using Brier/ECE measured on the *exact same* samples `.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M084-04",
+    "topic_id": "M084",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Uncertainty estimation and calibration** (M084), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Use Temperature/Platt scaling when $n_{\\text{cal}} < 1{,}000$ (low variance) and Isotonic regression only with abundant calibration data; ve",
+      "B) Uncertainty estimation and calibration requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Holdout data should be merged into training before fitting parameters",
+      "D) Asymptotic memory and latency are always O(1) independent of input or context size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M085-01",
+    "topic_id": "M085",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Group A has positive prediction rate $0.45$ and Group B has positive prediction rate $0.30$. What is the Demographic Parity difference $|P(\\hat{Y}=1|A) - P(\\hat{Y}=1|B)|$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M085-02",
+    "topic_id": "M085",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Fairness, privacy and responsible ML** (M085)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on Fairness, privacy and responsible ML",
+      "D) Assuming dropping sensitive columns ('fairness through unawareness') removes bias."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-M085-03",
+    "topic_id": "M085",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Fairness, privacy and responsible ML** (M085) in a production Machine Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming dropping sensitive columns ('fairness through unawareness') removes bias.`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "M085"
+    ]
+  }
+]

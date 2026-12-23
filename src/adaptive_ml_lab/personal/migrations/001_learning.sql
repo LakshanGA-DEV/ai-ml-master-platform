@@ -1,0 +1,6 @@
+CREATE TABLE topic(id TEXT PRIMARY KEY,title TEXT NOT NULL,track TEXT NOT NULL,position INTEGER NOT NULL);
+CREATE TABLE edge(parent TEXT REFERENCES topic, child TEXT REFERENCES topic, PRIMARY KEY(parent,child));
+CREATE TABLE activity(id TEXT PRIMARY KEY,topic TEXT NOT NULL REFERENCES topic,kind TEXT NOT NULL CHECK(kind IN ('status','note','session','attempt','revision')),at TEXT NOT NULL,body TEXT NOT NULL DEFAULT '',status TEXT CHECK(status IN ('pending','in-progress','completed','revision-needed')),ended TEXT CHECK(ended>=at),score REAL,possible REAL,threshold REAL,rubric TEXT,eligible INTEGER CHECK(eligible IN(0,1)),mistake TEXT,correction TEXT,due TEXT,CHECK(kind!='status' OR status IS NOT NULL),CHECK(kind!='revision' OR due IS NOT NULL),CHECK(kind!='attempt' OR (possible IS NOT NULL AND score IS NOT NULL AND threshold IS NOT NULL AND rubric IS NOT NULL AND eligible IS NOT NULL AND possible>0 AND score BETWEEN 0 AND possible AND threshold BETWEEN 0 AND 100)));
+CREATE INDEX activity_history ON activity(topic,at,id);
+CREATE UNIQUE INDEX open_session ON activity(topic) WHERE kind='session' AND ended IS NULL;
+CREATE TABLE receipt(id TEXT PRIMARY KEY,digest TEXT NOT NULL,result TEXT NOT NULL);

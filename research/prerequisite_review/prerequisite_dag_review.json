@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.1.0",
+  "preservation_policy": "60 authoritative verified seed edges preserved verbatim and strictly separated from 380 unverified proposed edges (requires_human_review=true).",
+  "verified_seed_edges_audit": {
+    "edge_count": 60,
+    "dangling_edges": [],
+    "is_acyclic": true,
+    "topological_order_length": 400,
+    "root_topics_count": 353
+  },
+  "proposed_edges_count": 380,
+  "combined_dag_audit": {
+    "edge_count": 440,
+    "dangling_edges": [],
+    "is_acyclic": true,
+    "topological_order_length": 400,
+    "root_topics_count": 6
+  },
+  "topics_with_at_least_one_incoming_edge": 394,
+  "overlap_between_seed_and_proposed": 0
+}

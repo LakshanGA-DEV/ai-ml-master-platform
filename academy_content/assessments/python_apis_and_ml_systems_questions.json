@@ -1,0 +1,4509 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E001-01",
+    "topic_id": "E001",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Python, why does `(0.1 + 0.2) == 0.3` evaluate to `False`?",
+    "choices": [
+      "A. Python has a bug in its `+` operator.",
+      "B. Binary IEEE-754 floating-point cannot represent 0.1 and 0.2 exactly, leaving a tiny ~5.5e-17 rounding error.",
+      "C. `==` compares memory addresses for floats.",
+      "D. 0.1 is stored as an integer."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E001-02",
+    "topic_id": "E001",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What integer does `-9 // 2` evaluate to in Python?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E001-03",
+    "topic_id": "E001",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A schema validator checks `isinstance(val, int)` to ensure a count field is an integer, yet accidentally accepts `True`. Why?",
+    "choices": [
+      "A. JSON parses booleans as strings.",
+      "B. In Python, `bool` is a subclass of `int`, so `isinstance(True, int)` is True; also check `not isinstance(val, bool)`.",
+      "C. `True` is a string.",
+      "D. `isinstance` is broken for booleans."
+    ],
+    "code_context": "assert isinstance(True, int)  # unexpectedly passes!",
+    "estimated_required_knowledge": [
+      "E001",
+      "E027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E002-01",
+    "topic_id": "E002",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "After executing `a = [1, 2]; b = a; b.append(3)`, what is the value of `a`?",
+    "choices": [
+      "A. [3]",
+      "B. [1, 2]",
+      "C. Raises TypeError",
+      "D. [1, 2, 3]"
+    ],
+    "code_context": "a = [1, 2]\nb = a\nb.append(3)",
+    "estimated_required_knowledge": [
+      "E002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E002-02",
+    "topic_id": "E002",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A script zips `y_true` (length 100) and `y_pred` (length 98) with plain `zip(y_true, y_pred)`. What happens?",
+    "choices": [
+      "A. Pads `y_pred` with None.",
+      "B. Raises ValueError immediately.",
+      "C. Silently truncates to 98 pairs, dropping the last 2 samples without warning; use `zip(..., strict=True)`.",
+      "D. Repeats `y_pred` from index 0."
+    ],
+    "code_context": "for yt, yp in zip(y_true, y_pred): ...",
+    "estimated_required_knowledge": [
+      "E002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E002-03",
+    "topic_id": "E002",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should every `while` loop in an agent planner or iterative optimizer include a strictly bounded `max_steps` counter?",
+    "choices": [
+      "A. Python forbids `while` loops without counters.",
+      "B. Floating-point oscillation or repeated tool failures can prevent convergence conditions from ever triggering, causing infinite hangs or runaway spend.",
+      "C. `while` loops cannot use `break`.",
+      "D. It makes loops run 10x faster."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E002",
+      "A015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E003-01",
+    "topic_id": "E003",
+    "difficulty": "Foundation",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Consider `def add_item(x, buf=[]): buf.append(x); return buf`. What does calling `add_item(1)` then `add_item(2)` return on the second call?",
+    "choices": [
+      "A. [1, 2]",
+      "B. [1]",
+      "C. [2]",
+      "D. ValueError"
+    ],
+    "code_context": "def add_item(x, buf=[]):\n    buf.append(x)\n    return buf",
+    "estimated_required_knowledge": [
+      "E003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E003-02",
+    "topic_id": "E003",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is passing an explicit `rng = np.random.default_rng(seed)` into functions preferable to calling `np.random.seed(42)` globally?",
+    "choices": [
+      "A. Global `np.random.seed` mutates shared process-wide RNG state, so calling any helper or library function shifts downstream random draws.",
+      "B. `default_rng` requires no seed.",
+      "C. `np.random.seed` only works on Linux.",
+      "D. `default_rng` is the only RNG that supports floats."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E003",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E003-03",
+    "topic_id": "E003",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the benefit of declaring `def fit_model(X, y, *, l2_reg: float, learning_rate: float)` with `*`?",
+    "choices": [
+      "A. Forces `l2_reg` and `learning_rate` to be passed by keyword, preventing silent positional-swap bugs.",
+      "B. Multiplies `X` and `y`.",
+      "C. Makes both arguments optional.",
+      "D. Unpacks `l2_reg` as a tuple."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E004-01",
+    "topic_id": "E004",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You check `if event_id in holdout_ids:` inside a loop over 100,000 events where `holdout_ids` has 10,000 IDs. Which container makes this O(1) average per lookup instead of O(10,000)?",
+    "choices": [
+      "A. str",
+      "B. tuple",
+      "C. list",
+      "D. set (or frozenset)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E004",
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E004-02",
+    "topic_id": "E004",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `cache = {}; cache[[1, 2]] = 'ok'` raise `TypeError: unhashable type: 'list'`?",
+    "choices": [
+      "A. Lists are mutable, so their hash could change after insertion and break dictionary lookup; convert to immutable `tuple((1, 2))`.",
+      "B. Lists cannot contain integers.",
+      "C. Dictionaries only accept string keys.",
+      "D. Cache must be initialized with `dict()`."
+    ],
+    "code_context": "cache = {}\ncache[[1, 2]] = 'ok'",
+    "estimated_required_knowledge": [
+      "E004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E004-03",
+    "topic_id": "E004",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should `FORBIDDEN_LEAKY_COLUMNS` in `config.py` be stored as a `frozenset` rather than a `list` or mutable `set`?",
+    "choices": [
+      "A. `list` does not support `intersection()`.",
+      "B. `frozenset` combines O(1) membership checks with immutability so no downstream module can accidentally remove a leaky column at runtime.",
+      "C. `frozenset` is smaller on disk than CSV.",
+      "D. `frozenset` sorts items alphabetically."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E005-01",
+    "topic_id": "E005",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does `g = (i + 1 for i in range(3)); a = list(g); b = list(g)` assign to `b`?",
+    "choices": [
+      "A. [1, 2, 3]",
+      "B. Raises StopIteration",
+      "C. None",
+      "D. [] (empty list \u2014 generator was exhausted by `a`)"
+    ],
+    "code_context": "g = (i + 1 for i in range(3))\na = list(g)\nb = list(g)",
+    "estimated_required_knowledge": [
+      "E005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E005-02",
+    "topic_id": "E005",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is streaming a 5 GB JSONL training log with a `yield` generator superior to `[json.loads(line) for line in f]`?",
+    "choices": [
+      "A. List comprehensions cannot call `json.loads`.",
+      "B. Generators run in parallel across GPU cores.",
+      "C. Generators hold O(1) records in RAM at a time instead of allocating O(N) parsed dicts simultaneously.",
+      "D. Generators automatically compress JSON."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E005",
+      "E007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E005-03",
+    "topic_id": "E005",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many batches does a mini-batch generator produce for 100 samples with `batch_size = 32` (including the final partial batch)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E006-01",
+    "topic_id": "E006",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens if `train.py` calls `run_training()` at top level (outside `if __name__ == '__main__':`) and a unit test executes `from train import compute_loss`?",
+    "choices": [
+      "A. Importing `train` executes the entire module top-to-bottom, unintentionally triggering `run_training()` during test discovery!",
+      "B. Python skips function calls during import.",
+      "C. Raises ImportError.",
+      "D. Only `compute_loss` is loaded."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E006-02",
+    "topic_id": "E006",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Module A imports a helper from Module B, and Module B imports a class from Module A at top level. What problem occurs and how do you fix it cleanly?",
+    "choices": [
+      "A. Rename the files.",
+      "B. Circular ImportError; extract shared constants/types into a lower-level module C (e.g., `config.py`) so the import graph is a DAG.",
+      "C. Put both files in the same folder.",
+      "D. Use `from A import *`."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E006-03",
+    "topic_id": "E006",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Explain why placing package code under `src/<pkg>/` with `pyproject.toml` is safer for reproducible ML engineering than flat root-level `.py` files.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E007-01",
+    "topic_id": "E007",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should file operations always use `with path.open('r', encoding='utf-8') as f:` instead of bare `f = open(path)`?",
+    "choices": [
+      "A. `encoding='utf-8'` compresses the file.",
+      "B. Bare `open()` cannot read CSV files.",
+      "C. `with` reads files 10x faster.",
+      "D. The `with` context manager guarantees the file handle is closed even if an exception occurs mid-read, and explicit UTF-8 avoids OS-default encoding bugs."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E007-02",
+    "topic_id": "E007",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do you safely create nested output directories `outputs/reports/2026` without crashing if they already exist?",
+    "choices": [
+      "A. `os.mkdir('outputs/reports/2026')`",
+      "B. `Path('outputs/reports/2026').touch()`",
+      "C. `Path('outputs/reports/2026').mkdir(parents=True, exist_ok=True)`",
+      "D. `open('outputs/reports/2026', 'w')`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E007-03",
+    "topic_id": "E007",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is writing to `manifest.json.tmp` and then calling `tmp_path.replace(final_path)` safer than overwriting `manifest.json` directly?",
+    "choices": [
+      "A. It halves file size.",
+      "B. `.tmp` files skip disk flushing.",
+      "C. JSON cannot overwrite existing files.",
+      "D. `replace()` is atomic on POSIX filesystems, so a crash mid-write never leaves a corrupted, half-written `manifest.json`."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E008-01",
+    "topic_id": "E008",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is `if not (0 <= p <= 1): raise ValueError(...)` preferred over `assert 0 <= p <= 1` for validating external API or CSV inputs?",
+    "choices": [
+      "A. `assert` cannot include an error message.",
+      "B. `assert` does not work on floats.",
+      "C. Running Python with `-O` (optimized mode) strips `assert` statements completely, disabling your validation!",
+      "D. `ValueError` is faster than `assert`."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E008-02",
+    "topic_id": "E008",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A developer writes `try: score = compute_auc(y, p) except: score = 0.5`. Why is this an anti-pattern?",
+    "choices": [
+      "A. Bare `except:` catches `KeyboardInterrupt`, `NameError`, and real bugs, silently turning broken pipelines into plausible-looking `0.5` metrics!",
+      "B. `try` blocks cannot call functions.",
+      "C. AUC can never be 0.5.",
+      "D. `except:` is a syntax error in Python 3.11."
+    ],
+    "code_context": "try:\n    score = compute_auc(y, p)\nexcept:\n    score = 0.5",
+    "estimated_required_knowledge": [
+      "E008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E008-03",
+    "topic_id": "E008",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In `except KeyError as exc: raise SchemaError('missing topic_id') from exc`, what does `from exc` accomplish?",
+    "choices": [
+      "A. Suppresses the traceback.",
+      "B. Preserves the original `KeyError` traceback as `__cause__` while presenting a clean domain-level `SchemaError` to callers.",
+      "C. Retries the `try` block once.",
+      "D. Converts `KeyError` into a warning."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E009-01",
+    "topic_id": "E009",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens if you try to execute `cfg.weight_zpd = 0.8` on an instance of `@dataclass(frozen=True) class RecommenderConfig`?",
+    "choices": [
+      "A. Silently ignores the assignment.",
+      "B. Creates a new copy automatically.",
+      "C. Updates `weight_zpd` to 0.8.",
+      "D. Raises `FrozenInstanceError` (a `AttributeError` subclass), protecting configuration immutability."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E009-02",
+    "topic_id": "E009",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a mutable `@dataclass`, writing `tags: list[str] = []` raises `ValueError: mutable default <class 'list'> for field tags is not allowed`. How do you fix it?",
+    "choices": [
+      "A. `tags: tuple = []`",
+      "B. `tags = None`",
+      "C. `tags: list[str] = field(default_factory=list)`",
+      "D. Remove `@dataclass`."
+    ],
+    "code_context": "@dataclass\nclass Project:\n    tags: list[str] = []",
+    "estimated_required_knowledge": [
+      "E009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E009-03",
+    "topic_id": "E009",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should `TabularModelPipeline` use composition (holding `self.preprocessor` and `self.estimator`) rather than inheriting `class MyModel(TabularPreprocessor, L2LogisticRegression)`?",
+    "choices": [
+      "A. Composition decouples preprocessing from modeling so any estimator (LR, GBDT, MLP) can swap in cleanly without method-name collisions.",
+      "B. Composition runs faster in C.",
+      "C. Python does not support multiple inheritance.",
+      "D. Inheritance cannot store NumPy arrays."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E010-01",
+    "topic_id": "E010",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "If you define `def double(x: int) -> int: return x * 2` and call `double('hi')` in standard Python, what happens at runtime?",
+    "choices": [
+      "A. Returns `None`.",
+      "B. Raises `TypeError` immediately.",
+      "C. Converts `'hi'` to an integer.",
+      "D. Returns `'hihi'` \u2014 Python does NOT enforce type hints at runtime; static checkers like `mypy`/`pyright` catch it before execution."
+    ],
+    "code_context": "def double(x: int) -> int:\n    return x * 2\nprint(double('hi'))",
+    "estimated_required_knowledge": [
+      "E010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E010-02",
+    "topic_id": "E010",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is `learned_pass_probability: float | None` better than using `-1.0` as a sentinel for unmodeled catalog topics?",
+    "choices": [
+      "A. `-1.0` is not a valid float.",
+      "B. `-1.0` can accidentally slip into math formulas like `1 - p` or `mean(probs)` and corrupt scores silently, whereas `float | None` forces explicit `if p is None` handling.",
+      "C. JSON does not support negative numbers.",
+      "D. `None` uses more memory than `-1.0`."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E010-03",
+    "topic_id": "E010",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which annotation best restricts a readiness field to ONLY the three valid states `'known_ready'`, `'known_blocked'`, and `'unknown_catalog_only'`?",
+    "choices": [
+      "A. `Any`",
+      "B. `str`",
+      "C. `set[str]`",
+      "D. `Literal['known_ready', 'known_blocked', 'unknown_catalog_only']`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E011-01",
+    "topic_id": "E011",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the primary purpose of creating a dedicated Python virtual environment (`python3 -m venv .venv`) for each ML project?",
+    "choices": [
+      "A. Isolates project-specific dependency versions so upgrading a library in one project cannot break another.",
+      "B. Makes Python bytecode run 5x faster.",
+      "C. Compiles Python into C++.",
+      "D. Automatically uploads code to GitHub."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E011-02",
+    "topic_id": "E011",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does this platform ship a local wheel directory alongside a `SHA256SUMS` file?",
+    "choices": [
+      "A. To bypass Python version checks.",
+      "B. SHA-256 compresses wheel files by 50%.",
+      "C. Enables verifiable, tamper-checked offline installation without requiring internet access or PyPI availability.",
+      "D. Wheels cannot be installed without a `.sha256` file."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E011-03",
+    "topic_id": "E011",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In `pyproject.toml`, why should `.venv/` be added to `.gitignore`?",
+    "choices": [
+      "A. Git cannot track hidden directories.",
+      "B. Git deletes virtual environments automatically.",
+      "C. `.venv/` contains no files.",
+      "D. `.venv/` contains large OS- and CPU-architecture-specific binaries that are not portable across machines; commit `pyproject.toml`/lockfiles instead."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E012-01",
+    "topic_id": "E012",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does `with sqlite3.connect(path) as conn:` do when exiting the `with` block cleanly?",
+    "choices": [
+      "A. Runs VACUUM automatically.",
+      "B. Commits the active transaction, but does NOT close the database connection (pair with `contextlib.closing(conn)` to close it!).",
+      "C. Deletes the database file.",
+      "D. Closes the connection without committing."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E012-02",
+    "topic_id": "E012",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In the `@contextmanager` below, `release_lock()` never runs when an exception is raised inside the `with` block. How do you fix it?",
+    "choices": [
+      "A. Put `release_lock()` before `yield`.",
+      "B. Replace `yield` with `return`.",
+      "C. Remove `@contextmanager`.",
+      "D. Wrap `yield` in `try: yield finally: release_lock()`."
+    ],
+    "code_context": "@contextmanager\ndef locked():\n    acquire_lock()\n    yield\n    release_lock()",
+    "estimated_required_knowledge": [
+      "E012",
+      "E008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E012-03",
+    "topic_id": "E012",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What exception does a Python iterator raise internally to signal to a `for` loop that no more items remain?",
+    "choices": [
+      "A. `StopIteration`",
+      "B. `IndexError`",
+      "C. `KeyError`",
+      "D. `EOFError`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E013-01",
+    "topic_id": "E013",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For which workload does Python `asyncio` provide a large speedup?",
+    "choices": [
+      "A. Many concurrent I/O-bound network/tool API calls waiting on external responses.",
+      "B. Compressing a single large file on 1 core.",
+      "C. Pure CPU-bound GBDT tree splitting in Python.",
+      "D. Single-threaded NumPy matrix inversion."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E013-02",
+    "topic_id": "E013",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Four independent external search tool calls take 0.4s, 0.9s, 0.3s, and 0.6s. What is the ideal wall-clock time (in seconds) of `asyncio.gather` running all four concurrently?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E013-03",
+    "topic_id": "E013",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An async agent handler calls `time.sleep(2)` instead of `await asyncio.sleep(2)` during backoff. What goes wrong?",
+    "choices": [
+      "A. `time.sleep(2)` blocks the entire event loop thread for 2 seconds, freezing every other concurrent coroutine.",
+      "B. It sleeps for 2 milliseconds.",
+      "C. `time.sleep` raises SyntaxError inside `async def`.",
+      "D. Nothing; both are identical."
+    ],
+    "code_context": "async def retry_wait():\n    time.sleep(2)  # blocking!",
+    "estimated_required_knowledge": [
+      "E013",
+      "A015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-01",
+    "topic_id": "E014",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given NumPy arrays A with shape (8, 1, 5) and B with shape (1, 4, 5), what is the shape of A + B?",
+    "choices": [
+      "A. (8, 4, 10)",
+      "B. (8, 4, 5)",
+      "C. ValueError: operands could not be broadcast",
+      "D. (8, 1, 5)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-02",
+    "topic_id": "E014",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Examine the snippet below intended to subtract each row's mean from a square (3, 3) matrix X. What is the bug, and how do you fix it?",
+    "choices": [
+      "A. There is no bug because X is square.",
+      "B. NumPy arrays are immutable; use X.copy().",
+      "C. X.mean(axis=1) has shape (3,), which broadcasts across COLUMNS instead of rows; add keepdims=True.",
+      "D. axis=1 computes column means; change to axis=0."
+    ],
+    "code_context": "X = np.array([[1., 2., 3.], [10., 20., 30.], [100., 200., 300.]])\nX_centered = X - X.mean(axis=1)",
+    "estimated_required_knowledge": [
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-03",
+    "topic_id": "E014",
+    "difficulty": "Advanced",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For logits z = [500.0, 500.0], compute the numerically stable log-sum-exp value rounded to 4 decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E014",
+      "X002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E014-04",
+    "topic_id": "E014",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Your feature engineering pipeline slices sub = X[:, :10] and normalizes sub in-place (sub -= sub.mean(0)). Downstream validation metrics unexpectedly change. Diagnose the memory-view root cause and design a safe, zero-leakage pattern.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E014",
+      "M056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E015-01",
+    "topic_id": "E015",
+    "difficulty": "Foundation",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "To compute strictly-prior cumulative pass count per learner on chronologically sorted `df`, why does `df.groupby('learner_id')['passed'].cumsum()` leak the target?",
+    "choices": [
+      "A. `cumsum()` ignores zeros.",
+      "B. `passed` must be a string.",
+      "C. `groupby` shuffles rows randomly.",
+      "D. `cumsum()` includes the CURRENT row's `passed` label; subtract `df['passed']` (or apply `.shift(1)`) so only strictly prior rows count."
+    ],
+    "code_context": "df['prior_passes'] = df.groupby('learner_id')['passed'].cumsum()  # LEAK!",
+    "estimated_required_knowledge": [
+      "E015",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E015-02",
+    "topic_id": "E015",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is `df.sort_values(['event_timestamp', 'event_id'], kind='mergesort')` preferred over `df.sort_values('event_timestamp')`?",
+    "choices": [
+      "A. Secondary key `event_id` + stable `mergesort` guarantee 100% deterministic row ordering when multiple events share the same timestamp.",
+      "B. `mergesort` uses zero extra memory.",
+      "C. `mergesort` drops duplicate rows automatically.",
+      "D. `quicksort` cannot sort datetimes."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E015",
+      "E021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E015-03",
+    "topic_id": "E015",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should you avoid `for _, row in df.iterrows():` for numeric feature transformations on 200,000 rows?",
+    "choices": [
+      "A. `iterrows()` mutates the DataFrame in place.",
+      "B. `iterrows()` only supports 10 columns.",
+      "C. `iterrows()` boxes every row into a new Pandas Series object in Python, running 50x\u2013200x slower than vectorized column/NumPy operations.",
+      "D. `iterrows()` skips NaN rows."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E015",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-01",
+    "topic_id": "E016",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Simplify the asymptotic time complexity of `4*n^2 + 120*n*log(n) + 5000` in Big-O notation.",
+    "choices": [
+      "A. O(n^2)",
+      "B. O(5000)",
+      "C. O(n^3)",
+      "D. O(n log n)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-02",
+    "topic_id": "E016",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An O(n^2) algorithm takes 0.5 seconds on n = 1,000 rows. Ignoring lower-order terms, approximately how many seconds will it take on n = 10,000 rows?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-03",
+    "topic_id": "E016",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the time complexity of standard scaled dot-product self-attention `(Q @ K^T) @ V` for sequence length T and head dimension d?",
+    "choices": [
+      "A. O(T log T)",
+      "B. O(T^2 * d)",
+      "C. O(T * d)",
+      "D. O(T * d^2)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E016",
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E016-04",
+    "topic_id": "E016",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many megabytes (1 MB = 10^6 bytes) does a dense float64 (8 bytes) matrix of shape `(5000, 5000)` occupy?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E017-01",
+    "topic_id": "E017",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is `collections.deque.popleft()` strictly better than `list.pop(0)` for implementing a BFS queue?",
+    "choices": [
+      "A. `list.pop(0)` deletes from the end.",
+      "B. `list` does not support `.pop(0)`.",
+      "C. `deque` sorts elements automatically.",
+      "D. `deque.popleft()` is O(1), whereas `list.pop(0)` shifts all remaining elements left in O(N) time."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E017",
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E017-02",
+    "topic_id": "E017",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You initialize `buf = deque(maxlen=5)` and append 8 streaming latency readings. What is `len(buf)` afterward?",
+    "choices": [
+      "A. 3",
+      "B. 8",
+      "C. Raises IndexError",
+      "D. 5 (automatically evicting the 3 oldest items in O(1) time)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E017-03",
+    "topic_id": "E017",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When traversing a 50,000-node deep computation graph in Python, why is an explicit stack (`stack = [root]`) safer than recursive DFS?",
+    "choices": [
+      "A. Python enforces a default recursion limit (~1,000 frames), so recursive DFS crashes with `RecursionError` while an explicit heap-allocated stack handles arbitrary depth.",
+      "B. Explicit stacks are O(log V).",
+      "C. Recursion cannot visit directed graphs.",
+      "D. Python does not support recursion."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E017",
+      "E020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E018-01",
+    "topic_id": "E018",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must you use `hashlib.sha256` instead of Python's built-in `hash()` to assign deterministic train/test buckets across separate runs?",
+    "choices": [
+      "A. Built-in `hash()` returns floats.",
+      "B. Python randomizes string `hash()` salts (`PYTHONHASHSEED`) per process, so `hash('L001')` changes on every restart; SHA-256 is deterministic everywhere.",
+      "C. SHA-256 is O(1) faster than `hash()`.",
+      "D. `hash()` only works on integers."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E018-02",
+    "topic_id": "E018",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Running `for k in d: if d[k] == 0: del d[k]` raises `RuntimeError: dictionary changed size during iteration`. How do you fix it cleanly?",
+    "choices": [
+      "A. Use `d.pop(k)` inside the same loop.",
+      "B. Iterate over a snapshot of keys (`for k in list(d):`) or build a filtered dict comprehension `{k: v for k, v in d.items() if v != 0}`.",
+      "C. Sort `d` first.",
+      "D. Catch RuntimeError and continue."
+    ],
+    "code_context": "for k in d:\n    if d[k] == 0:\n        del d[k]",
+    "estimated_required_knowledge": [
+      "E018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E018-03",
+    "topic_id": "E018",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an inverted BM25 search index mapping each vocabulary word to its posting list `dict[token, list[(doc_id, tf)]]`, what is the average lookup cost to find all documents containing a query word?",
+    "choices": [
+      "A. O(N_docs * vocab_size)",
+      "B. O(log(N_docs)^2)",
+      "C. O(N_docs^2)",
+      "D. O(1) dictionary lookup + O(postings_len) scan of matching documents only (avoiding scanning non-matching documents)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E018",
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E019-01",
+    "topic_id": "E019",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do you use Python's `heapq` (a min-heap) to pop the HIGHEST-scoring recommendation first, breaking ties by lexicographically smallest `topic_id`?",
+    "choices": [
+      "A. Pass `reverse=True` to `heapq.heappush`.",
+      "B. Push tuples `(-score, topic_id)` so the largest score becomes the smallest negated key.",
+      "C. Push `(topic_id, score)`.",
+      "D. Push `(score, topic_id)` and call `heappop`."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E019-02",
+    "topic_id": "E019",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a 0-indexed binary heap stored in a Python list, what is the index of the left child of the node at index `i = 3`?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E019-03",
+    "topic_id": "E019",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the time complexity of finding the top `k = 10` highest-scoring chunks out of `N = 1,000,000` using a size-k min-heap (`heapq.nlargest(10, items)`)?",
+    "choices": [
+      "A. O(N^2)",
+      "B. O(N * k)",
+      "C. O(k^2)",
+      "D. O(N log k) with O(k) auxiliary memory \u2014 far faster than full O(N log N) sorting."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E019",
+      "E016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-01",
+    "topic_id": "E020",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which graph traversal guarantees finding the shortest path (fewest edges) between two nodes in an unweighted graph?",
+    "choices": [
+      "A. Random walk",
+      "B. Breadth-First Search (BFS)",
+      "C. Depth-First Search (DFS)",
+      "D. Post-order traversal"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-02",
+    "topic_id": "E020",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Kahn's topological sort on a 56-node prerequisite graph, the algorithm terminates after popping 52 nodes because the queue becomes empty. What does this prove?",
+    "choices": [
+      "A. The graph has 4 isolated nodes.",
+      "B. The remaining 4 nodes participate in (or depend on) at least one directed cycle.",
+      "C. The min-heap had a bug.",
+      "D. The graph is a valid DAG."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-03",
+    "topic_id": "E020",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does an autograd/backpropagation engine traverse the computation graph in REVERSE topological order?",
+    "choices": [
+      "A. Because forward pass is already reversed.",
+      "B. So every downstream consumer node has already accumulated its gradient contribution into node `u` before `u` propagates gradients to its own inputs.",
+      "C. Topological order only exists for trees.",
+      "D. Reverse order uses O(1) memory."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E020",
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E020-04",
+    "topic_id": "E020",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In BFS, a developer marks `visited.add(node)` when POPPING from the deque instead of when PUSHING neighbors. On a dense graph, what bug occurs?",
+    "choices": [
+      "A. BFS returns wrong shortest-path lengths.",
+      "B. The same unpopped node gets enqueued multiple times from different parents, bloating queue memory and doing redundant work.",
+      "C. BFS skips the root node.",
+      "D. Deque raises OverflowError."
+    ],
+    "code_context": "while q:\n    u = q.popleft()\n    visited.add(u)  # too late!\n    for v in adj[u]:\n        if v not in visited: q.append(v)",
+    "estimated_required_knowledge": [
+      "E020",
+      "E017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E021-01",
+    "topic_id": "E021",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In the worst case, how many comparisons does binary search take on a sorted array of `1,024` (2^10) elements?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E021-02",
+    "topic_id": "E021",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `SimpleGBDTClassifier` use `np.searchsorted(edges, col, side='right')` to pre-bin continuous features?",
+    "choices": [
+      "A. `searchsorted` removes NaNs.",
+      "B. Maps every feature value to its quantile bin index `0..B` in vectorized O(N log B) C-speed time, enabling O(N) `np.bincount` histograms at every tree node.",
+      "C. `searchsorted` sorts the original feature column in place.",
+      "D. `searchsorted` computes quantiles automatically."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E021",
+      "E014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E021-03",
+    "topic_id": "E021",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is stability (`kind='mergesort'`) important when sorting model predictions for tie-sensitive ranking diagnostics?",
+    "choices": [
+      "A. Unstable quicksort cannot sort floats.",
+      "B. Stable sort removes ties.",
+      "C. Stable sort preserves deterministic original order for tied scores across platforms and Python/NumPy versions.",
+      "D. Mergesort runs in O(N) always."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E022-01",
+    "topic_id": "E022",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What two properties make a problem amenable to Dynamic Programming?",
+    "choices": [
+      "A. Convexity and differentiability.",
+      "B. Zero cycles and unit weights.",
+      "C. Optimal substructure and overlapping subproblems.",
+      "D. Linear independence and symmetry."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E022-02",
+    "topic_id": "E022",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In 1D space-optimized 0/1 knapsack DP, changing `for b in range(budget, w - 1, -1):` to `for b in range(w, budget + 1):` introduces what bug?",
+    "choices": [
+      "A. Doubles the time complexity.",
+      "B. Always returns 0.",
+      "C. Uses updated `dp[b - w]` from the CURRENT item, silently allowing the same item/topic to be packed multiple times (unbounded knapsack)!",
+      "D. Raises IndexError."
+    ],
+    "code_context": "for w, v in items:\n    for b in range(w, budget + 1):  # BUG for 0/1 knapsack!\n        dp[b] = max(dp[b], dp[b - w] + v)",
+    "estimated_required_knowledge": [
+      "E022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E022-03",
+    "topic_id": "E022",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Given budget `B = 60` minutes and 3 topics `(20m, score 50)`, `(40m, score 90)`, `(55m, score 120)`, what is the optimal 0/1 knapsack total score?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E023-01",
+    "topic_id": "E023",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For which problem is the greedy algorithm mathematically guaranteed to find the global optimum?",
+    "choices": [
+      "A. Globally optimal depth-5 CART decision tree.",
+      "B. Fractional knapsack (items can be split continuously, sorted by value/weight ratio).",
+      "C. Traveling Salesperson Problem.",
+      "D. Discrete 0/1 knapsack."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E023-02",
+    "topic_id": "E023",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do CART decision trees use greedy top-down splitting instead of searching for the globally optimal tree?",
+    "choices": [
+      "A. Greedy splitting requires no loss function.",
+      "B. Greedy splitting always finds the global optimum.",
+      "C. Non-greedy trees cannot handle numeric features.",
+      "D. Finding the globally optimal binary decision tree is NP-hard (exponential in features and depth), whereas greedy splitting runs in polynomial time and generalizes well with regularization/boosting."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E023-03",
+    "topic_id": "E023",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In autoregressive LLM text generation, why can greedy decoding (picking the single highest-probability token at each step) miss the highest-probability full sequence?",
+    "choices": [
+      "A. Greedy decoding is always random.",
+      "B. A slightly lower-probability token at step t can unlock a much higher-probability continuation at step t+1, yielding a higher product of probabilities overall.",
+      "C. Probabilities cannot be multiplied.",
+      "D. Greedy decoding ignores the prompt."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E024-01",
+    "topic_id": "E024",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the main advantage of defining ML estimator contracts with `typing.Protocol` instead of requiring every class to inherit from a single base class?",
+    "choices": [
+      "A. Structural subtyping lets any class implementing `.fit()` and `.predict_proba()` work seamlessly without tight inheritance coupling.",
+      "B. Python forbids abstract base classes.",
+      "C. `Protocol` enforces runtime type checks automatically.",
+      "D. `Protocol` compiles methods to C."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E024",
+      "E010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E024-02",
+    "topic_id": "E024",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `academy_service.py` accept a SQLite connection `c` directly instead of importing Flask's `request` object?",
+    "choices": [
+      "A. SQLite connections are global.",
+      "B. Flask cannot access SQLite.",
+      "C. Python forbids importing Flask in two files.",
+      "D. Decoupling domain/DB logic from HTTP lets you unit-test imports, quiz grading, and anti-inflation rules directly in milliseconds without starting a web server."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E024",
+      "E006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E024-03",
+    "topic_id": "E024",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Explain the Liskov Substitution Principle (LSP) in the context of an ML `Calibrator` interface (`fit(probs, y)` and `transform(probs)`), and give a concrete violation that would break a downstream recommender.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E025-01",
+    "topic_id": "E025",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do Python threads NOT speed up a pure-Python CPU-bound loop across 8 CPU cores?",
+    "choices": [
+      "A. Operating systems only schedule 1 thread per machine.",
+      "B. CPython's Global Interpreter Lock (GIL) allows only one thread to execute Python bytecode at a time; use separate processes (`multiprocessing`/`subprocess`) or C/NumPy extensions.",
+      "C. Threads cannot run loops.",
+      "D. Python has no `threading` module."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E025-02",
+    "topic_id": "E025",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "By Amdahl's law `S(N) = 1 / ((1 - p) + p / N)`, what is the speedup on `N = 8` cores if `p = 0.75` (75%) of a pipeline is parallelizable (rounded to 3 decimal places)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E025-03",
+    "topic_id": "E025",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does this platform's `server.py` pass `OPENBLAS_NUM_THREADS=1` when spawning an ML worker subprocess?",
+    "choices": [
+      "A. Prevents BLAS internal thread pools from oversubscribing CPU cores and causing severe context-switching slowdowns or UI freezes on laptops.",
+      "B. It forces float32 arithmetic.",
+      "C. It disables NumPy.",
+      "D. OpenBLAS fails if more than 1 thread is used."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E026-01",
+    "topic_id": "E026",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is Apache Parquet typically 10\u201350x faster than CSV when loading 5 feature columns from a 200-column ML training table?",
+    "choices": [
+      "A) CSV cannot store floating-point numbers",
+      "B) Parquet skips decompression",
+      "C) Parquet is columnar and binary-typed, allowing column projection and predicate pushdown so only those 5 columns are read from disk",
+      "D) Parquet stores data as plain text"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E026-02",
+    "topic_id": "E026",
+    "difficulty": "Application",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "After loading `customers.csv` with default `pd.read_csv()`, ZIP code `'00501'` turned into integer `501` and country code `'NA'` became `NaN`. How do you fix both?",
+    "choices": [
+      "A) Convert the file to JSON after loading",
+      "B) Sort the CSV alphabetically",
+      "C) Pass explicit `dtype={'zip': str, 'country': str}` and `keep_default_na=False` (or explicit `na_values`) to `pd.read_csv()`",
+      "D) Cast back to string after `read_csv` (leading zeros are already lost!)"
+    ],
+    "code_context": "df = pd.read_csv('customers.csv')  # '00501' -> 501, 'NA' -> NaN",
+    "estimated_required_knowledge": [
+      "E026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E026-03",
+    "topic_id": "E026",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is newline-delimited JSON (JSONL) preferred over a single top-level JSON array `[ {...}, {...} ]` for streaming multi-gigabyte ML logs?",
+    "choices": [
+      "A) Standard JSON arrays cannot hold more than 1,000 objects",
+      "B) JSONL compresses better than Parquet",
+      "C) JSONL can be appended incrementally and streamed line-by-line in $O(1)$ memory without parsing the entire file at once",
+      "D) JSONL is a binary columnar format"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E027-01",
+    "topic_id": "E027",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the main advantage of running full Draft 2020-12 JSON Schema validation over ad-hoc manual `if 'id' in rec:` checks?",
+    "choices": [
+      "A) Full schema validation declaratively enforces types, nested structures, value bounds, enums, and unexpected keys across every record with consistent error paths",
+      "B) JSON Schema only checks top-level keys",
+      "C) JSON Schema automatically repairs corrupted data",
+      "D) Manual checks are impossible in Python"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E027-02",
+    "topic_id": "E027",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A feature pipeline silently executes `pd.to_numeric(df['price'], errors='coerce')` when an upstream service starts sending `'$12.50'` instead of `12.50`. What happens without a schema gate?",
+    "choices": [
+      "A) Pandas automatically strips the `$` sign",
+      "B) The model ignores `NaN` automatically",
+      "C) Python raises a `TypeError` immediately",
+      "D) Every price silently turns into `NaN` and gets median-imputed, poisoning predictions with zero raised exceptions"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E027-03",
+    "topic_id": "E027",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should every published data contract or ML manifest embed an explicit `schema_version` field?",
+    "choices": [
+      "A) It lets importers and inference services validate compatibility and handle backward-compatible migrations cleanly without guessing payload formats",
+      "B) It makes JSON files smaller",
+      "C) It replaces SHA-256 checksums",
+      "D) Python requires `schema_version` to parse JSON"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E028-01",
+    "topic_id": "E028",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In SQLite, why can an `INSERT` referencing a non-existent parent Foreign Key succeed silently unless configured properly?",
+    "choices": [
+      "A) SQLite does not support foreign keys at all",
+      "B) Foreign keys only apply to `DELETE` statements",
+      "C) SQLite disables foreign-key constraint enforcement by default; you must execute `PRAGMA foreign_keys = ON;` on every database connection",
+      "D) Primary keys are optional in SQLite"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E028",
+      "E033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E028-02",
+    "topic_id": "E028",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should historical quiz attempts in an adaptive learning platform reference `(package_id, package_version, question_id)` via a composite foreign key rather than only `question_id`?",
+    "choices": [
+      "A) Composite keys use less RAM than single integers",
+      "B) So upgrading content to a new version preserves exact provenance of which version of a question the learner actually answered",
+      "C) It deletes old user attempts automatically",
+      "D) SQLite cannot index single text columns"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E028-03",
+    "topic_id": "E028",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What database anomaly occurs when customer email is duplicated across every row of an `orders` table instead of normalized into a `customers` table?",
+    "choices": [
+      "A) Index corruption",
+      "B) Deadlock",
+      "C) SQL injection",
+      "D) Update anomaly \u2014 updating a customer's email in one row leaves stale conflicting emails across their other order rows"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E029-01",
+    "topic_id": "E029",
+    "difficulty": "Foundation",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A table `users` has 100 rows: 20 have `tier = 'pro'`, 50 have `tier = 'free'`, and 30 have `tier IS NULL`. How many rows does `SELECT * FROM users WHERE tier != 'pro'` return?",
+    "choices": [
+      "A) 100 rows",
+      "B) 30 rows",
+      "C) 50 rows (the 30 `NULL` rows evaluate to `UNKNOWN` and are silently excluded!)",
+      "D) 80 rows"
+    ],
+    "code_context": "SELECT * FROM users WHERE tier != 'pro';",
+    "estimated_required_knowledge": [
+      "E029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E029-02",
+    "topic_id": "E029",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should parameterized queries (`cursor.execute('SELECT * FROM u WHERE id = ?', (uid,))`) ALWAYS be used instead of Python f-strings?",
+    "choices": [
+      "A) Parameterized queries disable indexes",
+      "B) SQLite forbids f-strings",
+      "C) Parameterization strictly separates SQL code from user data, eliminating SQL injection vulnerabilities and allowing query-plan reuse",
+      "D) f-strings cannot format integers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E029-03",
+    "topic_id": "E029",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In what logical order does SQL evaluate the clauses of `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `ORDER BY`, `LIMIT`?",
+    "choices": [
+      "A) `WHERE` -> `FROM` -> `SELECT` -> `GROUP BY`",
+      "B) `ORDER BY` -> `LIMIT` -> `WHERE` -> `SELECT`",
+      "C) `FROM` -> `WHERE` -> `GROUP BY` -> `HAVING` -> `SELECT` -> `ORDER BY` -> `LIMIT`",
+      "D) `SELECT` -> `FROM` -> `WHERE` -> `LIMIT` -> `ORDER BY`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E030-01",
+    "topic_id": "E030",
+    "difficulty": "Foundation",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You run `SELECT u.id, o.amount FROM users u LEFT JOIN orders o ON u.id = o.user_id WHERE o.status = 'paid'`. Why did all users with zero orders disappear?",
+    "choices": [
+      "A) SQL requires `GROUP BY` on all joins",
+      "B) Filtering `o.status = 'paid'` in `WHERE` rejects the `NULL` right-hand rows produced by `LEFT JOIN`, turning it into an `INNER JOIN`; move the predicate into `ON`",
+      "C) `LEFT JOIN` never keeps unmatched rows",
+      "D) `o.amount` cannot be selected with `LEFT JOIN`"
+    ],
+    "code_context": "SELECT u.id, o.amount FROM users u LEFT JOIN orders o ON u.id = o.user_id WHERE o.status = 'paid';",
+    "estimated_required_knowledge": [
+      "E030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E030-02",
+    "topic_id": "E030",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which SQL window frame computes a strictly past-only 7-row rolling average per user without leaking the current row?",
+    "choices": [
+      "A) `AVG(val) OVER (PARTITION BY user_id)`",
+      "B) `AVG(val) OVER (PARTITION BY user_id ORDER BY dt ROWS BETWEEN 7 PRECEDING AND 1 PRECEDING)`",
+      "C) `AVG(val) OVER (ORDER BY dt ROWS BETWEEN 1 FOLLOWING AND 7 FOLLOWING)`",
+      "D) `AVG(val) OVER (PARTITION BY user_id ORDER BY dt ROWS BETWEEN 7 PRECEDING AND CURRENT ROW)`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E030",
+      "M023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E030-03",
+    "topic_id": "E030",
+    "difficulty": "Engineering",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Table A has 1 row for `user_id = 7`, and Table B has 4 duplicate rows for `user_id = 7`. How many rows for `user_id = 7` appear after `A LEFT JOIN B ON A.user_id = B.user_id`?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E031-01",
+    "topic_id": "E031",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You frequently query `WHERE account_id = ? AND event_date >= ?`. Which composite B-tree index order is optimal?",
+    "choices": [
+      "A) `(account_id, event_date)` \u2014 equality predicate first, range predicate second",
+      "B) No index is needed on large tables",
+      "C) `(event_date, account_id)` \u2014 range predicate first",
+      "D) Two separate single-column indexes only"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E031-02",
+    "topic_id": "E031",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "According to the B-tree leftmost-prefix rule, a composite index on `(a, b, c)` can directly seek queries filtering on:",
+    "choices": [
+      "A) Any subset including `(b, c)` without `a`",
+      "B) Only `SELECT *` without `WHERE`",
+      "C) `(a)`, `(a, b)`, or `(a, b, c)`, but NOT `(b)` or `(c)` alone",
+      "D) Only `(c)` alone"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E031-03",
+    "topic_id": "E031",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does `WHERE strftime('%Y', created_at) = '2025'` typically force a full table scan even when `created_at` has a B-tree index?",
+    "choices": [
+      "A) String equality never uses indexes",
+      "B) Wrapping the indexed column in a function prevents a direct B-tree range seek; rewrite as `created_at >= '2025-01-01' AND created_at < '2026-01-01'`",
+      "C) SQLite ignores indexes on years",
+      "D) B-tree indexes cannot store dates"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E032-01",
+    "topic_id": "E032",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In ACID database transactions, what does **Atomicity** guarantee?",
+    "choices": [
+      "A) All queries run in under 1 millisecond",
+      "B) Multiple users share the same password",
+      "C) Either all statements in the transaction commit together or, if any statement fails, all changes roll back completely leaving zero partial state",
+      "D) Disk compression is automatic"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E032-02",
+    "topic_id": "E032",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is inserting 50,000 rows inside a single SQLite transaction dramatically faster than auto-committing each individual `INSERT`?",
+    "choices": [
+      "A) SQLite drops duplicate rows automatically",
+      "B) Auto-committing performs 50,000 separate disk fsyncs/journal flushes, whereas one transaction performs a single disk sync at commit",
+      "C) Transactions skip constraint checking",
+      "D) Single transactions disable indexes"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E032",
+      "E033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E032-03",
+    "topic_id": "E032",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does `INSERT INTO ... ON CONFLICT(id) DO UPDATE SET ...` support safe, recoverable data-import pipelines?",
+    "choices": [
+      "A) It makes the import idempotent so retrying after a transient failure updates existing rows cleanly instead of failing on duplicate primary keys or duplicating records",
+      "B) It disables primary keys",
+      "C) It deletes the entire table first",
+      "D) It skips transactions"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E032",
+      "E036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E033-01",
+    "topic_id": "E033",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What concurrency improvement does `PRAGMA journal_mode = WAL` provide in SQLite?",
+    "choices": [
+      "A) Readers do not block the writer and the writer does not block readers, dramatically improving local web-app responsiveness",
+      "B) Disables ACID durability",
+      "C) Automatic GPU acceleration",
+      "D) Unlimited simultaneous multi-node writers across NFS"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E033-02",
+    "topic_id": "E033",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should you add the `STRICT` keyword (SQLite 3.37+) when creating SQLite tables for ML metrics or application records?",
+    "choices": [
+      "A) Without `STRICT`, SQLite's dynamic type affinity silently allows inserting arbitrary strings like `'abc'` into `REAL` or `INTEGER` columns",
+      "B) `STRICT` compresses text by 90%",
+      "C) `STRICT` turns SQLite into PostgreSQL",
+      "D) `STRICT` enables foreign keys automatically"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E033",
+      "E027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E033-03",
+    "topic_id": "E033",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When is migrating from SQLite to PostgreSQL clearly justified?",
+    "choices": [
+      "A) Whenever a table exceeds 1,000 rows",
+      "B) For a single-user local desktop learning dashboard",
+      "C) When multiple application servers must perform high-concurrency writes, when role-based access control/network replication is needed, or when using extensions like `pgvector`",
+      "D) For unit tests running in memory"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E034-01",
+    "topic_id": "E034",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should automated ML reporting scripts set `matplotlib.use('Agg')` before importing `matplotlib.pyplot`?",
+    "choices": [
+      "A) `Agg` is required to compute NumPy means",
+      "B) `Agg` makes charts interactive in a browser",
+      "C) `Agg` is a headless raster backend that renders PNGs cleanly on servers/containers without requiring an X11 GUI display",
+      "D) `Agg` disables legends"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E034-02",
+    "topic_id": "E034",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why are perceptually uniform colormaps like `viridis` or `cividis` preferred over `jet` (rainbow) for heatmaps?",
+    "choices": [
+      "A) `viridis` renders 100x faster",
+      "B) `jet` cannot display negative numbers",
+      "C) `jet` is deprecated in NumPy",
+      "D) `viridis`/`cividis` have monotonic luminance progression and remain readable in grayscale and for colorblind viewers, avoiding false visual boundaries"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E034-03",
+    "topic_id": "E034",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A batch script generates 500 diagnostic PNGs inside a loop using `fig, ax = plt.subplots()` and runs out of memory. What single call is likely missing?",
+    "choices": [
+      "A) `plt.close(fig)` after `fig.savefig(...)` to release each figure from Matplotlib's internal figure registry",
+      "B) `fig.legend()`",
+      "C) `ax.grid(False)`",
+      "D) `plt.show()` inside the headless loop"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E035-01",
+    "topic_id": "E035",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "On a reliability (calibration) diagram, a binary classifier's curve lies consistently *below* the $y = x$ diagonal for predicted probabilities in $[0.7, 1.0]$ (e.g., when it predicts `0.90`, true positive frequency is only `0.65`). What does this diagnose?",
+    "choices": [
+      "A) Underconfidence",
+      "B) Perfect calibration",
+      "C) Zero recall",
+      "D) Overconfidence \u2014 the classifier's high predicted probabilities are systematically too extreme and need calibration (Platt/isotonic)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E035-02",
+    "topic_id": "E035",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A classifier's predictions fall into 2 equal-size bins (50% of samples each): Bin 1 has mean predicted prob `0.20` and observed positive rate `0.10`; Bin 2 has mean predicted prob `0.80` and observed positive rate `0.70`. Compute the Expected Calibration Error (ECE).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E035-03",
+    "topic_id": "E035",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can a fraud classifier with 0.5% positive prevalence look strong on an ROC curve (ROC-AUC = 0.94) while failing operationally, and which diagnostic plot exposes the issue?",
+    "choices": [
+      "A) Huge negative counts keep FPR tiny even with many false alarms; a Precision-Recall curve exposes the low precision directly",
+      "B) ROC-AUC is always 0.5 on imbalanced data",
+      "C) A Q-Q plot measures precision",
+      "D) ROC curves ignore true positives"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E035",
+      "M008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E036-01",
+    "topic_id": "E036",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must a daily ETL pipeline that builds ML feature partitions be **idempotent**?",
+    "choices": [
+      "A) So it runs without a schema",
+      "B) So automatic retries or manual backfills for the same date produce the exact same clean partition without duplicating rows",
+      "C) So it never writes to disk",
+      "D) So it skips validation on retries"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E036-02",
+    "topic_id": "E036",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does writing output to `features.parquet.tmp` followed by `os.replace('features.parquet.tmp', 'features.parquet')` improve pipeline reliability?",
+    "choices": [
+      "A) It speeds up disk I/O by 10x",
+      "B) It makes publication atomic on POSIX filesystems so downstream readers never see a half-written corrupted file if the writer crashes mid-write",
+      "C) It compresses the file by 50%",
+      "D) It validates column types automatically"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E036-03",
+    "topic_id": "E036",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In the Bronze -> Silver -> Gold data-lakehouse architecture, why is the Bronze (raw) layer kept immutable?",
+    "choices": [
+      "A) Preserving untouched raw source snapshots lets you fix downstream transformation bugs and re-run Silver/Gold backfills reproducibly",
+      "B) Immutable files require no storage space",
+      "C) Models train directly on unparsed raw JSON",
+      "D) Bronze files are always deleted after 1 hour"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E036",
+      "M014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E037-01",
+    "topic_id": "E037",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is hashing user phone numbers with plain unsalted `SHA-256(phone)` NOT safe anonymization?",
+    "choices": [
+      "A) SHA-256 is easily inverted algebraically",
+      "B) SHA-256 produces short 4-byte outputs",
+      "C) Phone numbers cannot be UTF-8 encoded",
+      "D) The space of valid phone numbers is small (~$10^{10}$), so an attacker can trivially precompute a lookup table to reverse every hash; use keyed HMAC-SHA256 with a vault secret instead"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E037-02",
+    "topic_id": "E037",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A team removes `full_name` and `email` from a patient table but retains `zip_code`, `birth_date`, and `sex`. Is the dataset safely anonymized?",
+    "choices": [
+      "A) No \u2014 quasi-identifiers (`zip_code`, `birth_date`, `sex`) uniquely re-identify a large majority of individuals when linked with public records",
+      "B) Yes \u2014 numeric columns can never identify people",
+      "C) Only if sorted randomly",
+      "D) Yes \u2014 removing name and email guarantees complete anonymity"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E037-03",
+    "topic_id": "E037",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does embedding SHA-256 checksums for every release file inside `manifest.json` verify?",
+    "choices": [
+      "A) Faster file downloads",
+      "B) Model accuracy on unseen data",
+      "C) End-to-end content integrity and exact version provenance \u2014 any accidental corruption or unauthorized 1-byte tamper breaks checksum verification immediately",
+      "D) File encryption secrecy"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E038-01",
+    "topic_id": "E038",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Your ML client calls an external API and receives HTTP `422 Unprocessable Entity` (invalid input schema). What should the client's retry logic do?",
+    "choices": [
+      "A) Retry 10 times with exponential backoff",
+      "B) Ignore the error and assume success",
+      "C) Switch from `POST` to `GET`",
+      "D) Fail fast immediately without retrying \u2014 `4xx` validation errors will keep failing identically until the caller fixes the payload"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E038",
+      "E045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E038-02",
+    "topic_id": "E038",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is returning HTTP `200 OK` with body `{\"status\": \"error\", \"msg\": \"Model crashed\"}` a serious API anti-pattern?",
+    "choices": [
+      "A) JSON cannot contain the key `'error'`",
+      "B) It fools HTTP load balancers, alerting dashboards, caches, and client libraries into treating failed requests as successful",
+      "C) HTTP `500` cannot include a JSON body",
+      "D) `200 OK` is slower to transmit"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E038-03",
+    "topic_id": "E038",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should API keys and bearer tokens NEVER be placed in URL query parameters (`?api_key=sk_live_...`)?",
+    "choices": [
+      "A) Query strings cannot exceed 10 characters",
+      "B) Headers are never encrypted by TLS",
+      "C) URLs are routinely logged in plaintext across web servers, reverse proxies, analytics tools, and browser histories; pass secrets in the `Authorization` header over HTTPS instead",
+      "D) HTTP forbids `?` in `POST` URLs"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E038",
+      "E043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E039-01",
+    "topic_id": "E039",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is exposing a state-mutating action as `GET /v1/models/42/delete` a serious REST design defect?",
+    "choices": [
+      "A) `GET` must be safe and side-effect-free because browsers, link prefetchers, crawlers, and caches freely repeat `GET` requests",
+      "B) `DELETE` is slower than `GET`",
+      "C) `GET` requests cannot have path parameters",
+      "D) REST forbids numbers in URLs"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E039",
+      "E038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E039-02",
+    "topic_id": "E039",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does cursor/keyset pagination (`WHERE id > last_seen_id ORDER BY id LIMIT 50`) beat `OFFSET 200000 LIMIT 50` on large live tables?",
+    "choices": [
+      "A) Keyset seek uses the B-tree index in $O(\\log N + 50)$ time and avoids duplicate/skipped items when new rows are inserted between pages",
+      "B) `OFFSET` is not valid SQL",
+      "C) `OFFSET` cannot return 50 rows",
+      "D) Cursor pagination requires no `ORDER BY`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E039",
+      "E031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E039-03",
+    "topic_id": "E039",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does REST require stateless request handling (no user/session state stored only in a single server's local RAM)?",
+    "choices": [
+      "A) Statelessness disables HTTPS",
+      "B) Python cannot store variables in RAM",
+      "C) Stateless servers allow any replica behind a load balancer to serve any request, enabling effortless horizontal autoscaling and zero-downtime restarts",
+      "D) Stateless APIs cannot use databases"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E040-01",
+    "topic_id": "E040",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In FastAPI, what happens if you run a blocking 300ms CPU-bound `model.predict(X)` directly inside an `async def predict(...)` route without `asyncio.to_thread`?",
+    "choices": [
+      "A) It raises a syntax error",
+      "B) FastAPI automatically parallelizes `async def` across all CPU cores",
+      "C) It blocks the single ASGI event loop for 300ms, stalling all other concurrent requests and health checks; use a plain `def` route (threadpool) or worker pool instead",
+      "D) It speeds up NumPy by 3x"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E040",
+      "E013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E040-02",
+    "topic_id": "E040",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Where should a FastAPI ML inference service load its serialized model weights (e.g., 500 MB file) from disk?",
+    "choices": [
+      "A) Once at application startup inside the FastAPI `lifespan` context manager, storing the loaded model on `app.state`",
+      "B) Inside a Pydantic validator",
+      "C) On the client browser",
+      "D) Inside the `POST /predict` handler on every incoming HTTP request"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E040",
+      "E046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E040-03",
+    "topic_id": "E040",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When a client sends `{\"features\": \"not_a_list\"}` to a FastAPI route expecting a Pydantic field `features: list[float]`, what response does FastAPI return automatically?",
+    "choices": [
+      "A) It silently converts the string to `[0.0]`",
+      "B) HTTP `500 Internal Server Error` with a raw Python traceback",
+      "C) HTTP `422 Unprocessable Entity` with a structured JSON list locating the exact failing field and reason",
+      "D) HTTP `200 OK` with `null` prediction"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E040",
+      "E041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E041-01",
+    "topic_id": "E041",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does Pydantic differ from standard Python type annotations (`x: float`)?",
+    "choices": [
+      "A) Pydantic only works with strings",
+      "B) Standard Python type annotations automatically reject wrong types at runtime",
+      "C) Pydantic compiles Python to C++",
+      "D) Python ignores type annotations at runtime, whereas Pydantic actively validates inputs against those types and raises structured `ValidationError`s on violation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E041-02",
+    "topic_id": "E041",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should ML training configuration models set `extra='forbid'` in Pydantic?",
+    "choices": [
+      "A) So a subtle typo in a config key (e.g., `learing_rate: 0.001`) fails fast instead of being silently ignored while the default learning rate runs",
+      "B) To speed up gradient descent",
+      "C) To allow unlimited undocumented keys",
+      "D) To disable JSON serialization"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E041",
+      "E057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E041-03",
+    "topic_id": "E041",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is freezing validated configuration objects (`frozen=True`) a strong engineering practice in ML pipelines?",
+    "choices": [
+      "A) It guarantees hyperparameters and pipeline settings cannot be accidentally mutated mid-run, preserving exact alignment between logged config and executed code",
+      "B) It removes type checks",
+      "C) It makes floats integers",
+      "D) It prevents reading attributes"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E042-01",
+    "topic_id": "E042",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A logged-in student with a valid session cookie requests `GET /api/admin/answer_keys`, which is restricted to admins. Which HTTP status code should the server return?",
+    "choices": [
+      "A) `404` only if the database is down",
+      "B) `403 Forbidden` (authenticated identity lacks authorization for this resource)",
+      "C) `401 Unauthorized` (only for missing/invalid authentication)",
+      "D) `200 OK` with empty list"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E042",
+      "E038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E042-02",
+    "topic_id": "E042",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An endpoint `GET /api/users/{user_id}/attempts` checks that the caller is logged in, but never checks whether `caller.id == user_id`. What vulnerability is this?",
+    "choices": [
+      "A) CORS misconfiguration",
+      "B) Floating-point overflow",
+      "C) SQL injection",
+      "D) IDOR (Insecure Direct Object Reference) \u2014 broken object-level authorization letting any logged-in user read other users' private records"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E042",
+      "E075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E042-03",
+    "topic_id": "E042",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does the Principle of Least Privilege apply to an AI agent equipped with external API tools?",
+    "choices": [
+      "A) Issue scoped tokens granting only the exact read/write permissions required for the task (e.g., read-only DB user for analytics) so prompt injection cannot trigger destructive admin actions",
+      "B) Store admin keys in the system prompt",
+      "C) Give the agent root admin credentials so tools never fail",
+      "D) Disable authentication on internal APIs"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E042",
+      "E075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E043-01",
+    "topic_id": "E043",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should backend code verify API tokens using `hmac.compare_digest(provided, expected)` instead of `provided == expected`?",
+    "choices": [
+      "A) `compare_digest` runs in constant time regardless of where strings differ, preventing timing side-channel attacks that recover secret bytes one by one",
+      "B) `==` is case-insensitive",
+      "C) `==` does not work on strings in Python",
+      "D) `compare_digest` hashes the token automatically"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E043-02",
+    "topic_id": "E043",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An engineer accidentally commits an API key to a public GitHub repo, then deletes it in the next commit and pushes. Is the key safe?",
+    "choices": [
+      "A) Yes \u2014 deleting it in the latest commit erases all history",
+      "B) Only if the repo is renamed",
+      "C) No \u2014 the key remains permanently readable in the prior commit's Git history; it must be revoked and rotated immediately",
+      "D) Yes \u2014 GitHub automatically encrypts old commits"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E043",
+      "E048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E043-03",
+    "topic_id": "E043",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the safest way to supply a database password or LLM API key to a containerized Python ML service?",
+    "choices": [
+      "A) Hardcode it in `config.py`",
+      "B) Inject it at runtime via environment variables or mounted vault secrets (never baked into the Dockerfile or committed to Git)",
+      "C) Pass it in the URL query string",
+      "D) Bake it into a Docker image with `ENV API_KEY=...`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E043",
+      "E065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E044-01",
+    "topic_id": "E044",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An orchestrator must call 5 independent retrieval endpoints, each taking `120 ms`. Ignoring tiny overhead, how many milliseconds faster is concurrent `asyncio.gather` compared to sequential execution?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E044-02",
+    "topic_id": "E044",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens in production if your ML service calls an external API using `requests.get(url)` with no `timeout` argument and the remote server hangs silently?",
+    "choices": [
+      "A) Python automatically aborts after 5 seconds",
+      "B) It retries automatically",
+      "C) The worker thread blocks indefinitely (forever), eventually exhausting all workers and taking down your entire service",
+      "D) It returns `None` immediately"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E044-03",
+    "topic_id": "E044",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should you pair `asyncio.gather` with an `asyncio.Semaphore(20)` when querying 5,000 URLs asynchronously?",
+    "choices": [
+      "A) To cap in-flight concurrency at 20, preventing file-descriptor exhaustion, memory spikes, and instant `429` rate-limit bans on the target server",
+      "B) To disable timeouts",
+      "C) `asyncio.gather` only accepts 20 arguments",
+      "D) Semaphores make coroutines synchronous"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E044",
+      "E045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E045-01",
+    "topic_id": "E045",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is random jitter added to exponential backoff delays when retrying HTTP `503` or `429` errors?",
+    "choices": [
+      "A) To desynchronize retries across many failing clients, preventing a 'thundering herd' traffic spike from knocking the recovering server right back down",
+      "B) To skip exponential growth",
+      "C) To bypass authentication",
+      "D) To make delays negative"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E045-02",
+    "topic_id": "E045",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With base delay $T_{\\text{base}} = 0.5\\text{ s}$ and cap $T_{\\text{cap}} = 10.0\\text{ s}$, what is the upper bound $\\min(T_{\\text{cap}}, T_{\\text{base}} \\cdot 2^k)$ of full-jitter backoff on attempt $k = 4$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E045-03",
+    "topic_id": "E045",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does a circuit breaker protect an ML orchestrator when a downstream embedding API is experiencing a 10-minute outage?",
+    "choices": [
+      "A) It caches random embeddings forever",
+      "B) It retries every request 100 times",
+      "C) After $K$ consecutive failures it opens and fails fast locally for a cooldown window instead of wasting threads/timeouts on every request, then probes in `HALF_OPEN` before closing",
+      "D) It permanently shuts down the server"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E046-01",
+    "topic_id": "E046",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the operational difference between a `/healthz` (liveness) probe and a `/readyz` (readiness) probe on an ML model-serving container?",
+    "choices": [
+      "A) `/readyz` restarts the container immediately on startup",
+      "B) `/healthz` retrains the model",
+      "C) Both always return `200 OK` unconditionally",
+      "D) `/healthz` checks the process is alive (not deadlocked); `/readyz` checks the model artifact is loaded and ready to receive live traffic from the load balancer"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E046",
+      "E065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E046-02",
+    "topic_id": "E046",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should every `POST /v1/predict` response and prediction log include `model_version` and `request_id`?",
+    "choices": [
+      "A) Because HTTP requires `model_version`",
+      "B) To replace input validation",
+      "C) To trace exact model provenance during canary/shadow rollouts and join live predictions accurately against delayed ground-truth labels",
+      "D) To increase JSON payload size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E046",
+      "E063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E046-03",
+    "topic_id": "E046",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does dynamic micro-batching improve GPU/CPU inference throughput while keeping latency bounded?",
+    "choices": [
+      "A) It groups incoming requests arriving within a tiny max wait window (e.g., 10ms) up to batch size $B$ into one vectorized matrix pass",
+      "B) It drops half of incoming requests",
+      "C) It caches identical predictions forever",
+      "D) It runs models on 1-bit integers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E046",
+      "E070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E047-01",
+    "topic_id": "E047",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An educational web app returns `{question, choices, correct_answer}` to the browser and hides `correct_answer` until the user clicks 'Submit'. Why is this insecure?",
+    "choices": [
+      "A) Browsers strip keys named `correct_answer`",
+      "B) Anything sent to the client is fully visible in browser DevTools / Network tab; unpublished answer keys must remain strictly server-side until graded",
+      "C) It slows down HTML rendering",
+      "D) CSS cannot hide JSON fields"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E047",
+      "E042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E047-02",
+    "topic_id": "E047",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is constructing API responses with an explicit allowlist DTO (`{k: v for k, v in row.items() if k in PUBLIC_FIELDS}`) safer than blacklisting sensitive fields?",
+    "choices": [
+      "A) Allowlists are shorter to type",
+      "B) Blacklists are illegal in Python",
+      "C) Allowlists skip JSON encoding",
+      "D) If a new sensitive column (e.g., `password_hash` or `internal_rubric`) is added to the database later, an allowlist never leaks it accidentally"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E047-03",
+    "topic_id": "E047",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When an unhandled exception occurs on a backend API, what should be returned to the external client versus written to server logs?",
+    "choices": [
+      "A) Swallow the exception silently with `except: pass`",
+      "B) Return the full Python stack trace and environment variables to the client",
+      "C) Return `200 OK` with empty body",
+      "D) Return a generic `500` JSON error with a `request_id` to the client, and log the full Python stack trace + context strictly on the server"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E047",
+      "E053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E048-01",
+    "topic_id": "E048",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A regression broke a unit test somewhere in the last 512 linear Git commits. At most how many test runs does `git bisect` need to pinpoint the exact offending commit?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E048-02",
+    "topic_id": "E048",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should large binary files (500 MB model weights, raw Parquet datasets) be kept out of standard Git commits via `.gitignore`?",
+    "choices": [
+      "A) Git stores full binary blobs permanently in every clone's history, causing huge repo bloat and slow fetches; use DVC or artifact registries instead",
+      "B) `.gitignore` compresses binary files",
+      "C) Binary files break `git branch`",
+      "D) Git cannot store files over 1 MB"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E048",
+      "E059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E048-03",
+    "topic_id": "E048",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is running `git push --force` on a shared `main` branch dangerous?",
+    "choices": [
+      "A) It disables SHA hashing",
+      "B) It deletes `.gitignore`",
+      "C) It rewrites published commit history, potentially overwriting teammates' merged commits and breaking every collaborator's local clone",
+      "D) It converts branches into tags"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E049-01",
+    "topic_id": "E049",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do high-performing engineering teams keep pull requests small and focused on one logical change?",
+    "choices": [
+      "A) Small PRs never have merge conflicts",
+      "B) Reviewers can thoroughly verify correctness, spot edge cases, and test changes quickly instead of rubber-stamping a massive multi-thousand-line diff",
+      "C) Small PRs skip CI tests",
+      "D) GitHub rejects PRs over 500 lines"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E049",
+      "E054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E049-02",
+    "topic_id": "E049",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does enabling branch protection rules on `main` enforce?",
+    "choices": [
+      "A) Disables creating new branches",
+      "B) Blocks direct pushes to `main` and requires PR peer approval plus passing automated CI/validator status checks before merging",
+      "C) Automatically merges every branch at midnight",
+      "D) Encrypts all Python source files"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E049",
+      "E055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E049-03",
+    "topic_id": "E049",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What evidence should an ML/content Pull Request description include to help reviewers verify safety?",
+    "choices": [
+      "A) Only the words 'fixed stuff'",
+      "B) Unverified claims that tests 'should pass'",
+      "C) Concise summary of changes, exact validation/test commands executed with observed pass counts, and any schema/migration impact",
+      "D) A copy of all training data"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E050-01",
+    "topic_id": "E050",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is pinning exact dependency versions (`numpy==2.1.3`, `jsonschema==4.23.0`) essential for a reproducible ML repository?",
+    "choices": [
+      "A) Unpinned installs silently pull future breaking releases or subtle numeric behavior changes, breaking reproducibility months later",
+      "B) Unpinned packages never work on Linux",
+      "C) Python cannot install unpinned packages",
+      "D) Pinning reduces RAM usage at runtime"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E050",
+      "E060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E050-02",
+    "topic_id": "E050",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How can you make a project's `README.md` quickstart verifiable offline without requiring access to private production databases?",
+    "choices": [
+      "A) Ask users to email you for database passwords",
+      "B) Hardcode production credentials in the README",
+      "C) Omit test instructions from the README",
+      "D) Bundle a small deterministic synthetic data generator and a single command (`python3 -m unittest`) with expected output so anyone can verify setup locally in seconds"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E050-03",
+    "topic_id": "E050",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the best way to prevent `README.md` setup commands from going stale as a codebase evolves?",
+    "choices": [
+      "A) Store commands only in chat messages",
+      "B) Update the README only once a year",
+      "C) Remove all code examples from the README",
+      "D) Execute the exact documented setup and test commands inside automated CI on every pull request"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E050",
+      "E055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E051-01",
+    "topic_id": "E051",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should ML unit tests use `np.testing.assert_allclose(got, expected, rtol=1e-6, atol=1e-8)` rather than `assert got == expected`?",
+    "choices": [
+      "A) IEEE 754 floating-point arithmetic introduces tiny $O(10^{-16})$ rounding differences across operation orders and BLAS implementations",
+      "B) NumPy arrays cannot use `==`",
+      "C) `assert_allclose` ignores array shapes",
+      "D) Exact equality is slower"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E051",
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E051-02",
+    "topic_id": "E051",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which of the following is a strong mathematical-invariant unit test for a `stable_softmax(logits)` function?",
+    "choices": [
+      "A) Assert `stable_softmax` does not raise `SyntaxError`",
+      "B) Print the output and visually inspect it once",
+      "C) Only test `logits = [[0, 0]]`",
+      "D) Assert output shape matches input, zero NaNs/Infs on logits `[[1000, 1001, 999]]`, all entries in `[0, 1]`, and every row sums to `1.0` within `1e-10`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E051-03",
+    "topic_id": "E051",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must unit tests be deterministic, fast, and independent of external live APIs?",
+    "choices": [
+      "A) External APIs always return `200 OK`",
+      "B) Because `unittest` cannot import `urllib`",
+      "C) Deterministic tests cannot test ML code",
+      "D) So developers and CI can run the full suite in seconds offline on every edit with zero flaky network failures"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E051",
+      "E055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E052-01",
+    "topic_id": "E052",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What defect can an API integration test catch that isolated unit tests of individual functions often miss?",
+    "choices": [
+      "A) Missing docstrings",
+      "B) Floating-point precision of `np.exp`",
+      "C) Python syntax errors",
+      "D) Contract mismatches at component seams \u2014 such as HTTP JSON serialization types, SQL foreign-key errors, transaction rollbacks, and middleware auth checks"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E052-02",
+    "topic_id": "E052",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When writing an integration test for `POST /api/quiz/submit` backed by SQLite, how should the test manage database state?",
+    "choices": [
+      "A) Rely on data left behind by the previous test",
+      "B) Run against the developer's live local database file",
+      "C) Create a fresh isolated temporary or `:memory:` database with migrations applied for each test, and assert both the HTTP response and resulting DB rows",
+      "D) Mock out `sqlite3.connect` so no SQL executes"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E052-03",
+    "topic_id": "E052",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In an API integration test verifying a `422` validation failure on a write endpoint, what database assertion should you include?",
+    "choices": [
+      "A) Skip checking the database",
+      "B) Assert that zero new rows were inserted and existing rows remain completely unchanged",
+      "C) Only check `status_code != 200`",
+      "D) Assert that the database was deleted"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E052",
+      "E032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E053-01",
+    "topic_id": "E053",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is structured JSON logging (`{'event': 'predict', 'request_id': ..., 'latency_ms': ...}`) preferred over ad-hoc `print()` statements in production ML services?",
+    "choices": [
+      "A) `print()` does not work in Python 3.11",
+      "B) `logging` automatically fixes exceptions",
+      "C) JSON logs cannot contain strings",
+      "D) Structured logs support configurable log levels, machine-parseable querying/alerting, and request-ID correlation across distributed services"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E053",
+      "E073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E053-02",
+    "topic_id": "E053",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When debugging a Python traceback from a deep library call, where should you look first?",
+    "choices": [
+      "A) Read the bottom line for the exact exception type and message, then scan upward to the lowest frame inside *your own* codebase",
+      "B) Ignore the exception message and rewrite the function",
+      "C) Always start at line 1 (topmost entrypoint frame) only",
+      "D) Only look at standard-library frames"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E053-03",
+    "topic_id": "E053",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is writing `try: ... except Exception: pass` inside a data-cleaning loop dangerous?",
+    "choices": [
+      "A) It silently hides schema breaks, typos, and data corruption, turning fast fail-loud bugs into degraded models with zero alerts",
+      "B) It slows down loops by 100x",
+      "C) It raises a `SyntaxError`",
+      "D) Python forbids `pass` inside `except`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E054-01",
+    "topic_id": "E054",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the #1 prerequisite before refactoring a complex, working ML preprocessing module?",
+    "choices": [
+      "A) Ensure automated unit/characterization tests exist and pass so you can prove the refactor preserves exact behavior",
+      "B) Combine the refactor with 3 new product features in the same commit",
+      "C) Delete all old tests first",
+      "D) Rewrite everything in a new language"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E054",
+      "E051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E054-02",
+    "topic_id": "E054",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should pure refactoring changes (renaming, extracting helpers) be kept in separate commits/PRs from behavioral feature or bugfix changes?",
+    "choices": [
+      "A) Git forbids editing more than 2 files per commit",
+      "B) Separating structural moves from logic edits makes code review diffs crystal clear and lets `git bisect` / `git revert` isolate behavior changes cleanly",
+      "C) Combined commits run slower",
+      "D) Refactoring commits skip CI"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E054",
+      "E049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E054-03",
+    "topic_id": "E054",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do automated linters and formatters (`ruff`, `black`) improve peer code reviews?",
+    "choices": [
+      "A) They replace unit tests",
+      "B) They verify mathematical proofs automatically",
+      "C) They enforce consistent formatting and catch common lint bugs automatically in CI, freeing human reviewers to focus on logic, leakage, and architecture",
+      "D) They eliminate the need for code review"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E054",
+      "E055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E055-01",
+    "topic_id": "E055",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the primary purpose of running automated CI checks in a clean environment on every pull request?",
+    "choices": [
+      "A) Replace local testing completely",
+      "B) Deploy untested code faster",
+      "C) Compress Git history",
+      "D) Catch regressions, missing dependencies, schema violations, and broken tests immediately before they merge into `main`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E055-02",
+    "topic_id": "E055",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should a flaky test (one that fails randomly 10% of the time due to unseeded randomness or timing) be fixed or quarantined immediately?",
+    "choices": [
+      "A) Flaky failures train engineers to ignore red CI builds and click 're-run', letting real regressions slip straight into `main`",
+      "B) CI automatically fixes unseeded tests",
+      "C) Flaky tests only fail on Fridays",
+      "D) Flaky tests improve code coverage"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E055",
+      "E060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E055-03",
+    "topic_id": "E055",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How should an ML engineering team schedule fast unit/schema tests versus a 3-hour full-dataset GPU training benchmark?",
+    "choices": [
+      "A) Remove unit tests and run only the GPU benchmark",
+      "B) Block every 2-line PR for 3 hours on the GPU benchmark",
+      "C) Gate every PR with fast (<3 min) offline unit, schema, and synthetic-data tests; run the 3-hour GPU benchmark on nightly schedules or release branches",
+      "D) Never run the GPU benchmark at all"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E056-01",
+    "topic_id": "E056",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the biggest reproducibility hazard of developing production ML logic solely inside interactive Jupyter notebooks?",
+    "choices": [
+      "A) Jupyter cannot import NumPy",
+      "B) Out-of-order cell execution creates hidden in-memory state dependencies that fail or produce different results when run top-to-bottom from a clean kernel",
+      "C) Notebooks always run slower than Python scripts",
+      "D) Notebooks cannot display plots"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E056-02",
+    "topic_id": "E056",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the cleanest workflow combining notebooks and Python modules in an ML project?",
+    "choices": [
+      "A) Forbid notebooks completely even for exploratory plots",
+      "B) Run production REST APIs inside a Jupyter kernel",
+      "C) Copy-paste preprocessing cells across 10 separate notebooks",
+      "D) Put reusable data loading, preprocessing, modeling, and evaluation code in tested `src/*.py` modules, and keep notebooks thin for interactive EDA and plotting"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E056",
+      "E054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E056-03",
+    "topic_id": "E056",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why are raw `.ipynb` files difficult to code-review in Git pull requests unless handled carefully?",
+    "choices": [
+      "A) They are JSON files mixing source code with large base64-encoded PNG outputs and volatile execution counts, creating noisy unreadable diffs",
+      "B) Notebooks have no line numbers",
+      "C) Git cannot track `.ipynb` files",
+      "D) JSON files cannot be diffed"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E056",
+      "E049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E057-01",
+    "topic_id": "E057",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which set of metadata is the minimum required to reproduce a logged ML experiment run accurately?",
+    "choices": [
+      "A) Only the learning rate",
+      "B) Git commit SHA (plus clean/dirty status), dataset snapshot hash, validated hyperparameter config, random seed, and evaluation split ID",
+      "C) Only the final validation accuracy",
+      "D) Only the model filename and date"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E057",
+      "E059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E057-02",
+    "topic_id": "E057",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should an experiment tracker automatically warn or record `git_dirty: true` when you launch a training run with uncommitted local edits?",
+    "choices": [
+      "A) Dirty repos run slower",
+      "B) It deletes uncommitted changes",
+      "C) Because the recorded Git SHA alone does not match the actual code executed, making a winning run impossible to reproduce once local files change",
+      "D) Git refuses to run Python when dirty"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E057",
+      "E048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E057-03",
+    "topic_id": "E057",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is storing hyperparameters in declarative config files (YAML/JSON/Pydantic) superior to editing numbers directly inside `train.py`?",
+    "choices": [
+      "A) Configs can be hashed, validated, logged verbatim, and swept systematically without mutating source code",
+      "B) Config files make training 10x faster",
+      "C) YAML automatically tunes learning rates",
+      "D) Python cannot store floats in variables"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E057",
+      "E041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E058-01",
+    "topic_id": "E058",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is loading untrusted model files via Python's `pickle.load()` a critical security risk?",
+    "choices": [
+      "A) `pickle` deletes the file after reading",
+      "B) Unpickling executes arbitrary Python callables embedded in the byte stream (remote code execution); prefer `safetensors`, ONNX, or pure JSON/NPZ weights",
+      "C) `pickle` files are always encrypted",
+      "D) `pickle` only supports integers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E058-02",
+    "topic_id": "E058",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must a registered model artifact bundle its fitted preprocessing parameters (imputer medians, scaler mean/std, category mappings) alongside the model weights?",
+    "choices": [
+      "A) It reduces model file size",
+      "B) Registries forbid separate files",
+      "C) Serving with mismatched or missing preprocessing parameters causes silent train-serving skew and corrupted predictions",
+      "D) Weights cannot be stored without a scaler"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E058",
+      "M019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E058-03",
+    "topic_id": "E058",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does a model registry with explicit lifecycle stages (`staging`, `production`, `archived`) improve deployment reliability?",
+    "choices": [
+      "A) It automatically improves test AUC by 5%",
+      "B) It decouples training from serving, enforces pre-promotion verification gates, and enables instant rollback to the prior `production` artifact",
+      "C) It eliminates the need for unit tests",
+      "D) It deletes old models immediately"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E058",
+      "E064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E059-01",
+    "topic_id": "E059",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under Semantic Versioning (`MAJOR.MINOR.PATCH`), you remove a required feature column and change the output JSON key from `prob` to `risk_score`. Which version component must increment?",
+    "choices": [
+      "A) `PATCH` (`1.4.3`)",
+      "B) `MAJOR` (e.g., `1.4.2` -> `2.0.0`), because it is a breaking contract change for downstream consumers",
+      "C) No version change is needed",
+      "D) `MINOR` (`1.5.0`)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E059-02",
+    "topic_id": "E059",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must published training datasets be treated as immutable versioned snapshots rather than overwritten in place?",
+    "choices": [
+      "A) Parquet files cannot be overwritten on Linux",
+      "B) Overwriting `train.parquet` destroys historical reproducibility and makes it impossible to tell whether a metric shift came from a code edit or silent data drift",
+      "C) Immutable snapshots use zero disk space",
+      "D) Models only train once"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E059",
+      "M014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E059-03",
+    "topic_id": "E059",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How do tools like DVC or content-addressed manifests version 50 GB datasets alongside a Git repository without bloating Git?",
+    "choices": [
+      "A) They store the large binary data in external object storage and commit only small text metadata/hash pointers into Git",
+      "B) They delete 99% of rows before committing",
+      "C) They disable Git history",
+      "D) They compress 50 GB into 1 KB inside Git"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E059",
+      "E048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E060-01",
+    "topic_id": "E060",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is passing an explicit `rng = np.random.default_rng(42)` object preferred over calling global `np.random.seed(42)`?",
+    "choices": [
+      "A) `np.random.seed` is faster by 100x",
+      "B) Local `Generator` instances isolate random streams so helper functions or third-party libraries cannot silently corrupt each other's RNG state",
+      "C) `default_rng` requires no seed",
+      "D) `default_rng` always returns integers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E060-02",
+    "topic_id": "E060",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can a deep learning training script produce slightly different validation losses across two GPU runs even when Python, NumPy, and PyTorch random seeds are fixed?",
+    "choices": [
+      "A) Parallel GPU atomic reductions (e.g., `atomicAdd`) execute floating-point additions in non-deterministic thread order unless deterministic kernels are explicitly enabled",
+      "B) Python ignores seeds on Linux",
+      "C) GPUs ignore all random seeds",
+      "D) Floating-point addition is strictly associative on GPUs"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E060",
+      "X078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E060-03",
+    "topic_id": "E060",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When comparing two candidate models whose validation scores differ by only `0.004`, why is evaluating on a single fixed seed insufficient?",
+    "choices": [
+      "A) Standard deviation is zero across seeds",
+      "B) Multiple seeds make training faster",
+      "C) A single seed can be lucky or unlucky; evaluating across multiple seeds (reporting mean $\\pm$ std) separates genuine improvement from initialization/split noise",
+      "D) One seed always overfits"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E060",
+      "X054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E061-01",
+    "topic_id": "E061",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why must an automated weekly ML retraining pipeline include an automated champion-vs-challenger promotion gate?",
+    "choices": [
+      "A) To make retraining take longer",
+      "B) To block degraded, miscalibrated, or latency-regressed candidate models from automatically overwriting a healthy production champion",
+      "C) To skip validation splits",
+      "D) Because DAGs cannot have fewer than 10 nodes"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E061-02",
+    "topic_id": "E061",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which checks belong inside a production ML model promotion gate before promoting a challenger to staging?",
+    "choices": [
+      "A) Only model file size $< 100\\text{ MB}$",
+      "B) Only training loss $< 0.5$",
+      "C) Only checking that `fit()` exited with code 0",
+      "D) Schema & leakage checks, primary metric $\\ge$ champion (or tolerance), calibration ECE bound, subgroup slice checks, and p99 inference latency within SLA"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E061",
+      "E066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E061-03",
+    "topic_id": "E061",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is caching immutable upstream DAG stages (like validated feature extraction) valuable in ML pipelines?",
+    "choices": [
+      "A) Caching mixes train and test rows",
+      "B) Caching disables schema validation",
+      "C) Downstream hyperparameter or model-family experiments reuse the exact verified feature snapshot rapidly without redundant compute",
+      "D) It eliminates the need for versioning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E061",
+      "E036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E062-01",
+    "topic_id": "E062",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the key advantage of running a newly trained ML model in **shadow (dark) mode** before a canary rollout?",
+    "choices": [
+      "A) It serves 100% of users immediately",
+      "B) It requires no production traffic",
+      "C) It evaluates live production inputs for latency, schema errors, and score-distribution parity with zero impact on real user responses",
+      "D) It skips logging predictions"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E062-02",
+    "topic_id": "E062",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When routing 10% of traffic to a canary model, why should routing hash `user_id` deterministically rather than calling `random.random() < 0.10` per request?",
+    "choices": [
+      "A) Hashing makes inference 10x faster",
+      "B) Deterministic user hashing ensures each user consistently sees the same model across sessions, preventing jarring inconsistent UX and enabling clean user-level metric attribution",
+      "C) `random.random()` cannot generate numbers $< 0.10$",
+      "D) Random routing violates HTTP"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E062-03",
+    "topic_id": "E062",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A daily email-campaign churn model scores 500,000 users once per night to trigger next-morning outreach. Which deployment architecture is best?",
+    "choices": [
+      "A) Manual notebook execution every morning",
+      "B) Scoring inside the user's browser",
+      "C) A 24/7 autoscaled GPU microservice for real-time per-millisecond inference",
+      "D) Offline batch scoring writing versioned predictions into a database/cache \u2014 simpler, cheaper, and immune to real-time inference spikes"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E062",
+      "E069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E063-01",
+    "topic_id": "E063",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why are standard infrastructure alerts (CPU, RAM, HTTP `500` rate) insufficient for monitoring a deployed ML model?",
+    "choices": [
+      "A) Upstream feature bugs or concept drift cause silent accuracy and calibration collapse while the service continues returning `200 OK` with low latency",
+      "B) CPU metrics do not work in Docker",
+      "C) ML models never return `200 OK`",
+      "D) Drift always crashes Python with a `MemoryError`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E063-02",
+    "topic_id": "E063",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "On a live API serving 5 million requests/day, why is Population Stability Index (PSI) or Jensen-Shannon divergence preferred over a raw two-sample KS-test $p$-value for drift alerting?",
+    "choices": [
+      "A) KS tests cannot run on floats",
+      "B) PSI always equals 0",
+      "C) At $n = 5\\text{M}$, tiny operationally meaningless shifts produce $p < 10^{-10}$ (constant alert fatigue), whereas PSI/JS measure practical shift *magnitude* independent of $n$",
+      "D) $p$-values are always larger than 0.5 for big $n$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E063",
+      "X058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E063-03",
+    "topic_id": "E063",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A 2-bin score distribution shifts from expected `[0.50, 0.50]` to actual `[0.80, 0.20]`. Compute the Population Stability Index $\\text{PSI} = \\sum (A_b - E_b)\\ln(A_b/E_b)$ rounded to 3 decimals.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E063",
+      "X071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E064-01",
+    "topic_id": "E064",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An upstream logging bug causes `user_age` to become `0` for 40% of live traffic, firing a feature-drift PSI alert. What should happen?",
+    "choices": [
+      "A) Halt automated retraining, alert data engineering to fix the upstream logging bug, and fall back/protect serving \u2014 NEVER retrain the model on corrupted data",
+      "B) Immediately auto-retrain the model on the corrupted `age=0` data",
+      "C) Ignore the alert until next quarter",
+      "D) Raise the PSI alert threshold to 10.0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E064",
+      "E063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E064-02",
+    "topic_id": "E064",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What makes a production ML rollback plan genuinely reliable during an incident?",
+    "choices": [
+      "A) Retraining the old model from scratch during the outage",
+      "B) Editing weights manually on the live server",
+      "C) Hoping the new model recovers on its own",
+      "D) Keeping the previous verified `model_version` immutable in the registry and reverting via a fast config/pointer switch (plus a simple deterministic fallback), rehearsed in advance"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E064",
+      "E058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E064-03",
+    "topic_id": "E064",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should a scheduled retraining cadence (e.g., weekly/monthly) still be paired with performance/drift triggers?",
+    "choices": [
+      "A) Drift triggers disable promotion gates",
+      "B) Scheduled retrains handle gradual seasonal drift smoothly, while performance/drift triggers catch sudden regime shifts before the next scheduled cycle",
+      "C) Scheduled retrains never use new data",
+      "D) They are mutually exclusive"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E065-01",
+    "topic_id": "E065",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a Python `Dockerfile`, why should `COPY requirements.txt .` and `RUN pip install -r requirements.txt` come BEFORE `COPY src/ ./src/`?",
+    "choices": [
+      "A) Docker caches unchanged layers from top to bottom, so editing `src/` reuses the cached dependency layer instead of re-installing packages on every build",
+      "B) `pip` cannot run after `COPY src/`",
+      "C) It reduces the final image size by 90%",
+      "D) Docker executes lines from bottom to top"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E065-02",
+    "topic_id": "E065",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is including a `.dockerignore` file (excluding `.env`, `.git`, `data/`, `__pycache__/`) critical for ML Docker builds?",
+    "choices": [
+      "A) It replaces `.gitignore` in Git",
+      "B) It installs Python packages automatically",
+      "C) It turns containers into VMs",
+      "D) It prevents accidentally leaking `.env` secrets into image layers and avoids sending gigabytes of local datasets into the Docker build context"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E065",
+      "E043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E065-03",
+    "topic_id": "E065",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should a production ML Dockerfile pin `FROM python:3.11.9-slim` and run as a non-root `USER`?",
+    "choices": [
+      "A) Pinning the base tag ensures reproducible builds (avoiding silent `:latest` upgrades), and running non-root limits container-escape blast radius",
+      "B) Root users cannot read JSON files",
+      "C) Non-root users make NumPy faster",
+      "D) `:latest` is illegal in Docker"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E065",
+      "E060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E066-01",
+    "topic_id": "E066",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does simply dropping a protected attribute column (like `gender` or `ethnicity`) from training features NOT guarantee subgroup fairness?",
+    "choices": [
+      "A) Fairness only depends on column count",
+      "B) Other correlated proxy features (e.g., ZIP code, browsing history, income brackets) still allow the model to reconstruct group membership and produce disparate error rates",
+      "C) Linear models cannot drop columns",
+      "D) Dropping a column always lowers training accuracy to 50%"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E066-02",
+    "topic_id": "E066",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is a directional expectation (monotonicity) behavioral test for a credit-default risk classifier?",
+    "choices": [
+      "A) Holding all other features fixed, increasing `missed_payments_last_6m` from `0` to `3` must NOT decrease predicted default probability",
+      "B) Checking that the file loads in $< 1\\text{ s}$",
+      "C) Checking that all weights are positive",
+      "D) Checking that ROC-AUC $> 0.70$"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E066",
+      "E051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E066-03",
+    "topic_id": "E066",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "According to the fairness impossibility theorem (Chouldechova / Kleinberg), when two demographic groups have different true base rates, what cannot be achieved simultaneously by an imperfect classifier?",
+    "choices": [
+      "A) Train-test splitting",
+      "B) Fast inference latency",
+      "C) Non-negative probabilities",
+      "D) Exact within-group probability calibration AND simultaneous equality of both False Positive Rate and False Negative Rate across groups"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E067-01",
+    "topic_id": "E067",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does placing `set -euo pipefail` at the top of a Bash automation script enforce?",
+    "choices": [
+      "A) Run all commands in parallel",
+      "B) Encrypt stdout",
+      "C) Exit immediately on any non-zero command (`-e`), error on unset variables (`-u`), and propagate failures occurring anywhere inside a pipe (`-o pipefail`)",
+      "D) Ignore all errors and keep running"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E067-02",
+    "topic_id": "E067",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Linux/POSIX shells, what is the difference between `cmd1; cmd2` and `cmd1 && cmd2`?",
+    "choices": [
+      "A) `cmd1 && cmd2` executes `cmd2` ONLY if `cmd1` exits with status `0` (success), whereas `cmd1; cmd2` runs `cmd2` unconditionally even if `cmd1` failed",
+      "B) `cmd1; cmd2` ignores `cmd1`",
+      "C) Both stop when `cmd1` fails",
+      "D) `cmd1 && cmd2` runs both in parallel"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E067-03",
+    "topic_id": "E067",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which Unix command efficiently inspects the last 30 lines containing `'ERROR'` in a 4 GB training log without loading the whole file into a text editor?",
+    "choices": [
+      "A) `rm train.log`",
+      "B) `cat train.log`",
+      "C) `grep 'ERROR' train.log | tail -n 30`",
+      "D) `ls -la train.log`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E068-01",
+    "topic_id": "E068",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should a local-only personal ML dashboard (without public authentication) bind to `127.0.0.1` instead of `0.0.0.0`?",
+    "choices": [
+      "A) `127.0.0.1` enables automatic HTTPS",
+      "B) `0.0.0.0` is an invalid IP address",
+      "C) `0.0.0.0` only allows IPv6",
+      "D) `127.0.0.1` restricts connections strictly to the local loopback interface on the same machine, whereas `0.0.0.0` exposes the port on all network interfaces (including LAN/Wi-Fi)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E068-02",
+    "topic_id": "E068",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why is passing `verify=False` to an HTTPS client (`requests.get(url, verify=False)`) a severe security vulnerability?",
+    "choices": [
+      "A) It disables DNS resolution",
+      "B) It slows down TLS handshakes",
+      "C) It disables TLS certificate verification, allowing any man-in-the-middle attacker to intercept and tamper with credentials and payloads silently",
+      "D) It turns `GET` into `POST`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E068",
+      "E043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E068-03",
+    "topic_id": "E068",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Your Python client fails immediately with `socket.gaierror: [Errno -2] Name or service not known`. Which networking layer failed?",
+    "choices": [
+      "A) SQLite foreign-key check",
+      "B) TLS certificate expiration",
+      "C) DNS resolution \u2014 the hostname could not be resolved to an IP address",
+      "D) HTTP `422` schema validation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E069-01",
+    "topic_id": "E069",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A cloud GPU node costs `$4.00/hr` on-demand and receives a `60%` discount on spot/preemptible pricing. How much does a `25`-hour training job cost on spot pricing (ignoring minor checkpoint overhead)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E069-02",
+    "topic_id": "E069",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What engineering safeguard is mandatory when running long ML training jobs on cheap spot/preemptible cloud instances?",
+    "choices": [
+      "A) Turning off validation",
+      "B) Periodic checkpointing of model weights, optimizer state, and RNG/step progress to durable object storage (S3/GCS) so preemption resumes cleanly",
+      "C) Storing checkpoints only in `/tmp` local volatile RAM",
+      "D) Disabling all logging"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E069",
+      "E058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E069-03",
+    "topic_id": "E069",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should ML teams decouple CPU data-preprocessing jobs from GPU training jobs in the cloud?",
+    "choices": [
+      "A) GPUs cannot read Parquet files",
+      "B) CPU instances have no network access",
+      "C) Cloud providers forbid running Pandas on GPU VMs",
+      "D) Running CPU-bound ETL on an expensive GPU VM leaves the GPU idle while paying 5\u201310x higher hourly compute rates"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E069",
+      "E070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E070-01",
+    "topic_id": "E070",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under standard mixed-precision AdamW training (`16` bytes per parameter: `fp16` weights + `fp16` grads + `fp32` master weights + `fp32` first/second moments), approximately how many GB (`1024^3` bytes) of static VRAM are required for a `2`-billion-parameter model before activations, rounded to 1 decimal?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E070-02",
+    "topic_id": "E070",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In the Roofline performance model, an elementwise ReLU or LayerNorm kernel moves large tensors to/from HBM while doing very few FLOPs per byte (low arithmetic intensity). What is its bottleneck?",
+    "choices": [
+      "A) Disk storage bound",
+      "B) Memory-bandwidth bound (limited by HBM GB/s, not peak GPU FLOP/s) \u2014 solved by kernel fusion (`torch.compile` / FlashAttention)",
+      "C) Compute (FLOPs) bound",
+      "D) DNS latency bound"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E070-03",
+    "topic_id": "E070",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A PyTorch GPU training loop shows only 18% GPU utilization during profiling. Which of the following is a classic silent culprit?",
+    "choices": [
+      "A) Using fused FlashAttention",
+      "B) Using `bfloat16` mixed precision",
+      "C) Calling `loss.item()` or synchronous CPU-to-GPU transfers inside every inner step, or a single-threaded CPU dataloader starving the GPU",
+      "D) Increasing `num_workers` on the dataloader"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E071-01",
+    "topic_id": "E071",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An ML ingestion queue has arrival rate $\\lambda = 20$ jobs/s and an average of $L = 50$ jobs currently in the system (waiting + executing). By Little's Law ($L = \\lambda W$), what is the average total time $W$ (in seconds) a job spends in the system?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E071-02",
+    "topic_id": "E071",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under an at-least-once background job queue, a worker crashes after committing a database update but before acknowledging the queue message. Which design pattern prevents duplicate side effects on redelivery?",
+    "choices": [
+      "A) Idempotency keys checked transactionally inside the write path",
+      "B) Switching from threads to asyncio",
+      "C) Increasing queue maxsize to infinity",
+      "D) Disabling job retries completely"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E071-03",
+    "topic_id": "E071",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a resilient background document-indexing pipeline for 500 concurrent PDF uploads: specify queue bounding, backpressure status codes, poison-pill handling, and worker concurrency choice (threads vs processes).",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E072-01",
+    "topic_id": "E072",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A prediction cache has $T_{\\text{hit}} = 4$ ms, $T_{\\text{miss}} = 104$ ms, and a $90\\%$ hit rate ($h = 0.90$). What is the expected mean latency $E[T]$ in milliseconds?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E072-02",
+    "topic_id": "E072",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "After deploying model `v2.1` to replace `v2.0`, users continue receiving `v2.0` scores for 30 minutes. What is the cleanest architectural fix?",
+    "choices": [
+      "A) Restart the database after every deploy",
+      "B) Disable caching in production",
+      "C) Increase cache TTL to 24 hours",
+      "D) Include `model_version_sha` inside every cache key"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E072-03",
+    "topic_id": "E072",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Explain why a cache with a 95% hit rate can leave p99 latency completely unchanged, and name two mechanisms that protect tail latency during key expiration.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E073-01",
+    "topic_id": "E073",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An inference API has a 99.9% availability SLO over a 30-day month ($43{,}200$ minutes). What is its total allowable downtime error budget in minutes?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E073-02",
+    "topic_id": "E073",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which telemetry practice causes a time-series metric store (like Prometheus) to explode in memory and crash?",
+    "choices": [
+      "A) Using fixed latency histogram buckets",
+      "B) Tracking separate counters for HTTP 4xx and 5xx",
+      "C) Adding unbounded `request_id` or `user_id` as a metric label",
+      "D) Emitting JSON structured logs with `trace_id`"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E073-03",
+    "topic_id": "E073",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "An ML API returns 99.99% HTTP 200s with 15 ms p99 latency, yet conversion dropped 12%. Name three ML-specific observability signals that would have caught this silent failure.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E074-01",
+    "topic_id": "E074",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should an ML serving container expose separate `/healthz` (liveness) and `/readyz` (readiness) endpoints?",
+    "choices": [
+      "A) To double HTTP throughput",
+      "B) To bypass TLS encryption",
+      "C) So the load balancer waits until model weights finish loading before routing traffic, without killing the container during warm-up",
+      "D) Because `/healthz` cannot return JSON"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E074-02",
+    "topic_id": "E074",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which practice violates Twelve-Factor environment parity and reproducibility?",
+    "choices": [
+      "A) Validating all required config keys at application boot",
+      "B) Pinning base image by SHA-256 digest",
+      "C) Injecting database URLs via runtime environment variables",
+      "D) Installing unpinned `pip install pandas numpy` during production deployment"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E074-03",
+    "topic_id": "E074",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Describe how you would structure a zero-downtime staging-to-production promotion workflow for a containerized ML model service without rebuilding the image between environments.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E075-01",
+    "topic_id": "E075",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which model artifact format eliminates arbitrary code execution during deserialization?",
+    "choices": [
+      "A) Python `pickle`",
+      "B) Base64-encoded `pickle`",
+      "C) `safetensors` or JSON/NPZ (`allow_pickle=False`) with SHA-256 verification",
+      "D) `joblib` default pickle protocol"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E075-02",
+    "topic_id": "E075",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Three independent defense-in-depth controls have individual bypass probabilities $p_1 = 0.10$, $p_2 = 0.05$, and $p_3 = 0.02$. What is the joint bypass probability assuming independence?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E075-03",
+    "topic_id": "E075",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Threat-model a RAG assistant that reads external web pages and has access to an email-sending tool. Identify the primary trust boundary, the indirect prompt-injection attack vector, and three concrete mitigations.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E076-01",
+    "topic_id": "E076",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a tightly coupled system of $N = 10$ modules where every pair interacts directly, how many pairwise module connections $\\binom{N}{2}$ exist?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E076-02",
+    "topic_id": "E076",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which architectural refactoring best prevents train-serve skew in a production ML repository?",
+    "choices": [
+      "A) Using global variables to store scaler means",
+      "B) Copy-pasting notebook cells into the serving route",
+      "C) Extracting feature transforms into a single versioned, unit-tested library imported by both training and serving",
+      "D) Skipping validation splits to speed up training"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E076-03",
+    "topic_id": "E076",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "You inherit a 1,200-line Jupyter notebook that loads CSVs, trains a model, and writes predictions to SQLite. Outline a 4-module refactored package structure with clear boundaries and unit-testability.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E077-01",
+    "topic_id": "E077",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A paper reports a mean accuracy gain of $+0.5\\%$ across $k = 4$ random seeds with sample standard deviation $s = 1.2\\%$. What is the standard error $\\text{SE} = s / \\sqrt{k}$ (in percentage points)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E077-02",
+    "topic_id": "E077",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which red flag most strongly indicates that a paper's reported accuracy gain may not generalize to your engineering system?",
+    "choices": [
+      "A) Reporting mean and standard deviation across 5 seeds",
+      "B) Releasing exact data split indices",
+      "C) Tuning 50 hyperparameters for the proposed method while copying default baseline numbers from an older paper",
+      "D) Including a negative ablation showing which component failed"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E077-03",
+    "topic_id": "E077",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "List four specific checks you would run during a 20-minute Pass-2 review of a new LLM fine-tuning paper before recommending it to your engineering team.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E078-01",
+    "topic_id": "E078",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Models A and B have fold-score variances $\\text{Var}(m_A) = 9$ and $\\text{Var}(m_B) = 9$, with covariance $\\text{Cov}(m_A, m_B) = 8$ on shared folds. What is the variance of the paired difference $\\text{Var}(m_A - m_B)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E078-02",
+    "topic_id": "E078",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You add three changes simultaneously (new features, cosine LR schedule, and focal loss) and validation F1 rises by +0.02. What is the required next step before shipping?",
+    "choices": [
+      "A) Ship all three immediately since F1 rose",
+      "B) Delete the baseline code",
+      "C) Run a controlled ablation toggling each change individually on the same folds to verify which changes help and remove any that hurt or add dead complexity",
+      "D) Retrain on the test set"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E078-03",
+    "topic_id": "E078",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled experiment and ablation plan to evaluate whether replacing BM25 retrieval with a hybrid BM25 + dense-vector + cross-encoder reranker pipeline is worth the added latency.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E079-01",
+    "topic_id": "E079",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which item is essential for an independent auditor to verify that a reproduction package has not been silently altered or partially corrupted?",
+    "choices": [
+      "A) Unpinned pip commands",
+      "B) Local absolute paths like `/Users/me/data.csv`",
+      "C) A SHA-256 file manifest covering every release artifact",
+      "D) A PowerPoint summary"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E079-02",
+    "topic_id": "E079",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can a script still fail to reproduce exact numbers even when `np.random.seed(42)` is set?",
+    "choices": [
+      "A) NumPy ignores integer seeds",
+      "B) Python cannot read JSON deterministically",
+      "C) Unpinned library/BLAS versions, non-deterministic GPU kernels, or unsorted filesystem iteration (`os.listdir`)",
+      "D) SHA-256 changes random numbers"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E079-03",
+    "topic_id": "E079",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Specify the required sections of an engineering technical report for an ML model release so a peer auditor can evaluate its readiness without interviewing the author.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E080-01",
+    "topic_id": "E080",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Group A (80% of traffic) has recall $0.90$ and Group B (20% of traffic) has recall $0.65$. What is the overall weighted average recall?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E080-02",
+    "topic_id": "E080",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Your team plans to fine-tune a commercial SaaS model on a public dataset licensed under `CC-BY-NC-4.0`. What is the correct engineering decision?",
+    "choices": [
+      "A) Proceed because the dataset is publicly downloadable",
+      "B) Remove the dataset's README file",
+      "C) Block usage for commercial training because `-NC` prohibits commercial use, and source a permissively licensed or properly licensed dataset",
+      "D) Fine-tune only 1 epoch so it doesn't count"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-E080-03",
+    "topic_id": "E080",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Outline the core sections of a Model Card + Datasheet governance bundle for a clinical triage assistant, referencing NIST AI RMF principles.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "E080"
+    ]
+  }
+]

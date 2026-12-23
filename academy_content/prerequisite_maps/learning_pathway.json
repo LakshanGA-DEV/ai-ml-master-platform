@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "tiers": [
+    {
+      "tier": 0,
+      "name": "Foundations (Python, Math Basics, ML Concepts)",
+      "checkpoint": "CP-01: Vectorization, data sanity & leakage-free split"
+    },
+    {
+      "tier": 1,
+      "name": "Core Classical ML, Probability & Validation",
+      "checkpoint": "CP-02: Calibrated tabular ML under temporal & grouped CV"
+    },
+    {
+      "tier": 2,
+      "name": "Optimization & Deep Learning Foundations",
+      "checkpoint": "CP-03: From-scratch backprop, gradient check & training loop"
+    },
+    {
+      "tier": 3,
+      "name": "Sequences, Attention & Transformers",
+      "checkpoint": "CP-04: Scaled dot-product attention & causal Transformer block"
+    },
+    {
+      "tier": 4,
+      "name": "Retrieval, RAG & Agentic AI Workflows",
+      "checkpoint": "CP-05: Deterministic hybrid RAG & bounded tool-calling agent"
+    },
+    {
+      "tier": 5,
+      "name": "Production ML Systems, Drift & Accountability",
+      "checkpoint": "CP-06: Drift audit, serving SLOs & reproducibility package"
+    }
+  ],
+  "practice_decision_criteria": {
+    "remediation_rule": "Recommend targeted review + Foundation/Application questions if observed topic accuracy < 0.65 or any verified prerequisite accuracy < 0.65.",
+    "applied_lab_rule": "Unlock hands-on coding laboratory when Foundation & Application scores >= 0.75 across topic and verified prerequisites.",
+    "spaced_revision_rule": "Schedule revision checkpoint when elapsed days >= 14 since last passing assessment (>= 0.75) or upon failure of a downstream dependent topic.",
+    "epistemic_disclaimer": "Exercise and laboratory completion record observed practice evidence only; they do not establish permanent mastery without repeated independent transfer."
+  },
+  "verified_seed_edge_count": 60,
+  "proposed_edge_count": 380
+}

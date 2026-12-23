@@ -1,0 +1,3021 @@
+{
+  "pipeline_wall_seconds": 22.189,
+  "partitions": {
+    "dev_spring_rows": 3941,
+    "dev_train_rows": 2364,
+    "dev_cal_rows": 788,
+    "dev_select_rows": 789,
+    "dev_cal_boundary_ts": "2026-07-10 23:25:00",
+    "dev_select_boundary_ts": "2026-07-21 23:23:00",
+    "test_final_rows": 2814,
+    "non_blind_note": "Descriptive statistics for autumn_rollout were inspected during data auditing. Therefore, autumn_rollout is a strictly isolated prospective holdout (zero fitting, tuning, or calibration access) rather than a completely blind evaluation set."
+  },
+  "dev_spring_cv": {
+    "dummy": {
+      "temporal_cv": {
+        "roc_auc_mean": 0.5,
+        "roc_auc_std": 0.0,
+        "pr_auc_mean": 0.5037214745866839,
+        "brier_mean": 0.25005402046830877,
+        "log_loss_mean": 0.6932552811558427,
+        "ece_mean": 0.008743274426288453
+      },
+      "grouped_cv": {
+        "roc_auc_mean": 0.5,
+        "roc_auc_std": 0.0,
+        "pr_auc_mean": 0.5061029656990577,
+        "brier_mean": 0.2504441558607945,
+        "log_loss_mean": 0.6940357274637726,
+        "ece_mean": 0.0333330805191994
+      }
+    },
+    "heuristic_first_attempt": {
+      "temporal_cv": {
+        "roc_auc_mean": 0.661769852588664,
+        "roc_auc_std": 0.019867395045678856,
+        "pr_auc_mean": 0.6409843334098414,
+        "brier_mean": 0.2310360931489078,
+        "log_loss_mean": 0.6552552269385211,
+        "ece_mean": 0.05111383145757831
+      },
+      "grouped_cv": {
+        "roc_auc_mean": 0.6555174131862991,
+        "roc_auc_std": 0.00838574734939996,
+        "pr_auc_mean": 0.638661755445338,
+        "brier_mean": 0.23202598691305445,
+        "log_loss_mean": 0.6562578290302784,
+        "ece_mean": 0.05090908349554858
+      }
+    },
+    "logistic_regression": {
+      "selected_l2_reg": 120.0,
+      "temporal_cv": {
+        "roc_auc_mean": 0.7108825495422991,
+        "roc_auc_std": 0.017878982926079166,
+        "pr_auc_mean": 0.7041637146563913,
+        "brier_mean": 0.21760013071085593,
+        "log_loss_mean": 0.6245343510420066,
+        "ece_mean": 0.041326559108366634
+      },
+      "grouped_cv": {
+        "roc_auc_mean": 0.7063114914852708,
+        "roc_auc_std": 0.0202419769694093,
+        "pr_auc_mean": 0.704099026332843,
+        "brier_mean": 0.21739788275417088,
+        "log_loss_mean": 0.624183981911969,
+        "ece_mean": 0.028978549434652168
+      }
+    },
+    "gbdt": {
+      "selected_params": {
+        "n_estimators": 60,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "min_samples_leaf": 30,
+        "l2_reg": 12.0,
+        "seed": 42
+      },
+      "temporal_cv": {
+        "roc_auc_mean": 0.701198036340815,
+        "roc_auc_std": 0.010941523075911425,
+        "pr_auc_mean": 0.7017078015802295,
+        "brier_mean": 0.22090871763140293,
+        "log_loss_mean": 0.6322572782185873,
+        "ece_mean": 0.0361889444614053
+      },
+      "grouped_cv": {
+        "roc_auc_mean": 0.693682706003591,
+        "roc_auc_std": 0.019872612634448273,
+        "pr_auc_mean": 0.6923733066739797,
+        "brier_mean": 0.22140483942827055,
+        "log_loss_mean": 0.6332719117419204,
+        "ece_mean": 0.032239434988399804
+      }
+    }
+  },
+  "dev_select_metrics": {
+    "dummy": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.5114213197969544,
+      "roc_auc": 0.5,
+      "pr_auc": 0.5107731305449936,
+      "log_loss": 0.6929158826340541,
+      "brier_score": 0.24988435980756685,
+      "ece": 0.0006481892519607513,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 403.0,
+        "fp": 386.0,
+        "tn": 0.0,
+        "fn": 0.0,
+        "accuracy": 0.5107731305449936,
+        "precision": 0.5107731305449936,
+        "recall": 1.0,
+        "f1": 0.6761744966442953
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.25,
+        "tp": 403.0,
+        "fp": 386.0,
+        "tn": 0.0,
+        "fn": 0.0,
+        "accuracy": 0.5107731305449936,
+        "precision": 0.5107731305449936,
+        "recall": 1.0,
+        "f1": 0.6761744966442953
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 789.0,
+          "mean_pred": 0.5114213197969544,
+          "empirical_rate": 0.5107731305449936,
+          "signed_residual": -0.0006481892519607513
+        }
+      ]
+    },
+    "heuristic_first_attempt": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.49580319336608497,
+      "roc_auc": 0.6913177078645907,
+      "pr_auc": 0.659107968223875,
+      "log_loss": 0.6369023350961723,
+      "brier_score": 0.22260474521288007,
+      "ece": 0.022620163922138312,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 272.0,
+        "fp": 145.0,
+        "tn": 241.0,
+        "fn": 131.0,
+        "accuracy": 0.6501901140684411,
+        "precision": 0.6522781774580336,
+        "recall": 0.674937965260546,
+        "f1": 0.6634146341463415
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.33,
+        "tp": 355.0,
+        "fp": 253.0,
+        "tn": 133.0,
+        "fn": 48.0,
+        "accuracy": 0.6185044359949303,
+        "precision": 0.5838815789473685,
+        "recall": 0.8808933002481389,
+        "f1": 0.702274975272008
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 159.0,
+          "mean_pred": 0.2750566052528889,
+          "empirical_rate": 0.27044025157232704,
+          "signed_residual": -0.004616353680561847
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 77.0,
+          "mean_pred": 0.3473588100490018,
+          "empirical_rate": 0.36363636363636365,
+          "signed_residual": 0.016277553587361826
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 136.0,
+          "mean_pred": 0.44032985879000475,
+          "empirical_rate": 0.4411764705882353,
+          "signed_residual": 0.0008466117982305343
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 181.0,
+          "mean_pred": 0.534495728935671,
+          "empirical_rate": 0.585635359116022,
+          "signed_residual": 0.05113963018035106
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 88.0,
+          "mean_pred": 0.6454032841939399,
+          "empirical_rate": 0.6931818181818182,
+          "signed_residual": 0.04777853398787835
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 148.0,
+          "mean_pred": 0.7248919879391537,
+          "empirical_rate": 0.7094594594594594,
+          "signed_residual": -0.01543252847969423
+        }
+      ]
+    },
+    "logistic_regression_uncal": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.4995061357493626,
+      "roc_auc": 0.7305185204232505,
+      "pr_auc": 0.7333090733299029,
+      "log_loss": 0.6071225239124033,
+      "brier_score": 0.20999807046060706,
+      "ece": 0.03070924488329677,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 262.0,
+        "fp": 125.0,
+        "tn": 261.0,
+        "fn": 141.0,
+        "accuracy": 0.6628643852978454,
+        "precision": 0.6770025839793282,
+        "recall": 0.6501240694789082,
+        "f1": 0.6632911392405063
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.32,
+        "tp": 375.0,
+        "fp": 254.0,
+        "tn": 132.0,
+        "fn": 28.0,
+        "accuracy": 0.6425855513307985,
+        "precision": 0.5961844197138315,
+        "recall": 0.9305210918114144,
+        "f1": 0.7267441860465117
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 38.0,
+          "mean_pred": 0.15944745428640217,
+          "empirical_rate": 0.13157894736842105,
+          "signed_residual": -0.027868506917981123
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 96.0,
+          "mean_pred": 0.2563642124656333,
+          "empirical_rate": 0.1875,
+          "signed_residual": -0.06886421246563329
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 129.0,
+          "mean_pred": 0.3481929724965753,
+          "empirical_rate": 0.4108527131782946,
+          "signed_residual": 0.06265974068171926
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 139.0,
+          "mean_pred": 0.44876160699685613,
+          "empirical_rate": 0.4676258992805755,
+          "signed_residual": 0.018864292283719386
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 121.0,
+          "mean_pred": 0.5512976036173431,
+          "empirical_rate": 0.5537190082644629,
+          "signed_residual": 0.002421404647119707
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 129.0,
+          "mean_pred": 0.6510162769735612,
+          "empirical_rate": 0.6511627906976745,
+          "signed_residual": 0.0001465137241132286
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 100.0,
+          "mean_pred": 0.7458110359990339,
+          "empirical_rate": 0.79,
+          "signed_residual": 0.04418896400096617
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 35.0,
+          "mean_pred": 0.8307293242743208,
+          "empirical_rate": 0.8571428571428571,
+          "signed_residual": 0.026413532868536316
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 2.0,
+          "mean_pred": 0.9004384526245932,
+          "empirical_rate": 1.0,
+          "signed_residual": 0.09956154737540679
+        }
+      ]
+    },
+    "logistic_regression_platt": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.5011987155446364,
+      "roc_auc": 0.7305185204232505,
+      "pr_auc": 0.7333090733299029,
+      "log_loss": 0.6064304637305618,
+      "brier_score": 0.209882354897053,
+      "ece": 0.03599699077608136,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 263.0,
+        "fp": 125.0,
+        "tn": 261.0,
+        "fn": 140.0,
+        "accuracy": 0.6641318124207858,
+        "precision": 0.6778350515463918,
+        "recall": 0.652605459057072,
+        "f1": 0.6649810366624527
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.3,
+        "tp": 376.0,
+        "fp": 256.0,
+        "tn": 130.0,
+        "fn": 27.0,
+        "accuracy": 0.641318124207858,
+        "precision": 0.5949367088607594,
+        "recall": 0.9330024813895782,
+        "f1": 0.7265700483091787
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.0,
+          "bin_high": 0.1,
+          "count": 4.0,
+          "mean_pred": 0.08731488197427384,
+          "empirical_rate": 0.25,
+          "signed_residual": 0.16268511802572616
+        },
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 52.0,
+          "mean_pred": 0.15776958510255917,
+          "empirical_rate": 0.15384615384615385,
+          "signed_residual": -0.003923431256405319
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 101.0,
+          "mean_pred": 0.25515417584319666,
+          "empirical_rate": 0.1782178217821782,
+          "signed_residual": -0.07693635406101845
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 123.0,
+          "mean_pred": 0.34984026774077137,
+          "empirical_rate": 0.44715447154471544,
+          "signed_residual": 0.09731420380394407
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 121.0,
+          "mean_pred": 0.45122046069037147,
+          "empirical_rate": 0.4793388429752066,
+          "signed_residual": 0.028118382284835153
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 103.0,
+          "mean_pred": 0.550172608423295,
+          "empirical_rate": 0.5436893203883495,
+          "signed_residual": -0.006483288034945467
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 120.0,
+          "mean_pred": 0.6502584380513786,
+          "empirical_rate": 0.6583333333333333,
+          "signed_residual": 0.008074895281954708
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 104.0,
+          "mean_pred": 0.7445139260709102,
+          "empirical_rate": 0.75,
+          "signed_residual": 0.005486073929089841
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 56.0,
+          "mean_pred": 0.8353810230433539,
+          "empirical_rate": 0.8035714285714286,
+          "signed_residual": -0.03180959447192533
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 5.0,
+          "mean_pred": 0.9168662680215871,
+          "empirical_rate": 1.0,
+          "signed_residual": 0.0831337319784129
+        }
+      ]
+    },
+    "gbdt_uncal": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.4877895704654796,
+      "roc_auc": 0.7147269828616979,
+      "pr_auc": 0.7166977344189116,
+      "log_loss": 0.6248167686364499,
+      "brier_score": 0.21715792255828512,
+      "ece": 0.03862789385405406,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 257.0,
+        "fp": 120.0,
+        "tn": 266.0,
+        "fn": 146.0,
+        "accuracy": 0.6628643852978454,
+        "precision": 0.6816976127320955,
+        "recall": 0.6377171215880894,
+        "f1": 0.6589743589743591
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.32,
+        "tp": 366.0,
+        "fp": 270.0,
+        "tn": 116.0,
+        "fn": 37.0,
+        "accuracy": 0.6108998732572877,
+        "precision": 0.5754716981132075,
+        "recall": 0.9081885856079405,
+        "f1": 0.7045235803657363
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 117.0,
+          "mean_pred": 0.2665656199991623,
+          "empirical_rate": 0.23931623931623933,
+          "signed_residual": -0.027249380682922958
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 147.0,
+          "mean_pred": 0.3503037824432171,
+          "empirical_rate": 0.3741496598639456,
+          "signed_residual": 0.023845877420728523
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 148.0,
+          "mean_pred": 0.445834541446987,
+          "empirical_rate": 0.42567567567567566,
+          "signed_residual": -0.02015886577131132
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 139.0,
+          "mean_pred": 0.5531905610759887,
+          "empirical_rate": 0.5539568345323741,
+          "signed_residual": 0.0007662734563853579
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 168.0,
+          "mean_pred": 0.6464860862763603,
+          "empirical_rate": 0.7142857142857143,
+          "signed_residual": 0.06779962800935402
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 70.0,
+          "mean_pred": 0.7242353560009076,
+          "empirical_rate": 0.8571428571428571,
+          "signed_residual": 0.1329075011419495
+        }
+      ]
+    },
+    "gbdt_platt": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.499231043830035,
+      "roc_auc": 0.7147269828616979,
+      "pr_auc": 0.7166977344189116,
+      "log_loss": 0.621645191193032,
+      "brier_score": 0.21588187774751255,
+      "ece": 0.027123927170830207,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 263.0,
+        "fp": 124.0,
+        "tn": 262.0,
+        "fn": 140.0,
+        "accuracy": 0.6653992395437263,
+        "precision": 0.6795865633074936,
+        "recall": 0.652605459057072,
+        "f1": 0.6658227848101266
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.31,
+        "tp": 366.0,
+        "fp": 269.0,
+        "tn": 117.0,
+        "fn": 37.0,
+        "accuracy": 0.6121673003802282,
+        "precision": 0.5763779527559055,
+        "recall": 0.9081885856079405,
+        "f1": 0.7052023121387283
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 4.0,
+          "mean_pred": 0.19632129986014213,
+          "empirical_rate": 0.25,
+          "signed_residual": 0.05367870013985787
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 136.0,
+          "mean_pred": 0.2585084531605348,
+          "empirical_rate": 0.25735294117647056,
+          "signed_residual": -0.001155511984064217
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 124.0,
+          "mean_pred": 0.3524078503687994,
+          "empirical_rate": 0.3790322580645161,
+          "signed_residual": 0.026624407695716723
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 138.0,
+          "mean_pred": 0.44842770627537176,
+          "empirical_rate": 0.41304347826086957,
+          "signed_residual": -0.035384228014502195
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 109.0,
+          "mean_pred": 0.5540422264362206,
+          "empirical_rate": 0.5963302752293578,
+          "signed_residual": 0.04228804879313719
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 164.0,
+          "mean_pred": 0.6530906278293127,
+          "empirical_rate": 0.6463414634146342,
+          "signed_residual": -0.0067491644146785434
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 112.0,
+          "mean_pred": 0.743458049486218,
+          "empirical_rate": 0.8035714285714286,
+          "signed_residual": 0.06011337908521064
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 2.0,
+          "mean_pred": 0.8022473264400686,
+          "empirical_rate": 1.0,
+          "signed_residual": 0.19775267355993142
+        }
+      ]
+    },
+    "gbdt_isotonic": {
+      "n": 789,
+      "base_rate": 0.5107731305449936,
+      "mean_pred_prob": 0.49811036588827745,
+      "roc_auc": 0.713280577019504,
+      "pr_auc": 0.7018587659768852,
+      "log_loss": 0.6543153668639473,
+      "brier_score": 0.21576579431932014,
+      "ece": 0.02959568288649734,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 223.0,
+        "fp": 94.0,
+        "tn": 292.0,
+        "fn": 180.0,
+        "accuracy": 0.6527249683143219,
+        "precision": 0.7034700315457413,
+        "recall": 0.5533498759305211,
+        "f1": 0.6194444444444445
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.31,
+        "tp": 365.0,
+        "fp": 268.0,
+        "tn": 118.0,
+        "fn": 38.0,
+        "accuracy": 0.6121673003802282,
+        "precision": 0.5766192733017378,
+        "recall": 0.9057071960297767,
+        "f1": 0.7046332046332046
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 94.0,
+          "mean_pred": 0.2524602314403445,
+          "empirical_rate": 0.23404255319148937,
+          "signed_residual": -0.01841767824885515
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 197.0,
+          "mean_pred": 0.34565584775437425,
+          "empirical_rate": 0.3553299492385787,
+          "signed_residual": 0.009674101484204445
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 181.0,
+          "mean_pred": 0.4532259574866561,
+          "empirical_rate": 0.4861878453038674,
+          "signed_residual": 0.032961887817211266
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 116.0,
+          "mean_pred": 0.5542835357599523,
+          "empirical_rate": 0.5775862068965517,
+          "signed_residual": 0.02330267113659945
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 58.0,
+          "mean_pred": 0.670759516954333,
+          "empirical_rate": 0.7758620689655172,
+          "signed_residual": 0.10510255201118424
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 106.0,
+          "mean_pred": 0.7659318432665686,
+          "empirical_rate": 0.7452830188679245,
+          "signed_residual": -0.020648824398644128
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 37.0,
+          "mean_pred": 0.9394594351351352,
+          "empirical_rate": 0.8648648648648649,
+          "signed_residual": -0.07459457027027028
+        }
+      ]
+    }
+  },
+  "selected_champion_from_dev": "logistic_regression_platt",
+  "test_final_metrics": {
+    "dummy": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.5114213197969544,
+      "roc_auc": 0.5,
+      "pr_auc": 0.44207533759772566,
+      "log_loss": 0.6960549065268575,
+      "brier_score": 0.2514535987327582,
+      "ece": 0.06934598219922872,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 1244.0,
+        "fp": 1570.0,
+        "tn": 0.0,
+        "fn": 0.0,
+        "accuracy": 0.44207533759772566,
+        "precision": 0.44207533759772566,
+        "recall": 1.0,
+        "f1": 0.6131099063578117
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.25,
+        "tp": 1244.0,
+        "fp": 1570.0,
+        "tn": 0.0,
+        "fn": 0.0,
+        "accuracy": 0.44207533759772566,
+        "precision": 0.44207533759772566,
+        "recall": 1.0,
+        "f1": 0.6131099063578117
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 2814.0,
+          "mean_pred": 0.5114213197969544,
+          "empirical_rate": 0.44207533759772566,
+          "signed_residual": -0.06934598219922872
+        }
+      ]
+    },
+    "heuristic_first_attempt": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.49440638380094964,
+      "roc_auc": 0.6707075491019313,
+      "pr_auc": 0.5932067749774689,
+      "log_loss": 0.6482764516982373,
+      "brier_score": 0.22820660453789826,
+      "ece": 0.052331046203223965,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 908.0,
+        "fp": 746.0,
+        "tn": 824.0,
+        "fn": 336.0,
+        "accuracy": 0.6154939587775409,
+        "precision": 0.5489721886336155,
+        "recall": 0.729903536977492,
+        "f1": 0.6266390614216703
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.33,
+        "tp": 1145.0,
+        "fp": 1241.0,
+        "tn": 329.0,
+        "fn": 99.0,
+        "accuracy": 0.5238095238095238,
+        "precision": 0.4798826487845767,
+        "recall": 0.9204180064308681,
+        "f1": 0.6308539944903581
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 394.0,
+          "mean_pred": 0.2757368353328189,
+          "empirical_rate": 0.23096446700507614,
+          "signed_residual": -0.044772368327742756
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 296.0,
+          "mean_pred": 0.354085891058664,
+          "empirical_rate": 0.3141891891891892,
+          "signed_residual": -0.039896701869474804
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 470.0,
+          "mean_pred": 0.4435577633141856,
+          "empirical_rate": 0.32340425531914896,
+          "signed_residual": -0.12015350799503666
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 1043.0,
+          "mean_pred": 0.5167661971808338,
+          "empirical_rate": 0.48034515819750717,
+          "signed_residual": -0.03642103898332666
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 169.0,
+          "mean_pred": 0.6405152721591109,
+          "empirical_rate": 0.6272189349112426,
+          "signed_residual": -0.013296337247868273
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 442.0,
+          "mean_pred": 0.7287408455412,
+          "empirical_rate": 0.6809954751131222,
+          "signed_residual": -0.047745370428077805
+        }
+      ]
+    },
+    "logistic_regression_uncal": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.501197097989239,
+      "roc_auc": 0.7313182255719172,
+      "pr_auc": 0.6787339336115696,
+      "log_loss": 0.6106364481051905,
+      "brier_score": 0.2111801790105816,
+      "ece": 0.06116001619546227,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 841.0,
+        "fp": 537.0,
+        "tn": 1033.0,
+        "fn": 403.0,
+        "accuracy": 0.665955934612651,
+        "precision": 0.6103047895500726,
+        "recall": 0.6760450160771704,
+        "f1": 0.6414950419527078
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.32,
+        "tp": 1162.0,
+        "fp": 1184.0,
+        "tn": 386.0,
+        "fn": 82.0,
+        "accuracy": 0.5501066098081023,
+        "precision": 0.49531116794543906,
+        "recall": 0.9340836012861736,
+        "f1": 0.6473537604456824
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 91.0,
+          "mean_pred": 0.17385468293620795,
+          "empirical_rate": 0.0989010989010989,
+          "signed_residual": -0.07495358403510906
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 303.0,
+          "mean_pred": 0.25316378950559737,
+          "empirical_rate": 0.1782178217821782,
+          "signed_residual": -0.07494596772341916
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 492.0,
+          "mean_pred": 0.35193816577138504,
+          "empirical_rate": 0.24796747967479674,
+          "signed_residual": -0.1039706860965883
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 550.0,
+          "mean_pred": 0.45028233341601825,
+          "empirical_rate": 0.39636363636363636,
+          "signed_residual": -0.05391869705238189
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 517.0,
+          "mean_pred": 0.5478480509456525,
+          "empirical_rate": 0.4816247582205029,
+          "signed_residual": -0.0662232927251496
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 417.0,
+          "mean_pred": 0.6498865326418266,
+          "empirical_rate": 0.6235011990407674,
+          "signed_residual": -0.026385333601059213
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 317.0,
+          "mean_pred": 0.7465554192479756,
+          "empirical_rate": 0.7034700315457413,
+          "signed_residual": -0.04308538770223436
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 125.0,
+          "mean_pred": 0.8344940726874474,
+          "empirical_rate": 0.856,
+          "signed_residual": 0.02150592731255263
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 2.0,
+          "mean_pred": 0.910207498956497,
+          "empirical_rate": 1.0,
+          "signed_residual": 0.089792501043503
+        }
+      ]
+    },
+    "logistic_regression_platt": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.5028718438640181,
+      "roc_auc": 0.7313182255719172,
+      "pr_auc": 0.6787339336115696,
+      "log_loss": 0.6097807786251341,
+      "brier_score": 0.21089989915236745,
+      "ece": 0.06159687158641698,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 848.0,
+        "fp": 546.0,
+        "tn": 1024.0,
+        "fn": 396.0,
+        "accuracy": 0.6652452025586354,
+        "precision": 0.6083213773314203,
+        "recall": 0.6816720257234726,
+        "f1": 0.6429112964366944
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.3,
+        "tp": 1163.0,
+        "fp": 1192.0,
+        "tn": 378.0,
+        "fn": 81.0,
+        "accuracy": 0.5476190476190477,
+        "precision": 0.4938428874734607,
+        "recall": 0.934887459807074,
+        "f1": 0.6462906362878577
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 150.0,
+          "mean_pred": 0.16508949374617013,
+          "empirical_rate": 0.12666666666666668,
+          "signed_residual": -0.03842282707950345
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 309.0,
+          "mean_pred": 0.2511621299799739,
+          "empirical_rate": 0.20064724919093851,
+          "signed_residual": -0.05051488078903538
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 479.0,
+          "mean_pred": 0.350215037605291,
+          "empirical_rate": 0.2588726513569937,
+          "signed_residual": -0.09134238624829727
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 482.0,
+          "mean_pred": 0.45009725538381207,
+          "empirical_rate": 0.3962655601659751,
+          "signed_residual": -0.05383169521783698
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 478.0,
+          "mean_pred": 0.5479275418489384,
+          "empirical_rate": 0.4686192468619247,
+          "signed_residual": -0.07930829498701375
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 378.0,
+          "mean_pred": 0.6485863734627275,
+          "empirical_rate": 0.5925925925925926,
+          "signed_residual": -0.05599378087013496
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 337.0,
+          "mean_pred": 0.7457462341937808,
+          "empirical_rate": 0.6884272997032641,
+          "signed_residual": -0.057318934490516726
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 188.0,
+          "mean_pred": 0.8390616234525807,
+          "empirical_rate": 0.824468085106383,
+          "signed_residual": -0.014593538346197699
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 13.0,
+          "mean_pred": 0.9133758457372897,
+          "empirical_rate": 1.0,
+          "signed_residual": 0.0866241542627103
+        }
+      ]
+    },
+    "gbdt_uncal": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.4905905038861768,
+      "roc_auc": 0.7210639093124706,
+      "pr_auc": 0.6601179886597507,
+      "log_loss": 0.6180469756657615,
+      "brier_score": 0.21420347530473424,
+      "ece": 0.05474939128031392,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 845.0,
+        "fp": 554.0,
+        "tn": 1016.0,
+        "fn": 399.0,
+        "accuracy": 0.6613361762615494,
+        "precision": 0.6040028591851322,
+        "recall": 0.6792604501607717,
+        "f1": 0.6394248959515703
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.32,
+        "tp": 1139.0,
+        "fp": 1093.0,
+        "tn": 477.0,
+        "fn": 105.0,
+        "accuracy": 0.574271499644634,
+        "precision": 0.5103046594982079,
+        "recall": 0.9155948553054662,
+        "f1": 0.6553509781357884
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 459.0,
+          "mean_pred": 0.2613985914359274,
+          "empirical_rate": 0.18518518518518517,
+          "signed_residual": -0.07621340625074224
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 505.0,
+          "mean_pred": 0.3472557269294449,
+          "empirical_rate": 0.2613861386138614,
+          "signed_residual": -0.0858695883155835
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 451.0,
+          "mean_pred": 0.45101438464985144,
+          "empirical_rate": 0.4035476718403548,
+          "signed_residual": -0.04746671280949666
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 506.0,
+          "mean_pred": 0.5471251709764015,
+          "empirical_rate": 0.5098814229249012,
+          "signed_residual": -0.037243748051500214
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 600.0,
+          "mean_pred": 0.6494905215660833,
+          "empirical_rate": 0.605,
+          "signed_residual": -0.04449052156608335
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 293.0,
+          "mean_pred": 0.7345680731619424,
+          "empirical_rate": 0.764505119453925,
+          "signed_residual": 0.029937046291982572
+        }
+      ]
+    },
+    "gbdt_platt": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.5022392819723067,
+      "roc_auc": 0.7210639093124706,
+      "pr_auc": 0.6601179886597507,
+      "log_loss": 0.6188920632011995,
+      "brier_score": 0.21476406912894574,
+      "ece": 0.06043739212760097,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 874.0,
+        "fp": 583.0,
+        "tn": 987.0,
+        "fn": 370.0,
+        "accuracy": 0.6613361762615494,
+        "precision": 0.5998627316403569,
+        "recall": 0.702572347266881,
+        "f1": 0.6471677156608663
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.31,
+        "tp": 1137.0,
+        "fp": 1091.0,
+        "tn": 479.0,
+        "fn": 107.0,
+        "accuracy": 0.574271499644634,
+        "precision": 0.5103231597845601,
+        "recall": 0.9139871382636656,
+        "f1": 0.6549539170506912
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 45.0,
+          "mean_pred": 0.19438678467977585,
+          "empirical_rate": 0.08888888888888889,
+          "signed_residual": -0.10549789579088696
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 488.0,
+          "mean_pred": 0.2560216721071544,
+          "empirical_rate": 0.19467213114754098,
+          "signed_residual": -0.0613495409596134
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 432.0,
+          "mean_pred": 0.3477360687409295,
+          "empirical_rate": 0.27314814814814814,
+          "signed_residual": -0.07458792059278135
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 392.0,
+          "mean_pred": 0.45110246733798537,
+          "empirical_rate": 0.3903061224489796,
+          "signed_residual": -0.06079634488900576
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 452.0,
+          "mean_pred": 0.5490175251565554,
+          "empirical_rate": 0.5066371681415929,
+          "signed_residual": -0.042380357014962566
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 515.0,
+          "mean_pred": 0.6539304473598647,
+          "empirical_rate": 0.5572815533980583,
+          "signed_residual": -0.09664889396180643
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 446.0,
+          "mean_pred": 0.7444301536009499,
+          "empirical_rate": 0.7219730941704036,
+          "signed_residual": -0.022457059430546322
+        },
+        {
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 44.0,
+          "mean_pred": 0.8094377048068402,
+          "empirical_rate": 0.8181818181818182,
+          "signed_residual": 0.008744113374978046
+        }
+      ]
+    },
+    "gbdt_isotonic": {
+      "n": 2814,
+      "base_rate": 0.44207533759772566,
+      "mean_pred_prob": 0.5075429418507157,
+      "roc_auc": 0.7194185594036087,
+      "pr_auc": 0.6419806731390654,
+      "log_loss": 0.6916403991879373,
+      "brier_score": 0.21694754158730017,
+      "ece": 0.06546760425299007,
+      "at_050": {
+        "threshold": 0.5,
+        "tp": 723.0,
+        "fp": 422.0,
+        "tn": 1148.0,
+        "fn": 521.0,
+        "accuracy": 0.6648898365316276,
+        "precision": 0.6314410480349345,
+        "recall": 0.5811897106109325,
+        "f1": 0.6052741732942655
+      },
+      "at_tuned_threshold": {
+        "threshold": 0.31,
+        "tp": 1137.0,
+        "fp": 1084.0,
+        "tn": 486.0,
+        "fn": 107.0,
+        "accuracy": 0.5767590618336887,
+        "precision": 0.5119315623592976,
+        "recall": 0.9139871382636656,
+        "f1": 0.6562770562770562
+      },
+      "reliability_bins": [
+        {
+          "bin_low": 0.0,
+          "bin_high": 0.1,
+          "count": 3.0,
+          "mean_pred": 1e-07,
+          "empirical_rate": 0.0,
+          "signed_residual": -1e-07
+        },
+        {
+          "bin_low": 0.2,
+          "bin_high": 0.30000000000000004,
+          "count": 397.0,
+          "mean_pred": 0.25228326808466583,
+          "empirical_rate": 0.17884130982367757,
+          "signed_residual": -0.07344195826098826
+        },
+        {
+          "bin_low": 0.30000000000000004,
+          "bin_high": 0.4,
+          "count": 633.0,
+          "mean_pred": 0.34317198191924403,
+          "empirical_rate": 0.2717219589257504,
+          "signed_residual": -0.07145002299349362
+        },
+        {
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 636.0,
+          "mean_pred": 0.46001223751139203,
+          "empirical_rate": 0.4371069182389937,
+          "signed_residual": -0.022905319272398306
+        },
+        {
+          "bin_low": 0.5,
+          "bin_high": 0.6000000000000001,
+          "count": 355.0,
+          "mean_pred": 0.5525417150817006,
+          "empirical_rate": 0.5380281690140845,
+          "signed_residual": -0.014513546067616123
+        },
+        {
+          "bin_low": 0.6000000000000001,
+          "bin_high": 0.7000000000000001,
+          "count": 201.0,
+          "mean_pred": 0.6680572950969452,
+          "empirical_rate": 0.5621890547263682,
+          "signed_residual": -0.10586824037057707
+        },
+        {
+          "bin_low": 0.7000000000000001,
+          "bin_high": 0.8,
+          "count": 396.0,
+          "mean_pred": 0.7671765554487,
+          "empirical_rate": 0.6691919191919192,
+          "signed_residual": -0.09798463625678078
+        },
+        {
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 193.0,
+          "mean_pred": 0.9535750875647669,
+          "empirical_rate": 0.7979274611398963,
+          "signed_residual": -0.15564762642487062
+        }
+      ]
+    }
+  },
+  "dev_select_slices": {
+    "month": [
+      {
+        "slice_value": "2026-07",
+        "n": 519,
+        "base_rate": 0.5144508670520231,
+        "mean_pred": 0.4878117030386259,
+        "mean_residual": 0.02663916401339721,
+        "roc_auc": 0.7305748766422924,
+        "brier_score": 0.21089883215068492,
+        "ece": 0.035531783905231935,
+        "f1": 0.7340267459138188
+      },
+      {
+        "slice_value": "2026-08",
+        "n": 270,
+        "base_rate": 0.5037037037037037,
+        "mean_pred": 0.5269315284728564,
+        "mean_residual": -0.023227824769152694,
+        "roc_auc": 0.7396290605794557,
+        "brier_score": 0.20792845973173832,
+        "ece": 0.032321722013986524,
+        "f1": 0.7127071823204421
+      }
+    ],
+    "topic_difficulty_1_to_5": [
+      {
+        "slice_value": "1",
+        "n": 208,
+        "base_rate": 0.6538461538461539,
+        "mean_pred": 0.6342560401110285,
+        "mean_residual": 0.01959011373512533,
+        "roc_auc": 0.6189746732026143,
+        "brier_score": 0.22215814764511282,
+        "ece": 0.06711218740229627,
+        "f1": 0.8011869436201781
+      },
+      {
+        "slice_value": "2",
+        "n": 261,
+        "base_rate": 0.5632183908045977,
+        "mean_pred": 0.5430670080666131,
+        "mean_residual": 0.020151382737984596,
+        "roc_auc": 0.7365437403031388,
+        "brier_score": 0.2048923779556088,
+        "ece": 0.05175714327798704,
+        "f1": 0.7546174142480212
+      },
+      {
+        "slice_value": "3",
+        "n": 95,
+        "base_rate": 0.5052631578947369,
+        "mean_pred": 0.48029160292098366,
+        "mean_residual": 0.024971554973753227,
+        "roc_auc": 0.6737588652482269,
+        "brier_score": 0.2250926684113421,
+        "ece": 0.054000350043767215,
+        "f1": 0.7076923076923077
+      },
+      {
+        "slice_value": "4",
+        "n": 56,
+        "base_rate": 0.30357142857142855,
+        "mean_pred": 0.3604081642632764,
+        "mean_residual": -0.05683673569184778,
+        "roc_auc": 0.7285067873303167,
+        "brier_score": 0.19218896546938025,
+        "ece": 0.08434121745911416,
+        "f1": 0.5957446808510638
+      },
+      {
+        "slice_value": "5",
+        "n": 169,
+        "base_rate": 0.3254437869822485,
+        "mean_pred": 0.33118036473373497,
+        "mean_residual": -0.005736577751486392,
+        "roc_auc": 0.6711323763955342,
+        "brier_score": 0.1997928230284891,
+        "ece": 0.018812756922409933,
+        "f1": 0.5352112676056338
+      }
+    ],
+    "device": [
+      {
+        "slice_value": "laptop",
+        "n": 258,
+        "base_rate": 0.49224806201550386,
+        "mean_pred": 0.506664978032219,
+        "mean_residual": -0.014416916016715131,
+        "roc_auc": 0.7054757468293562,
+        "brier_score": 0.2193808000313672,
+        "ece": 0.023072870829985714,
+        "f1": 0.7159763313609468
+      },
+      {
+        "slice_value": "phone",
+        "n": 269,
+        "base_rate": 0.49070631970260226,
+        "mean_pred": 0.5036450995374394,
+        "mean_residual": -0.012938779834837233,
+        "roc_auc": 0.707918602079186,
+        "brier_score": 0.21662603884588688,
+        "ece": 0.05923237329321051,
+        "f1": 0.6914285714285714
+      },
+      {
+        "slice_value": "tablet",
+        "n": 262,
+        "base_rate": 0.549618320610687,
+        "mean_pred": 0.4933041620489861,
+        "mean_residual": 0.056314158561700946,
+        "roc_auc": 0.780367231638418,
+        "brier_score": 0.1936050654814447,
+        "ece": 0.07144363408160975,
+        "f1": 0.7723342939481267
+      }
+    ],
+    "is_first_topic_attempt": [
+      {
+        "slice_value": "0.0",
+        "n": 597,
+        "base_rate": 0.5577889447236181,
+        "mean_pred": 0.5354673742322067,
+        "mean_residual": 0.02232157049141141,
+        "roc_auc": 0.733949858949859,
+        "brier_score": 0.20650371771180842,
+        "ece": 0.030919175143682868,
+        "f1": 0.7670250896057348
+      },
+      {
+        "slice_value": "1.0",
+        "n": 192,
+        "base_rate": 0.3645833333333333,
+        "mean_pred": 0.3946446049379723,
+        "mean_residual": -0.03006127160463898,
+        "roc_auc": 0.6414519906323185,
+        "brier_score": 0.22038780489492285,
+        "ece": 0.047222088322733835,
+        "f1": 0.5555555555555556
+      }
+    ],
+    "is_first_learner_event": [
+      {
+        "slice_value": "0.0",
+        "n": 789,
+        "base_rate": 0.5107731305449936,
+        "mean_pred": 0.5011987155446364,
+        "mean_residual": 0.009574415000357318,
+        "roc_auc": 0.7305185204232505,
+        "brier_score": 0.209882354897053,
+        "ece": 0.013036185926937168,
+        "f1": 0.7265700483091787
+      }
+    ]
+  },
+  "test_final_slices": {
+    "month": [
+      {
+        "slice_value": "2026-08",
+        "n": 7,
+        "base_rate": 0.7142857142857143,
+        "mean_pred": 0.5561853167824388,
+        "mean_residual": 0.1581003975032755,
+        "roc_auc": 0.9,
+        "brier_score": 0.1967749638819403,
+        "ece": 0.15810039750327548,
+        "f1": 0.8333333333333333
+      },
+      {
+        "slice_value": "2026-09",
+        "n": 1287,
+        "base_rate": 0.4887334887334887,
+        "mean_pred": 0.5530439805399444,
+        "mean_residual": -0.06431049180645573,
+        "roc_auc": 0.7073199607617631,
+        "brier_score": 0.22153798090257015,
+        "ece": 0.06450916918954343,
+        "f1": 0.6717557251908396
+      },
+      {
+        "slice_value": "2026-10",
+        "n": 1381,
+        "base_rate": 0.4011585807385952,
+        "mean_pred": 0.46408954247886386,
+        "mean_residual": -0.0629309617402687,
+        "roc_auc": 0.7424731206265087,
+        "brier_score": 0.20185782105590502,
+        "ece": 0.06531907003889516,
+        "f1": 0.6220275344180225
+      },
+      {
+        "slice_value": "2026-11",
+        "n": 139,
+        "base_rate": 0.4028776978417266,
+        "mean_pred": 0.4209554697672676,
+        "mean_residual": -0.01807777192554099,
+        "roc_auc": 0.7200946643717728,
+        "brier_score": 0.20294862710629985,
+        "ece": 0.03178796628803324,
+        "f1": 0.5806451612903226
+      }
+    ],
+    "topic_difficulty_1_to_5": [
+      {
+        "slice_value": "1",
+        "n": 953,
+        "base_rate": 0.534102833158447,
+        "mean_pred": 0.5989836877285776,
+        "mean_residual": -0.06488085457013046,
+        "roc_auc": 0.704503619533089,
+        "brier_score": 0.22171325622160595,
+        "ece": 0.06488085457013049,
+        "f1": 0.7009735744089012
+      },
+      {
+        "slice_value": "2",
+        "n": 1008,
+        "base_rate": 0.45337301587301587,
+        "mean_pred": 0.5223067109280053,
+        "mean_residual": -0.06893369505498931,
+        "roc_auc": 0.7015253745924458,
+        "brier_score": 0.2222451929592731,
+        "ece": 0.07216087575587445,
+        "f1": 0.6316546762589929
+      },
+      {
+        "slice_value": "3",
+        "n": 366,
+        "base_rate": 0.4016393442622951,
+        "mean_pred": 0.4404638673858698,
+        "mean_residual": -0.038824523123574727,
+        "roc_auc": 0.7425527288540987,
+        "brier_score": 0.19978099766594298,
+        "ece": 0.049970834846038654,
+        "f1": 0.6226415094339623
+      },
+      {
+        "slice_value": "4",
+        "n": 136,
+        "base_rate": 0.33088235294117646,
+        "mean_pred": 0.3618684048051483,
+        "mean_residual": -0.030986051863971825,
+        "roc_auc": 0.7074481074481075,
+        "brier_score": 0.19321289112452006,
+        "ece": 0.0579133881229844,
+        "f1": 0.5517241379310346
+      },
+      {
+        "slice_value": "5",
+        "n": 351,
+        "base_rate": 0.245014245014245,
+        "mean_pred": 0.3058144475665379,
+        "mean_residual": -0.06080020255229288,
+        "roc_auc": 0.7137779727950856,
+        "brier_score": 0.1674063538289296,
+        "ece": 0.06080020255229288,
+        "f1": 0.48484848484848475
+      }
+    ],
+    "device": [
+      {
+        "slice_value": "laptop",
+        "n": 922,
+        "base_rate": 0.4685466377440347,
+        "mean_pred": 0.49255179503738444,
+        "mean_residual": -0.024005157293349715,
+        "roc_auc": 0.7402588813303099,
+        "brier_score": 0.20615936407561672,
+        "ece": 0.027716198473062226,
+        "f1": 0.6733668341708542
+      },
+      {
+        "slice_value": "phone",
+        "n": 979,
+        "base_rate": 0.4290091930541369,
+        "mean_pred": 0.5195157215645753,
+        "mean_residual": -0.09050652851043843,
+        "roc_auc": 0.729959962518102,
+        "brier_score": 0.21441825356604863,
+        "ece": 0.0905065285104384,
+        "f1": 0.6286619160728424
+      },
+      {
+        "slice_value": "tablet",
+        "n": 913,
+        "base_rate": 0.4293537787513691,
+        "mean_pred": 0.49544657414803855,
+        "mean_residual": -0.06609279539666946,
+        "roc_auc": 0.7286860041521407,
+        "brier_score": 0.21191447129888463,
+        "ece": 0.06609279539666944,
+        "f1": 0.637478108581436
+      }
+    ],
+    "is_first_topic_attempt": [
+      {
+        "slice_value": "0.0",
+        "n": 1518,
+        "base_rate": 0.461133069828722,
+        "mean_pred": 0.5319202680674945,
+        "mean_residual": -0.07078719823877248,
+        "roc_auc": 0.7578099895214809,
+        "brier_score": 0.2046161538868275,
+        "ece": 0.0707871982387725,
+        "f1": 0.6620069895157265
+      },
+      {
+        "slice_value": "1.0",
+        "n": 1296,
+        "base_rate": 0.41975308641975306,
+        "mean_pred": 0.4688475321812424,
+        "mean_residual": -0.04909444576148939,
+        "roc_auc": 0.6954420564768461,
+        "brier_score": 0.2182600267087637,
+        "ece": 0.04909444576148942,
+        "f1": 0.6265664160401002
+      }
+    ],
+    "is_first_learner_event": [
+      {
+        "slice_value": "0.0",
+        "n": 2784,
+        "base_rate": 0.4396551724137931,
+        "mean_pred": 0.5027436538092844,
+        "mean_residual": -0.06308848139549131,
+        "roc_auc": 0.7329463088654266,
+        "brier_score": 0.2104283792874127,
+        "ece": 0.06308848139549131,
+        "f1": 0.6441251056635672
+      },
+      {
+        "slice_value": "1.0",
+        "n": 30,
+        "base_rate": 0.6666666666666666,
+        "mean_pred": 0.5147678809433027,
+        "mean_residual": 0.1518987857233639,
+        "roc_auc": 0.44,
+        "brier_score": 0.2546569426201659,
+        "ece": 0.15189878572336385,
+        "f1": 0.8
+      }
+    ]
+  },
+  "covariate_shift_audit": {
+    "domain_classifier_oof_roc_auc": 0.7042877647864639,
+    "domain_classifier_fold_aucs": [
+      0.8024641887160556,
+      0.7067836887930345,
+      0.7099119292260087,
+      0.6181969711188271,
+      0.7062087817306033
+    ],
+    "feature_shifts": [
+      {
+        "feature": "attempt_number_on_topic_before_session",
+        "dev_mean": 1.9525501141842172,
+        "test_mean": 1.9246624022743426,
+        "std_mean_diff": -0.024221009190856485,
+        "psi": 0.0020332663624849407
+      },
+      {
+        "feature": "prior_accuracy_on_topic",
+        "dev_mean": 0.4988965183752418,
+        "test_mean": 0.45591638795986617,
+        "std_mean_diff": -0.09555520704921053,
+        "psi": 0.01579280237108438
+      },
+      {
+        "feature": "prior_accuracy_all_topics",
+        "dev_mean": 0.5187002631578947,
+        "test_mean": 0.5024675036927623,
+        "std_mean_diff": -0.08255482987715941,
+        "psi": 0.23401221961860222
+      },
+      {
+        "feature": "days_since_last_topic_practice",
+        "dev_mean": 12.018921615201899,
+        "test_mean": 12.215566534914363,
+        "std_mean_diff": 0.0180447559304377,
+        "psi": 0.014042266574891769
+      },
+      {
+        "feature": "confidence_before_session_1_to_5",
+        "dev_mean": 3.0428424569519406,
+        "test_mean": 3.2223463687150837,
+        "std_mean_diff": 0.16766729799037366,
+        "psi": 0.03636563265740193
+      },
+      {
+        "feature": "topic_difficulty_1_to_5",
+        "dev_mean": 2.217711240801827,
+        "test_mean": 2.2622601279317696,
+        "std_mean_diff": 0.03429302249231172,
+        "psi": 0.002648145458095724
+      },
+      {
+        "feature": "prereq_avg_prior_accuracy",
+        "dev_mean": 0.49328311362209665,
+        "test_mean": 0.4506367435077682,
+        "std_mean_diff": -0.09895121438244164,
+        "psi": 0.014299359800443587
+      },
+      {
+        "feature": "learner_sessions_log",
+        "dev_mean": 3.583716503508775,
+        "test_mean": 3.580180873351196,
+        "std_mean_diff": -0.0038142633920093313,
+        "psi": 0.002300510578881511
+      },
+      {
+        "feature": "learner_ability",
+        "dev_mean": -0.017231006178086004,
+        "test_mean": -0.03559833311518921,
+        "std_mean_diff": -0.12029121649509428,
+        "psi": 0.2180002376136349
+      },
+      {
+        "feature": "learner_recent_ability",
+        "dev_mean": -0.0028099819147831837,
+        "test_mean": -0.0378426899028643,
+        "std_mean_diff": -0.2319618472480897,
+        "psi": 0.09635133602683417
+      },
+      {
+        "feature": "learner_past_quiz",
+        "dev_mean": 0.02516617034929394,
+        "test_mean": 0.01369003292968742,
+        "std_mean_diff": -0.19290340428484928,
+        "psi": 0.16914193378987671
+      },
+      {
+        "feature": "topic_past_quiz",
+        "dev_mean": 0.00568394518095736,
+        "test_mean": 0.0010123197786577316,
+        "std_mean_diff": -0.0811034448324947,
+        "psi": 0.009930935613652431
+      },
+      {
+        "feature": "learner_past_minutes",
+        "dev_mean": -0.13339484492541587,
+        "test_mean": -0.1944984803779557,
+        "std_mean_diff": -0.3913276342800354,
+        "psi": 0.30428785356646576
+      }
+    ],
+    "interpretation": "Domain classifier AUC near 0.50 indicates weak cross-cohort marginal P(X) separation; higher AUC indicates multivariate covariate shift in pre-session inputs."
+  },
+  "conditional_shift_audit": {
+    "overall_signed_residual": {
+      "mean": -0.06079650626629242,
+      "ci_low_95": -0.07866760079647346,
+      "ci_high_95": -0.04425180943127491,
+      "zero_outside_95_ci": true
+    },
+    "predicted_prob_quintiles": [
+      {
+        "quintile": 1,
+        "n": 563,
+        "mean_pred": 0.2393330583086766,
+        "empirical_rate": 0.17939609236234458,
+        "mean_residual": -0.05993696594633201,
+        "ci_low_95": -0.09161484515372278,
+        "ci_high_95": -0.029907982913899924
+      },
+      {
+        "quintile": 2,
+        "n": 563,
+        "mean_pred": 0.3809334531617316,
+        "empirical_rate": 0.32326820603907636,
+        "mean_residual": -0.0576652471226552,
+        "ci_low_95": -0.09527294379964898,
+        "ci_high_95": -0.020227475899917195
+      },
+      {
+        "quintile": 3,
+        "n": 562,
+        "mean_pred": 0.49598292852518316,
+        "empirical_rate": 0.3932384341637011,
+        "mean_residual": -0.10274449436148214,
+        "ci_low_95": -0.14581676707371813,
+        "ci_high_95": -0.05863948547833238
+      },
+      {
+        "quintile": 4,
+        "n": 563,
+        "mean_pred": 0.6195317754339791,
+        "empirical_rate": 0.5772646536412078,
+        "mean_residual": -0.04226712179277123,
+        "ci_low_95": -0.0831123137421536,
+        "ci_high_95": -0.00341773966953906
+      },
+      {
+        "quintile": 5,
+        "n": 563,
+        "mean_pred": 0.7785657678064368,
+        "empirical_rate": 0.7371225577264654,
+        "mean_residual": -0.04144321007997147,
+        "ci_low_95": -0.07693112233610423,
+        "ci_high_95": -0.0041037305282096955
+      }
+    ],
+    "multivariate_strata": [
+      {
+        "stratum": "easy_1_2_first=0",
+        "n": 1120,
+        "mean_pred": 0.5744264285533903,
+        "empirical_rate": 0.5026785714285714,
+        "mean_residual": -0.07174785712481897,
+        "ci_low_95": -0.09939191957939733,
+        "ci_high_95": -0.042910100134854065
+      },
+      {
+        "stratum": "easy_1_2_first=1",
+        "n": 841,
+        "mean_pred": 0.5397848026646448,
+        "empirical_rate": 0.47919143876337694,
+        "mean_residual": -0.060593363901267905,
+        "ci_low_95": -0.09422513038004834,
+        "ci_high_95": -0.025905914818220282
+      },
+      {
+        "stratum": "hard_3_5_first=0",
+        "n": 398,
+        "mean_pred": 0.41230494207703366,
+        "empirical_rate": 0.3442211055276382,
+        "mean_residual": -0.06808383654939545,
+        "ci_low_95": -0.10717381159438541,
+        "ci_high_95": -0.026973665194744884
+      },
+      {
+        "stratum": "hard_3_5_first=1",
+        "n": 455,
+        "mean_pred": 0.33773051135367904,
+        "empirical_rate": 0.3098901098901099,
+        "mean_residual": -0.02784040146356908,
+        "ci_low_95": -0.06739939166268319,
+        "ci_high_95": 0.011618256932127279
+      }
+    ],
+    "epistemic_caveat": "A negative signed residual E[y - p_hat(x)] < 0 on TEST_FINAL is consistent with conditional shift (concept drift), but because autumn_rollout consists of 30 disjoint learners, observational logs alone cannot separate true P(Y|X) environment drift from unobserved cohort-level learner propensity differences."
+  },
+  "leaky_vs_clean_demo": {
+    "description": "Deliberately leaky pipeline: retains 74 duplicate rows, uses random 80/20 split, global scaling, and includes post_session_quiz_score, next_attempt_passed_future, and minutes_spent_in_session.",
+    "duplicate_event_ids_in_both_train_and_test": 22,
+    "metrics": {
+      "roc_auc": 0.9878298802309081,
+      "pr_auc": 0.9874627402405263,
+      "brier_score": 0.04069614262140073,
+      "accuracy_050": 0.945095168374817,
+      "f1_050": 0.9426166794185157
+    }
+  },
+  "scenarios": [
+    {
+      "learner_id": "NEW_LEARNER_001",
+      "as_of_timestamp": "2026-08-15 15:24:00",
+      "is_cold_start_learner": true,
+      "prior_events_count": 0,
+      "budget_minutes": 60,
+      "scheduled_minutes": 60,
+      "budget_warning": null,
+      "recommended_plan": [
+        {
+          "topic_id": "E003",
+          "topic_name": "Functions, arguments and return values",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 7,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5149422428316324,
+          "heuristic_zpd_score": 0.9873835041107014,
+          "heuristic_unlock_centrality": 1.0,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.8936917520553507,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.51 | [Heuristics] ZPD=0.99, unlock=1.00, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M009",
+          "topic_name": "Features, labels and samples",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 16,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5432758294935819,
+          "heuristic_zpd_score": 0.9995330174484145,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.8043119632696617,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.54 | [Heuristics] ZPD=1.00, unlock=0.68, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "A001",
+          "topic_name": "What an AI agent is",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 0,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5335504724594996,
+          "heuristic_zpd_score": 0.9972085834720278,
+          "heuristic_unlock_centrality": 0.2727272727272727,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.6804224735541957,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.53 | [Heuristics] ZPD=1.00, unlock=0.27, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        }
+      ],
+      "top_ready_candidates": [
+        {
+          "topic_id": "E003",
+          "topic_name": "Functions, arguments and return values",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 7,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5149422428316324,
+          "heuristic_zpd_score": 0.9873835041107014,
+          "heuristic_unlock_centrality": 1.0,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.8936917520553507,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.51 | [Heuristics] ZPD=0.99, unlock=1.00, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M009",
+          "topic_name": "Features, labels and samples",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 16,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5432758294935819,
+          "heuristic_zpd_score": 0.9995330174484145,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.8043119632696617,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.54 | [Heuristics] ZPD=1.00, unlock=0.68, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "A001",
+          "topic_name": "What an AI agent is",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 0,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5335504724594996,
+          "heuristic_zpd_score": 0.9972085834720278,
+          "heuristic_unlock_centrality": 0.2727272727272727,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.6804224735541957,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.53 | [Heuristics] ZPD=1.00, unlock=0.27, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "E010",
+          "topic_name": "Type hints and static checking basics",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 10,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5220871104555224,
+          "heuristic_zpd_score": 0.9919834478553697,
+          "heuristic_unlock_centrality": 0.13636363636363635,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.6369008148367757,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.52 | [Heuristics] ZPD=0.99, unlock=0.14, recency=0.50, mode=new_topic, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X017",
+          "topic_name": "Matrices, shapes and notation",
+          "track": "Mathematics",
+          "base_difficulty": 2,
+          "topological_rank": 36,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.40717709752093734,
+          "heuristic_zpd_score": 0.8099950995048775,
+          "heuristic_unlock_centrality": 0.4090909090909091,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.6277248224797114,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.41 | [Heuristics] ZPD=0.81, unlock=0.41, recency=0.50, mode=new_topic, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X011",
+          "topic_name": "Scalars and vectors",
+          "track": "Mathematics",
+          "base_difficulty": 2,
+          "topological_rank": 34,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.4123566736336622,
+          "heuristic_zpd_score": 0.8222425212760006,
+          "heuristic_unlock_centrality": 0.36363636363636365,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.6202121697289094,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.41 | [Heuristics] ZPD=0.82, unlock=0.36, recency=0.50, mode=new_topic, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X025",
+          "topic_name": "Derivatives and rates of change",
+          "track": "Mathematics",
+          "base_difficulty": 3,
+          "topological_rank": 42,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 35,
+          "learned_pass_probability": 0.40887997982568824,
+          "heuristic_zpd_score": 0.8140511918027725,
+          "heuristic_unlock_centrality": 0.18181818181818182,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.5615710504468409,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.41 | [Heuristics] ZPD=0.81, unlock=0.18, recency=0.50, mode=new_topic, est=35m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X069",
+          "topic_name": "Entropy and information content",
+          "track": "Mathematics",
+          "base_difficulty": 5,
+          "topological_rank": 50,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 55,
+          "learned_pass_probability": 0.29550810467171407,
+          "heuristic_zpd_score": 0.5121839008608965,
+          "heuristic_unlock_centrality": 0.22727272727272727,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.4242737686122664,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.30 | [Heuristics] ZPD=0.51, unlock=0.23, recency=0.50, mode=new_topic, est=55m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X040",
+          "topic_name": "Conditional probability",
+          "track": "Mathematics",
+          "base_difficulty": 4,
+          "topological_rank": 44,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 45,
+          "learned_pass_probability": 0.29164012637889125,
+          "heuristic_zpd_score": 0.5017946530763318,
+          "heuristic_unlock_centrality": 0.22727272727272727,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.4190791447199841,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.29 | [Heuristics] ZPD=0.50, unlock=0.23, recency=0.50, mode=new_topic, est=45m. Prerequisites satisfied."
+        }
+      ],
+      "blocked_preview": [
+        {
+          "topic_id": "A002",
+          "topic_name": "Agents versus workflows",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 1,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.4877444083294849,
+          "heuristic_zpd_score": 0.9607521329165313,
+          "heuristic_unlock_centrality": 0.22727272727272727,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A001"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A001. [ML] Reference P(pass)=0.49 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A006",
+          "topic_name": "Prompt design and task specification",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 2,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5152435070960654,
+          "heuristic_zpd_score": 0.9875980644211281,
+          "heuristic_unlock_centrality": 0.18181818181818182,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A002"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A002. [ML] Reference P(pass)=0.52 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A008",
+          "topic_name": "Structured generation and JSON schemas",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 3,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.5522487829475998,
+          "heuristic_zpd_score": 0.9999477593734174,
+          "heuristic_unlock_centrality": 0.13636363636363635,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A006"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A006. [ML] Reference P(pass)=0.55 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A012",
+          "topic_name": "Tool/function calling contracts",
+          "track": "Agentic AI",
+          "base_difficulty": 2,
+          "topological_rank": 4,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.455437847598312,
+          "heuristic_zpd_score": 0.9117622260537819,
+          "heuristic_unlock_centrality": 0.09090909090909091,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A008"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A008. [ML] Reference P(pass)=0.46 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A015",
+          "topic_name": "Tool errors, retries and timeouts",
+          "track": "Agentic AI",
+          "base_difficulty": 2,
+          "topological_rank": 5,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.4619823568837475,
+          "heuristic_zpd_score": 0.9230867318041006,
+          "heuristic_unlock_centrality": 0.045454545454545456,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A012"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A012. [ML] Reference P(pass)=0.46 (not scheduled until prerequisites pass >= 0.60)."
+        }
+      ],
+      "unmodeled_catalog_count": 344,
+      "unmodeled_catalog_preview": [
+        {
+          "topic_id": "A003",
+          "topic_name": "LLM capabilities and failure modes",
+          "track": "Agentic AI",
+          "relative_order": 3,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A004",
+          "topic_name": "Tokens and context windows in applications",
+          "track": "Agentic AI",
+          "relative_order": 4,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A005",
+          "topic_name": "System, developer and user instructions",
+          "track": "Agentic AI",
+          "relative_order": 5,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A007",
+          "topic_name": "Few-shot prompting and examples",
+          "track": "Agentic AI",
+          "relative_order": 7,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A009",
+          "topic_name": "Reasoning traces versus observable evidence",
+          "track": "Agentic AI",
+          "relative_order": 9,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        }
+      ],
+      "scenario_title": "Scenario 1: Brand-New Cold-Start Learner (0 prior events, 60-min budget)"
+    },
+    {
+      "learner_id": "learner_037",
+      "as_of_timestamp": "2026-06-29 01:21:00",
+      "is_cold_start_learner": false,
+      "prior_events_count": 45,
+      "budget_minutes": 75,
+      "scheduled_minutes": 60,
+      "budget_warning": null,
+      "recommended_plan": [
+        {
+          "topic_id": "E008",
+          "topic_name": "Exceptions and error handling",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 9,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.4666069943242591,
+          "heuristic_zpd_score": 0.9306770872026419,
+          "heuristic_unlock_centrality": 0.0,
+          "heuristic_recency_score": 0.6713425925925927,
+          "composite_priority_score": 0.7496070621198395,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.47 | [Heuristics] ZPD=0.93, unlock=0.00, recency=0.67, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "E003",
+          "topic_name": "Functions, arguments and return values",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 7,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.32782141686477884,
+          "heuristic_zpd_score": 0.6005245943431515,
+          "heuristic_unlock_centrality": 1.0,
+          "heuristic_recency_score": 0.47638888888888886,
+          "composite_priority_score": 0.6955400749493535,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.33 | [Heuristics] ZPD=0.60, unlock=1.00, recency=0.48, mode=remediation, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M009",
+          "topic_name": "Features, labels and samples",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 16,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.3184915674714437,
+          "heuristic_zpd_score": 0.5748309506459768,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 0.20085648148148147,
+          "composite_priority_score": 0.5321322261647392,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.32 | [Heuristics] ZPD=0.57, unlock=0.68, recency=0.20, mode=remediation, est=20m. Prerequisites satisfied."
+        }
+      ],
+      "top_ready_candidates": [
+        {
+          "topic_id": "E008",
+          "topic_name": "Exceptions and error handling",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 9,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.4666069943242591,
+          "heuristic_zpd_score": 0.9306770872026419,
+          "heuristic_unlock_centrality": 0.0,
+          "heuristic_recency_score": 0.6713425925925927,
+          "composite_priority_score": 0.7496070621198395,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.47 | [Heuristics] ZPD=0.93, unlock=0.00, recency=0.67, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "E003",
+          "topic_name": "Functions, arguments and return values",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 7,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.32782141686477884,
+          "heuristic_zpd_score": 0.6005245943431515,
+          "heuristic_unlock_centrality": 1.0,
+          "heuristic_recency_score": 0.47638888888888886,
+          "composite_priority_score": 0.6955400749493535,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.33 | [Heuristics] ZPD=0.60, unlock=1.00, recency=0.48, mode=remediation, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M009",
+          "topic_name": "Features, labels and samples",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 16,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.3184915674714437,
+          "heuristic_zpd_score": 0.5748309506459768,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 0.20085648148148147,
+          "composite_priority_score": 0.5321322261647392,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.32 | [Heuristics] ZPD=0.57, unlock=0.68, recency=0.20, mode=remediation, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "E010",
+          "topic_name": "Type hints and static checking basics",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 10,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.4365336796626808,
+          "heuristic_zpd_score": 0.8754632303827612,
+          "heuristic_unlock_centrality": 0.13636363636363635,
+          "heuristic_recency_score": 0.13597222222222222,
+          "composite_priority_score": 0.5058351505449159,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.44 | [Heuristics] ZPD=0.88, unlock=0.14, recency=0.14, mode=remediation, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "A001",
+          "topic_name": "What an AI agent is",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 0,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.41697557966219173,
+          "heuristic_zpd_score": 0.832930798796559,
+          "heuristic_unlock_centrality": 0.2727272727272727,
+          "heuristic_recency_score": 0.0013888888888888887,
+          "composite_priority_score": 0.49856135899423903,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.42 | [Heuristics] ZPD=0.83, unlock=0.27, recency=0.00, mode=remediation, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M011",
+          "topic_name": "Training, validation and test sets",
+          "track": "Machine Learning",
+          "base_difficulty": 2,
+          "topological_rank": 18,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.2433888429967615,
+          "heuristic_zpd_score": 0.3786352892498417,
+          "heuristic_unlock_centrality": 0.5454545454545454,
+          "heuristic_recency_score": 0.34650462962962963,
+          "composite_priority_score": 0.4222549341872104,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.24 | [Heuristics] ZPD=0.38, unlock=0.55, recency=0.35, mode=remediation, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X017",
+          "topic_name": "Matrices, shapes and notation",
+          "track": "Mathematics",
+          "base_difficulty": 2,
+          "topological_rank": 36,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.22791095476033862,
+          "heuristic_zpd_score": 0.34242309288898587,
+          "heuristic_unlock_centrality": 0.4090909090909091,
+          "heuristic_recency_score": 0.5398379629629629,
+          "composite_priority_score": 0.40190641176435826,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.23 | [Heuristics] ZPD=0.34, unlock=0.41, recency=0.54, mode=remediation, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "D010",
+          "topic_name": "Forward propagation",
+          "track": "Deep Learning",
+          "base_difficulty": 1,
+          "topological_rank": 41,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.286747613843905,
+          "heuristic_zpd_score": 0.4887384105762583,
+          "heuristic_unlock_centrality": 0.18181818181818182,
+          "heuristic_recency_score": 0.46488425925925925,
+          "composite_priority_score": 0.3918915116854355,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.29 | [Heuristics] ZPD=0.49, unlock=0.18, recency=0.46, mode=remediation, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M012",
+          "topic_name": "Generalization, bias and variance",
+          "track": "Machine Learning",
+          "base_difficulty": 2,
+          "topological_rank": 19,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.2857408603165807,
+          "heuristic_zpd_score": 0.48606438573730776,
+          "heuristic_unlock_centrality": 0.0,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.3430321928686539,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.29 | [Heuristics] ZPD=0.49, unlock=0.00, recency=0.50, mode=new_topic, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X025",
+          "topic_name": "Derivatives and rates of change",
+          "track": "Mathematics",
+          "base_difficulty": 3,
+          "topological_rank": 42,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 35,
+          "learned_pass_probability": 0.22710628661954824,
+          "heuristic_zpd_score": 0.3405920906431906,
+          "heuristic_unlock_centrality": 0.18181818181818182,
+          "heuristic_recency_score": 0.4981018518518519,
+          "composite_priority_score": 0.32446187023742024,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.23 | [Heuristics] ZPD=0.34, unlock=0.18, recency=0.50, mode=remediation, est=35m. Prerequisites satisfied."
+        }
+      ],
+      "blocked_preview": [
+        {
+          "topic_id": "A002",
+          "topic_name": "Agents versus workflows",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 1,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.391285474476161,
+          "heuristic_zpd_score": 0.770873972767103,
+          "heuristic_unlock_centrality": 0.22727272727272727,
+          "heuristic_recency_score": 0.5091203703703704,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A001"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A001. [ML] Reference P(pass)=0.39 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A006",
+          "topic_name": "Prompt design and task specification",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 2,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.38763878070533886,
+          "heuristic_zpd_score": 0.7616058683869027,
+          "heuristic_unlock_centrality": 0.18181818181818182,
+          "heuristic_recency_score": 0.18939814814814815,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A002"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A002. [ML] Reference P(pass)=0.39 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A008",
+          "topic_name": "Structured generation and JSON schemas",
+          "track": "Agentic AI",
+          "base_difficulty": 1,
+          "topological_rank": 3,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.316238317843492,
+          "heuristic_zpd_score": 0.5686389696821998,
+          "heuristic_unlock_centrality": 0.13636363636363635,
+          "heuristic_recency_score": 0.8023379629629629,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A006"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A006. [ML] Reference P(pass)=0.32 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A012",
+          "topic_name": "Tool/function calling contracts",
+          "track": "Agentic AI",
+          "base_difficulty": 2,
+          "topological_rank": 4,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.2888935781419825,
+          "heuristic_zpd_score": 0.4944529187258435,
+          "heuristic_unlock_centrality": 0.09090909090909091,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A008"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A008. [ML] Reference P(pass)=0.29 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "A015",
+          "topic_name": "Tool errors, retries and timeouts",
+          "track": "Agentic AI",
+          "base_difficulty": 2,
+          "topological_rank": 5,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.24950097278182595,
+          "heuristic_zpd_score": 0.3934317055378428,
+          "heuristic_unlock_centrality": 0.045454545454545456,
+          "heuristic_recency_score": 0.24199074074074073,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A012"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A012. [ML] Reference P(pass)=0.25 (not scheduled until prerequisites pass >= 0.60)."
+        }
+      ],
+      "unmodeled_catalog_count": 344,
+      "unmodeled_catalog_preview": [
+        {
+          "topic_id": "A003",
+          "topic_name": "LLM capabilities and failure modes",
+          "track": "Agentic AI",
+          "relative_order": 3,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A004",
+          "topic_name": "Tokens and context windows in applications",
+          "track": "Agentic AI",
+          "relative_order": 4,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A005",
+          "topic_name": "System, developer and user instructions",
+          "track": "Agentic AI",
+          "relative_order": 5,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A007",
+          "topic_name": "Few-shot prompting and examples",
+          "track": "Agentic AI",
+          "relative_order": 7,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A009",
+          "topic_name": "Reasoning traces versus observable evidence",
+          "track": "Agentic AI",
+          "relative_order": 9,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        }
+      ],
+      "scenario_title": "Scenario 2: Struggling Intermediate Learner (learner_037, mid-course, 75-min budget)"
+    },
+    {
+      "learner_id": "learner_021",
+      "as_of_timestamp": "2026-08-17 02:20:00",
+      "is_cold_start_learner": false,
+      "prior_events_count": 80,
+      "budget_minutes": 60,
+      "scheduled_minutes": 60,
+      "budget_warning": null,
+      "recommended_plan": [
+        {
+          "topic_id": "E003",
+          "topic_name": "Functions, arguments and return values",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 7,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.8695973341650016,
+          "heuristic_zpd_score": 0.3481260468440944,
+          "heuristic_unlock_centrality": 1.0,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.8240630234220473,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.87 | [Heuristics] ZPD=0.35, unlock=1.00, recency=1.00, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M003",
+          "topic_name": "Supervised learning",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 17,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.8681521745462869,
+          "heuristic_zpd_score": 0.35145644570416623,
+          "heuristic_unlock_centrality": 0.6363636363636364,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.716637313761174,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.87 | [Heuristics] ZPD=0.35, unlock=0.64, recency=1.00, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M009",
+          "topic_name": "Features, labels and samples",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 16,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.9006589087518294,
+          "heuristic_zpd_score": 0.2807571582190441,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.6949240336549766,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.90 | [Heuristics] ZPD=0.28, unlock=0.68, recency=1.00, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        }
+      ],
+      "top_ready_candidates": [
+        {
+          "topic_id": "E003",
+          "topic_name": "Functions, arguments and return values",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 7,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.8695973341650016,
+          "heuristic_zpd_score": 0.3481260468440944,
+          "heuristic_unlock_centrality": 1.0,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.8240630234220473,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.87 | [Heuristics] ZPD=0.35, unlock=1.00, recency=1.00, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "E014",
+          "topic_name": "NumPy arrays and vectorized operations",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 2,
+          "topological_rank": 11,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.8482078310625929,
+          "heuristic_zpd_score": 0.39904672589740564,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.7540688174941573,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.85 | [Heuristics] ZPD=0.40, unlock=0.68, recency=1.00, mode=spaced_revision, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X069",
+          "topic_name": "Entropy and information content",
+          "track": "Mathematics",
+          "base_difficulty": 5,
+          "topological_rank": 50,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 55,
+          "learned_pass_probability": 0.7499235301506868,
+          "heuristic_zpd_score": 0.6617236814569284,
+          "heuristic_unlock_centrality": 0.22727272727272727,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.7490436589102824,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.75 | [Heuristics] ZPD=0.66, unlock=0.23, recency=1.00, mode=spaced_revision, est=55m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M003",
+          "topic_name": "Supervised learning",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 17,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.8681521745462869,
+          "heuristic_zpd_score": 0.35145644570416623,
+          "heuristic_unlock_centrality": 0.6363636363636364,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.716637313761174,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.87 | [Heuristics] ZPD=0.35, unlock=0.64, recency=1.00, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M009",
+          "topic_name": "Features, labels and samples",
+          "track": "Machine Learning",
+          "base_difficulty": 1,
+          "topological_rank": 16,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.9006589087518294,
+          "heuristic_zpd_score": 0.2807571582190441,
+          "heuristic_unlock_centrality": 0.6818181818181818,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.6949240336549766,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.90 | [Heuristics] ZPD=0.28, unlock=0.68, recency=1.00, mode=spaced_revision, est=20m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X017",
+          "topic_name": "Matrices, shapes and notation",
+          "track": "Mathematics",
+          "base_difficulty": 2,
+          "topological_rank": 36,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.839905385284128,
+          "heuristic_zpd_score": 0.4196917192440161,
+          "heuristic_unlock_centrality": 0.4090909090909091,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.6825731323492809,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.84 | [Heuristics] ZPD=0.42, unlock=0.41, recency=1.00, mode=spaced_revision, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X014",
+          "topic_name": "Dot products and projections",
+          "track": "Mathematics",
+          "base_difficulty": 2,
+          "topological_rank": 35,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.8234761919497338,
+          "heuristic_zpd_score": 0.46180341494848387,
+          "heuristic_unlock_centrality": 0.3181818181818182,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.6763562529287874,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.82 | [Heuristics] ZPD=0.46, unlock=0.32, recency=1.00, mode=spaced_revision, est=25m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M071",
+          "topic_name": "Time-aware validation and backtesting",
+          "track": "Machine Learning",
+          "base_difficulty": 5,
+          "topological_rank": 32,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "spaced_revision",
+          "estimated_minutes": 55,
+          "learned_pass_probability": 0.7652305751332543,
+          "heuristic_zpd_score": 0.6196776905893798,
+          "heuristic_unlock_centrality": 0.045454545454545456,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.6734752089310535,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.77 | [Heuristics] ZPD=0.62, unlock=0.05, recency=1.00, mode=spaced_revision, est=55m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "M038",
+          "topic_name": "Logistic regression",
+          "track": "Machine Learning",
+          "base_difficulty": 4,
+          "topological_rank": 27,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "remediation",
+          "estimated_minutes": 45,
+          "learned_pass_probability": 0.6353501746133985,
+          "heuristic_zpd_score": 0.927507245577004,
+          "heuristic_unlock_centrality": 0.09090909090909091,
+          "heuristic_recency_score": 0.8813888888888889,
+          "composite_priority_score": 0.667304127839007,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.64 | [Heuristics] ZPD=0.93, unlock=0.09, recency=0.88, mode=remediation, est=45m. Prerequisites satisfied."
+        },
+        {
+          "topic_id": "X040",
+          "topic_name": "Conditional probability",
+          "track": "Mathematics",
+          "base_difficulty": 4,
+          "topological_rank": 44,
+          "prereq_status": "known_ready",
+          "study_mode_tag": "new_topic",
+          "estimated_minutes": 45,
+          "learned_pass_probability": 0.5997660861629784,
+          "heuristic_zpd_score": 0.9747391668053057,
+          "heuristic_unlock_centrality": 0.22727272727272727,
+          "heuristic_recency_score": 0.5,
+          "composite_priority_score": 0.655551401584471,
+          "unmet_prerequisites": [],
+          "explanation": "[ML] Calibrated P(pass)=0.60 | [Heuristics] ZPD=0.97, unlock=0.23, recency=0.50, mode=new_topic, est=45m. Prerequisites satisfied."
+        }
+      ],
+      "blocked_preview": [
+        {
+          "topic_id": "A027",
+          "topic_name": "Grounded answers and source citations",
+          "track": "Agentic AI",
+          "base_difficulty": 3,
+          "topological_rank": 6,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 35,
+          "learned_pass_probability": 0.6839800066880539,
+          "heuristic_zpd_score": 0.8307382476570119,
+          "heuristic_unlock_centrality": 0.0,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "A015"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): A015. [ML] Reference P(pass)=0.68 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "E008",
+          "topic_name": "Exceptions and error handling",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 1,
+          "topological_rank": 9,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 20,
+          "learned_pass_probability": 0.8892204010878828,
+          "heuristic_zpd_score": 0.3046034130955275,
+          "heuristic_unlock_centrality": 0.0,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "E006"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): E006. [ML] Reference P(pass)=0.89 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "E027",
+          "topic_name": "Data types, schema design and validation",
+          "track": "Python APIs and ML Systems",
+          "base_difficulty": 3,
+          "topological_rank": 15,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 35,
+          "learned_pass_probability": 0.8326756607889336,
+          "heuristic_zpd_score": 0.4380289201697454,
+          "heuristic_unlock_centrality": 0.09090909090909091,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "E006"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): E006. [ML] Reference P(pass)=0.83 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "M016",
+          "topic_name": "Missing-data mechanisms",
+          "track": "Machine Learning",
+          "base_difficulty": 2,
+          "topological_rank": 21,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.8209649956609026,
+          "heuristic_zpd_score": 0.4683721841618529,
+          "heuristic_unlock_centrality": 0.09090909090909091,
+          "heuristic_recency_score": 1.0,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "M015"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): M015. [ML] Reference P(pass)=0.82 (not scheduled until prerequisites pass >= 0.60)."
+        },
+        {
+          "topic_id": "M017",
+          "topic_name": "Missing-value imputation",
+          "track": "Machine Learning",
+          "base_difficulty": 2,
+          "topological_rank": 22,
+          "prereq_status": "known_blocked",
+          "study_mode_tag": "blocked",
+          "estimated_minutes": 25,
+          "learned_pass_probability": 0.8678124293334832,
+          "heuristic_zpd_score": 0.35224180290030627,
+          "heuristic_unlock_centrality": 0.045454545454545456,
+          "heuristic_recency_score": 0.9478009259259259,
+          "composite_priority_score": 0.0,
+          "unmet_prerequisites": [
+            "M016"
+          ],
+          "explanation": "Blocked by unmet prerequisite(s): M016. [ML] Reference P(pass)=0.87 (not scheduled until prerequisites pass >= 0.60)."
+        }
+      ],
+      "unmodeled_catalog_count": 344,
+      "unmodeled_catalog_preview": [
+        {
+          "topic_id": "A003",
+          "topic_name": "LLM capabilities and failure modes",
+          "track": "Agentic AI",
+          "relative_order": 3,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A004",
+          "topic_name": "Tokens and context windows in applications",
+          "track": "Agentic AI",
+          "relative_order": 4,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A005",
+          "topic_name": "System, developer and user instructions",
+          "track": "Agentic AI",
+          "relative_order": 5,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A007",
+          "topic_name": "Few-shot prompting and examples",
+          "track": "Agentic AI",
+          "relative_order": 7,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        },
+        {
+          "topic_id": "A009",
+          "topic_name": "Reasoning traces versus observable evidence",
+          "track": "Agentic AI",
+          "relative_order": 9,
+          "prereq_status": "unknown_catalog_only",
+          "prereq_graph_coverage": "missing",
+          "learned_pass_probability": null,
+          "note": "No seed DAG edges or training logs exist; excluded from ML scoring."
+        }
+      ],
+      "scenario_title": "Scenario 3: Advanced Learner Returning After 21 Days (learner_021, 60-min budget)"
+    }
+  ]
+}

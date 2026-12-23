@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StudentFacingQuestion",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "question_id", "topic_id", "difficulty", "modality",
+    "grading_mode", "problem_statement", "estimated_required_knowledge"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "question_id": {"type": "string", "pattern": "^Q-[MDXEA][0-9]{3}-[0-9]{2}$"},
+    "topic_id": {"type": "string", "pattern": "^[MDXEA][0-9]{3}$"},
+    "difficulty": {"type": "string", "enum": ["Foundation", "Application", "Advanced", "Engineering"]},
+    "modality": {"type": "string", "enum": ["numerical", "conceptual_mcq", "code_completion", "debugging", "design_analysis"]},
+    "grading_mode": {"type": "string", "enum": ["objective_auto", "rubric_human_review"]},
+    "problem_statement": {"type": "string", "minLength": 30},
+    "choices": {"type": ["array", "null"], "items": {"type": "string"}},
+    "code_context": {"type": ["string", "null"]},
+    "estimated_required_knowledge": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+  }
+}

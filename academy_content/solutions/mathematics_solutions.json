@@ -1,0 +1,3707 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X001-01",
+    "topic_id": "X001",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Total passes = 100(0.80) + 300(0.40) = 80 + 120 = 200 out of 400 events -> 200/400 = 50%. The unweighted average (80+40)/2 = 60% is wrong because Cohort B is 3x larger.",
+    "common_mistakes": [
+      "Taking the unweighted mean of percentages across unequal group sizes."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X001-02",
+    "topic_id": "X001",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Odds = 0.80 / (1 - 0.80) = 0.80 / 0.20 = 4.0 (4 to 1 odds).",
+    "common_mistakes": [
+      "Computing 0.80 / 1.0 or inverting to (1 - p) / p = 0.25."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X001-03",
+    "topic_id": "X001",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicitly guarding the zero-denominator boundary preserves exact values when tp+fp > 0 while preventing silent corruption or crashes at extreme thresholds.",
+    "common_mistakes": [
+      "Adding +1 smoothing to production precision metrics, which biases small-sample precision."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X002-01",
+    "topic_id": "X002",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "(2e-3)^2 = 4e-6. Multiplying 4e-6 * 5e5 = 20e-1 = 2.0.",
+    "common_mistakes": [
+      "Forgetting to square the coefficient 2 (getting 2e-6 * 5e5 = 1.0)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X002-02",
+    "topic_id": "X002",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For independent zero-mean unit-variance entries, Var(q . k) = d_k, so Std(q . k) = sqrt(d_k). Dividing by sqrt(d_k) restores unit variance; dividing by d_k would shrink variance to 1/d_k.",
+    "common_mistakes": [
+      "Confusing variance scaling (d_k) with standard deviation scaling (sqrt(d_k))."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X002-03",
+    "topic_id": "X002",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.1,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "sqrt(2 / (100 + 100)) = sqrt(2 / 200) = sqrt(0.01) = 0.1.",
+    "common_mistakes": [
+      "Using 1 / (fan_in + fan_out) = 0.005 without taking the square root."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X003-01",
+    "topic_id": "X003",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because ln(.) is strictly increasing, argmax prod p_i == argmax sum ln(p_i), while avoiding floating-point underflow to 0.0 on large datasets.",
+    "common_mistakes": [
+      "Thinking taking the log changes the optimal parameters."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X003-02",
+    "topic_id": "X003",
+    "grading_mode": "objective_auto",
+    "correct_answer": 5.0,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Perplexity = exp(1.609438) = 5.0 (equivalent to choosing uniformly among 5 equally likely tokens).",
+    "common_mistakes": [
+      "Computing 2^1.6094 = 3.05 when cross-entropy was measured in nats (base e)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X003-03",
+    "topic_id": "X003",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Factoring out e^z: ln(1 + e^z) = ln(e^z (e^{-z} + 1)) = z + ln(1 + e^{-z}). For z = 800, e^{-800} underflows cleanly to 0, returning exact 800.0 (or use np.logaddexp(0, z)).",
+    "common_mistakes": [
+      "Applying ln(a + b) = ln(a) + ln(b) incorrectly."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X004-01",
+    "topic_id": "X004",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "||a - b||^2 = (a - b)^T(a - b) = a^T a - 2 a^T b + b^T b = ||a||^2 + ||b||^2 - 2 a^T b.",
+    "common_mistakes": [
+      "Using +2 a^T b instead of -2 a^T b, or assuming ||a - b||^2 = (||a|| - ||b||)^2."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X004-02",
+    "topic_id": "X004",
+    "grading_mode": "objective_auto",
+    "correct_answer": 8.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "E[X^2] = 120 / 5 = 24. (E[X])^2 = 4^2 = 16. Population variance = 24 - 16 = 8.0.",
+    "common_mistakes": [
+      "Forgetting to divide sum(x_i^2) by N before subtracting mean^2."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X004-03",
+    "topic_id": "X004",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Catastrophic cancellation of two nearly equal ~1e16 floats; use centered two-pass or Welford's algorithm.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Identifies catastrophic cancellation when subtracting two huge nearly-equal numbers (~1e16) in float64.",
+      "Recommends centered two-pass variance mean((x - mean(x))^2) or Welford's online algorithm."
+    ],
+    "step_by_step_solution": "Squaring 1e8 produces ~1e16, exceeding float64's 53-bit mantissa precision (~15-17 decimal digits), wiping out the small variance digits upon subtraction. Centering x - mu first keeps numbers O(1) before squaring.",
+    "common_mistakes": [
+      "Assuming algebraically equivalent formulas are always numerically equivalent in IEEE-754 floating point."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X005-01",
+    "topic_id": "X005",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "z = 2(2) - 3(1) + 1 = 4 - 3 + 1 = 2.0 (> 0, positive half-space).",
+    "common_mistakes": [
+      "Dropping the intercept +1 or misordering x_1 and x_2."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X005-02",
+    "topic_id": "X005",
+    "grading_mode": "objective_auto",
+    "correct_answer": -2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "-2x >= 4. Dividing by -2 flips the inequality: x <= -2.0, so the maximum valid x is -2.0.",
+    "common_mistakes": [
+      "Forgetting to reverse >= to <= when dividing by -2."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X005-03",
+    "topic_id": "X005",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.3863,
+    "numeric_tolerance": 0.0005,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "sigma(z) >= 0.80 <=> z >= ln(0.80 / 0.20) = ln(4) = 1.386294 -> 1.3863.",
+    "common_mistakes": [
+      "Using z >= 0.80 directly instead of transforming through logit."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X006-01",
+    "topic_id": "X006",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Vertex of a*w^2 + b*w + c is w* = -b / (2a) = -(-8) / (2*2) = 8 / 4 = 2.0.",
+    "common_mistakes": [
+      "Computing -b/a = 4.0 instead of -b/(2a) = 2.0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X006-02",
+    "topic_id": "X006",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.5,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Here a = 0.5*(4 + 2) = 3.0 and b = -3.0, so w* = -b/(2a) = -(-3.0)/6.0 = +0.5 (equivalently -G/(H + lambda) = 3/6 = 0.5).",
+    "common_mistakes": [
+      "Forgetting the 0.5 factor in the quadratic term or dropping the negative sign on -G."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X006-03",
+    "topic_id": "X006",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A degree-15 polynomial has 16 free parameters for 20 points, memorizing noise and oscillating wildly between samples (high variance).",
+    "common_mistakes": [
+      "Believing near-zero training MSE proves a superior model."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X007-01",
+    "topic_id": "X007",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For finite real z, e^{-z} > 0 strictly, so 0 < 1/(1+e^{-z}) < 1; sigmoid approaches 0 and 1 asymptotically but never attains them.",
+    "common_mistakes": [
+      "Confusing sigmoid's (0, 1) range with tanh's (-1, 1) range."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X007-02",
+    "topic_id": "X007",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "ReLU(-5) = ReLU(-1) = ReLU(0) = 0, violating injectivity (which also means ReLU has no global inverse on R).",
+    "common_mistakes": [
+      "Equating continuity or monotonicity with injectivity."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X007-03",
+    "topic_id": "X007",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Clipping predicted probabilities to [eps, 1-eps] keeps inputs inside the open domain (0, 1) of log(p) and log(1-p) while still heavily penalizing confident errors.",
+    "common_mistakes": [
+      "Dropping zero-probability rows, which hides the worst model errors from evaluation."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X008-01",
+    "topic_id": "X008",
+    "grading_mode": "objective_auto",
+    "correct_answer": 100.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Inner function first: f(4) = 3(4) - 2 = 10. Outer function next: g(10) = 10^2 = 100.",
+    "common_mistakes": [
+      "Evaluating in reverse order f(g(4)) = 3(16) - 2 = 46."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X008-02",
+    "topic_id": "X008",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Composition is non-commutative: standardizing first creates negative z-scores (e.g., -2.0), and ln(1 + (-2.0)) = ln(-1.0) = NaN!",
+    "common_mistakes": [
+      "Treating preprocessing steps as commutative."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X008-03",
+    "topic_id": "X008",
+    "grading_mode": "objective_auto",
+    "correct_answer": 9.0,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "expm1(2.302585) = exp(2.302585) - 1 = 10.0 - 1 = 9.0.",
+    "common_mistakes": [
+      "Using exp(z_hat) = 10.0 and forgetting to subtract 1."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-01",
+    "topic_id": "X009",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Using the two-point slope formula m = (y_2 - y_1) / (x_2 - x_1): m = (13 - 5) / (6 - 2) = 8 / 4 = 2.0.",
+    "common_mistakes": [
+      "Inverting the fraction to dx / dy = 0.5."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-02",
+    "topic_id": "X009",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.4,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "x_bar=2.5, y_bar=4.0. sum((x-x_bar)(y-y_bar)) = (-1.5)(-2)+(-0.5)(-1)+(0.5)(1)+(1.5)(2) = 7.0. sum((x-x_bar)^2) = 5.0. m* = 7.0/5.0 = 1.4.",
+    "common_mistakes": [
+      "Using only the first and last endpoints (6-2)/(4-1) = 1.333 instead of all 4 points."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-03",
+    "topic_id": "X009",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "At x = 0.9, observed rate is 0.6(0.9)+0.2 = 0.74 (too optimistic); at x = 0.1, observed rate is 0.26 (too pessimistic). Slope < 1 is the classic signature of overconfidence.",
+    "common_mistakes": [
+      "Confusing overconfidence (slope < 1) with uniform upward bias (intercept < 0, slope = 1)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X009-04",
+    "topic_id": "X009",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Intercept at x=0 is out-of-domain extrapolation; centering (x - x_bar) makes the intercept equal the mean score at average study hours.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Identifies x=0 as extrapolation outside observed support [5, 20].",
+      "Explains that centering x' = x - x_bar shifts the intercept to y_bar without changing slope or predictions."
+    ],
+    "step_by_step_solution": "Because no learner studied 0 hours, b = -12 is pure linear extrapolation outside [5, 20]. Replacing x with (x - x_bar) leaves slope and all predictions identical while making b equal the mean exam score at average study time.",
+    "common_mistakes": [
+      "Forcing the intercept to 0 (fit_intercept=False), which biases the slope within the observed range."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X010-01",
+    "topic_id": "X010",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.05,
+    "numeric_tolerance": 0.0001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "At t = T/2, cos(pi/2) = 0, so lr = 0.0 + 0.5*(0.1)*(1 + 0) = 0.05.",
+    "common_mistakes": [
+      "Using degrees cos(90/180) instead of radians cos(pi/2) = 0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X010-02",
+    "topic_id": "X010",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "sin(2*pi*3/24) = sin(pi/4) = sin(3*pi/4) = sin(2*pi*9/24). Including cos distinguishes them uniquely on the unit circle.",
+    "common_mistakes": [
+      "Using only sin and losing half the clock's distinguishability."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X010-03",
+    "topic_id": "X010",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "NumPy trigonometric functions always take radians: 90 radians \u2248 14.32 full circles, whereas 90 degrees = pi/2 radians.",
+    "common_mistakes": [
+      "Passing degree angles directly to NumPy/PyTorch trig functions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-01",
+    "topic_id": "X011",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Standard row-major ML convention stores N=32 samples along axis 0 and D=12 features along axis 1 -> shape (32, 12).",
+    "common_mistakes": [
+      "Transposing to (12, 32) or confusing 1D vector length with a 2D batch."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-02",
+    "topic_id": "X011",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.6,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "||v||_2 = sqrt(6^2 + 8^2) = sqrt(36 + 64) = 10.0. Therefore v_hat = [6/10, 8/10] = [0.6, 0.8], so v_hat[0] = 0.6.",
+    "common_mistakes": [
+      "Dividing by the L1 sum (6+8=14) instead of L2 norm (10)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-03",
+    "topic_id": "X011",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Broadcasting expands (4, 1) and (1, 4) into a 2D (4, 4) outer-sum matrix \u2014 a classic silent bug when mixing row and column vectors.",
+    "common_mistakes": [
+      "Expecting element-wise 1D addition of length 4."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X011-04",
+    "topic_id": "X011",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Flooring the norm denominator at 1e-12 leaves all non-zero unit vectors unchanged while mapping zero vectors cleanly to zero vectors without NaN.",
+    "common_mistakes": [
+      "Adding +1.0 to every coordinate, which destroys directional cosine similarity."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-01",
+    "topic_id": "X012",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Python lists override `+` as sequence concatenation, not mathematical vector addition. Use NumPy arrays for component-wise vector addition.",
+    "common_mistakes": [
+      "Assuming Python lists perform linear algebra operations."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-02",
+    "topic_id": "X012",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.9,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "w_new[0] = 2.0 - 0.2 * 0.5 = 2.0 - 0.1 = 1.9 (and w_new[1] = -1.0 - 0.2 * (-2.0) = -0.6).",
+    "common_mistakes": [
+      "Adding lr * g instead of subtracting (gradient ascent instead of descent)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-03",
+    "topic_id": "X012",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Non-negative weights summing to 1 guarantee the blended output remains inside [0, 1] (and inside the convex hull of the constituent vectors).",
+    "common_mistakes": [
+      "Using unit L2 norm weights instead of weights summing to 1."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X012-04",
+    "topic_id": "X012",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.8,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "m_t = 0.8(1.0) + 0.2(0.0) = 0.8 \u2014 decaying previous momentum smoothly by factor beta = 0.8.",
+    "common_mistakes": [
+      "Swapping beta and (1 - beta), giving 0.2."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-01",
+    "topic_id": "X013",
+    "grading_mode": "objective_auto",
+    "correct_answer": 10.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "||v||_1 = |2.0| + |-5.0| + |3.0| = 2 + 5 + 3 = 10.0.",
+    "common_mistakes": [
+      "Forgetting absolute values and summing 2 - 5 + 3 = 0.0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-02",
+    "topic_id": "X013",
+    "grading_mode": "objective_auto",
+    "correct_answer": 3.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "||g||_2 = sqrt(36 + 64) = 10.0. Scale factor = min(1, 5.0 / 10.0) = 0.5. Clipped g = 0.5 * [6.0, 8.0] = [3.0, 4.0], so g_clip[0] = 3.0.",
+    "common_mistakes": [
+      "Element-wise clipping each coordinate to 5.0 (giving [5.0, 5.0], which alters the gradient direction and has L2 norm 7.07 > 5.0!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-03",
+    "topic_id": "X013",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "As w_j approaches 0, L2's restoring force 2*lambda*w_j shrinks toward zero so weights stay small but non-zero; L1's constant subgradient +/- lambda pushes weak weights all the way to exact 0.",
+    "common_mistakes": [
+      "Assuming L1 simply sets a threshold after training."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X013-04",
+    "topic_id": "X013",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "max_i |v_i| <= sqrt(sum v_i^2) <= sum |v_i| always holds; useful for quick sanity assertions in unit tests.",
+    "common_mistakes": [
+      "Reversing the direction of the norm hierarchy."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-01",
+    "topic_id": "X014",
+    "grading_mode": "objective_auto",
+    "correct_answer": 5.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "u^T v = 2(3) + (-1)(5) + 4(1) = 6 - 5 + 4 = 5.0.",
+    "common_mistakes": [
+      "Returning the element-wise product [6, -5, 4] instead of summing into a scalar."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-02",
+    "topic_id": "X014",
+    "grading_mode": "objective_auto",
+    "correct_answer": 3.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "u^T v = 6.0; ||v||_2^2 = 4.0; c = 6/4 = 1.5; proj_v(u) = 1.5 * [2.0, 0.0] = [3.0, 0.0]. Geometrically, projecting onto the x-axis keeps the x-coordinate 3.0.",
+    "common_mistakes": [
+      "Dividing by ||v||_2 = 2 instead of ||v||_2^2 = 4, yielding [6.0, 0.0]."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-03",
+    "topic_id": "X014",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since u^T v = ||u|| ||v|| cos(theta) = 0 with ||u||, ||v|| > 0, cos(theta) = 0 => theta = pi/2 (90 degrees, orthogonal).",
+    "common_mistakes": [
+      "Confusing orthogonal (u^T v = 0) with opposite (u^T v = -||u|| ||v||)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X014-04",
+    "topic_id": "X014",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0,
+    "numeric_tolerance": 1e-09,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "r = u - p = [-0.2, 0.6]. r^T v = (-0.2)(3.0) + (0.6)(1.0) = -0.6 + 0.6 = 0.0, confirming exact orthogonality.",
+    "common_mistakes": [
+      "Computing r^T u instead of r^T v."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X015-01",
+    "topic_id": "X015",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "v = 2*u points in the exact same direction, so cos(u, v) = (2 + 2) / (sqrt(2) * sqrt(8)) = 4 / 4 = 1.0.",
+    "common_mistakes": [
+      "Returning the raw dot product 4.0 without dividing by ||u|| ||v||."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X015-02",
+    "topic_id": "X015",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For unit vectors, ||q - d||_2^2 = 2 - 2(q^T d) = 2(1 - cos(q, d)), so maximizing q^T d, maximizing cos(q, d), and minimizing ||q - d||_2^2 are strictly monotonic equivalents.",
+    "common_mistakes": [
+      "Thinking Euclidean distance and cosine similarity still disagree after L2 normalization."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X015-03",
+    "topic_id": "X015",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Pre-normalize corpus embeddings once at index time into a contiguous float32 matrix D_norm, normalize query q_norm, and compute scores = D_norm @ q_norm via BLAS.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Pre-normalizes all 50,000 corpus vectors once offline at indexing time (with zero-norm guard).",
+      "Normalizes incoming query vector and uses a single vectorized BLAS matmul D_norm @ q_norm.",
+      "Uses np.argpartition for O(N) top-k selection instead of full O(N log N) sort."
+    ],
+    "step_by_step_solution": "Recomputing corpus norms on every query wastes O(N*D) work. L2-normalizing D once offline reduces cosine similarity to a pure dot product `D_norm @ q_norm`, followed by `argpartition` for top-k.",
+    "common_mistakes": [
+      "Looping over chunks in Python and calling cosine_sim() 50,000 times per query."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X016-01",
+    "topic_id": "X016",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "u x v = (0, 0, 1), and by anti-commutativity v x u = -(u x v) = (0, 0, -1).",
+    "common_mistakes": [
+      "Assuming cross product is commutative like dot product."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X016-02",
+    "topic_id": "X016",
+    "grading_mode": "objective_auto",
+    "correct_answer": 12.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "u x v = (0, 0, 12), whose magnitude ||u x v||_2 = 12.0 equals the parallelogram area.",
+    "common_mistakes": [
+      "Taking half (6.0), which is the triangle area rather than parallelogram area."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X016-03",
+    "topic_id": "X016",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "||u x v|| = ||u|| ||v|| sin(theta) = 0 with non-zero norms implies sin(theta) = 0, so theta = 0 or pi (collinear).",
+    "common_mistakes": [
+      "Confusing zero cross product (collinear) with zero dot product (orthogonal)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X017-01",
+    "topic_id": "X017",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "(64, 128) @ (128, 32) -> (64, 32), with bias b of shape (32,) broadcast across the 64 rows.",
+    "common_mistakes": [
+      "Writing (32, 128), which is PyTorch's stored transpose convention (X @ W^T) rather than direct X @ W."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X017-02",
+    "topic_id": "X017",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Row i represents query position i; columns j > i are strictly future positions and occupy the strict upper triangle (`np.triu(..., k=1)`).",
+    "common_mistakes": [
+      "Masking the diagonal (k=0), which prevents a token from attending to itself!"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X017-03",
+    "topic_id": "X017",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "50,000^2 * 8 bytes = 20 GB for a matrix that is 99.998% zeros! Broadcasting `weights[:, None] * X` scales every row in O(N*D) time and memory.",
+    "common_mistakes": [
+      "Converting textbook diagonal matrix notation literally into `np.diag()` in production code."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-01",
+    "topic_id": "X018",
+    "grading_mode": "objective_auto",
+    "correct_answer": 10.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Row 1 of A is [3, 4]; Col 0 of B is [2, 1]. Dot product = 3(2) + 4(1) = 6 + 4 = 10.0.",
+    "common_mistakes": [
+      "Computing element-wise 3 * 1 = 3 or taking row 0 instead of row 1."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-02",
+    "topic_id": "X018",
+    "grading_mode": "objective_auto",
+    "correct_answer": 6.5,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "(X @ A) @ B: 100*50*4 + 100*4*50 = 20,000 + 20,000 = 40,000 mults. X @ (A @ B): 50*4*50 + 100*50*50 = 10,000 + 250,000 = 260,000 mults. Ratio = 260,000 / 40,000 = 6.5x!",
+    "common_mistakes": [
+      "Forgetting the cost of the second matrix multiply in each chain."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-03",
+    "topic_id": "X018",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Matrix multiplication is associative and distributive, but NOT commutative, and non-zero matrices can multiply to zero.",
+    "common_mistakes": [
+      "Assuming AB = BA or applying scalar zero-product rules to matrices."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X018-04",
+    "topic_id": "X018",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because X and W happened to share identical shape (4, 4), `*` silently multiplied entries element-wise rather than computing row-column dot products with `@`.",
+    "common_mistakes": [
+      "Testing linear layers only with square shapes where `*` vs `@` does not throw a shape error."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-01",
+    "topic_id": "X019",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By the reversal law, (AB)^T = B^T A^T (and check shapes: if A:(m,k) and B:(k,n), then (AB)^T is (n,m), which matches B^T:(n,k) @ A^T:(k,m)).",
+    "common_mistakes": [
+      "Forgetting to reverse the order of multiplication."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-02",
+    "topic_id": "X019",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Col 0 of X is [1, 3, 0]; Col 1 of X is [2, 0, 1]. Their dot product is 1(2) + 3(0) + 0(1) = 2.0 (same as [1, 0] by symmetry).",
+    "common_mistakes": [
+      "Computing X @ X^T (3x3) instead of X^T @ X (2x2)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-03",
+    "topic_id": "X019",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Using (Xv)^T = v^T X^T, the quadratic form collapses to the squared Euclidean norm ||Xv||_2^2, which is always non-negative.",
+    "common_mistakes": [
+      "Assuming X itself must be symmetric or have positive entries for X^T X to be PSD."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X019-04",
+    "topic_id": "X019",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Floating-point rounding can make S slightly asymmetric (1e-16), causing general `eig` to emit complex numbers; `eigh` guarantees real sorted eigenvalues and orthogonal eigenvectors.",
+    "common_mistakes": [
+      "Calling `np.linalg.eig` on covariance matrices and getting complex128 arrays downstream."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X020-01",
+    "topic_id": "X020",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Column 3 = 2*(Col 1) + 3*(Col 2) is linearly dependent on the first two columns, which are independent -> rank = 2.",
+    "common_mistakes": [
+      "Answering 3 because the matrix has 3 non-zero columns."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X020-02",
+    "topic_id": "X020",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "rank(A @ B) <= min(rank(A), rank(B)) <= 8, reducing trainable parameters from 1,048,576 down to 16,384 (64x reduction).",
+    "common_mistakes": [
+      "Thinking the output shape (1024, 1024) implies rank 1024."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X020-03",
+    "topic_id": "X020",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Collinearity (phone + laptop + tablet = intercept) makes X rank-deficient so X^T X is singular; fix via L2 Ridge regularization (X^T X + lambda*I) or dropping one reference category (drop='first').",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Identifies exact linear dependence: sum of the 3 one-hot columns equals the constant intercept column.",
+      "Explains that rank deficiency makes X^T X singular (zero eigenvalue).",
+      "Provides both fixes: L2 regularization (preferred in ML pipelines) or dropping one reference category."
+    ],
+    "step_by_step_solution": "Every row has phone + laptop + tablet = 1 = intercept, reducing rank by 1 and giving X^T X a zero eigenvalue. Adding L2 regularization `lambda * I` (lambda > 0) makes the system strictly positive definite and uniquely solvable; alternatively drop one dummy column when fitting unregularized OLS.",
+    "common_mistakes": [
+      "Adding random noise to features as a hack instead of using L2 regularization or drop='first'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X021-01",
+    "topic_id": "X021",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Explicit inversion costs more FLOPs and introduces extra floating-point rounding error, especially when A has a high condition number.",
+    "common_mistakes": [
+      "Translating textbook `x = A^{-1} b` literally into `np.linalg.inv(A) @ b`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X021-02",
+    "topic_id": "X021",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "From eq 1, y = 5 - 2x. Substituting into eq 2: x + 3(5 - 2x) = 5 => -5x + 15 = 5 => -5x = -10 => x = 2.0 (and y = 1.0).",
+    "common_mistakes": [
+      "Sign error when distributing 3(5 - 2x)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X021-03",
+    "topic_id": "X021",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since X^T X is PSD (eigenvalues >= 0), adding lambda*I shifts every eigenvalue up by +lambda > 0, guaranteeing strict positive definiteness and invertibility.",
+    "common_mistakes": [
+      "Thinking Ridge only works when N > D."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-01",
+    "topic_id": "X022",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "det(S - lam I) = (3 - lam)^2 - 1 = 0 => 3 - lam = +/- 1 => eigenvalues are 4.0 and 2.0; largest is 4.0.",
+    "common_mistakes": [
+      "Forgetting the -1 off-diagonal product and answering 3.0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-02",
+    "topic_id": "X022",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.9,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Total variance = trace = 6 + 3 + 1 = 10. Top 2 capture (6 + 3) / 10 = 9 / 10 = 0.90 (90%).",
+    "common_mistakes": [
+      "Dividing by the largest eigenvalue instead of the sum of all eigenvalues."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-03",
+    "topic_id": "X022",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since W^t v = lambda^t v, any |lambda| > 1 causes exponential blowup over long sequences (and |lambda| < 1 causes exponential vanishing).",
+    "common_mistakes": [
+      "Assuming gradient explosion only comes from large learning rates."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X022-04",
+    "topic_id": "X022",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without centering, (1/N) X^T X is the second-moment matrix E[x x^T] = Cov(x) + mu mu^T, so a large mean vector mu dominates the first eigenvector.",
+    "common_mistakes": [
+      "Skipping mean centering when implementing PCA from scratch."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X023-01",
+    "topic_id": "X023",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "SVD is defined for every real m x n matrix, generalizing spectral decomposition to non-square tabular and text-term matrices.",
+    "common_mistakes": [
+      "Trying to call `np.linalg.eig` on a rectangular feature matrix X."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X023-02",
+    "topic_id": "X023",
+    "grading_mode": "objective_auto",
+    "correct_answer": 25.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "X_c^T X_c = V Sigma^2 V^T, so its eigenvalues are the squared singular values [25.0, 4.0, 1.0]; largest is 25.0.",
+    "common_mistakes": [
+      "Answering 5.0 (forgetting to square the singular value)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X023-03",
+    "topic_id": "X023",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Default `full_matrices=True` allocates a square 50,000 x 50,000 U matrix (~20 GB). Setting `full_matrices=False` reduces U to (50,000, 30) (~12 MB).",
+    "common_mistakes": [
+      "Leaving `full_matrices=True` on tall ML design matrices."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X024-01",
+    "topic_id": "X024",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since lim_{p -> 0+} p * ln(p) = 0, an impossible event (p=0) contributes 0 uncertainty to entropy.",
+    "common_mistakes": [
+      "Evaluating `0.0 * np.log(0.0)` directly in Python without masking p > 0, which produces `nan`!"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X024-02",
+    "topic_id": "X024",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Small weight changes rarely flip a hard 0/1 decision, so the derivative is 0 almost everywhere and undefined at jumps; smooth surrogates like BCE provide continuous gradients.",
+    "common_mistakes": [
+      "Confusing evaluation metrics (accuracy/F1) with differentiable training objectives (log-loss)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X024-03",
+    "topic_id": "X024",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Below h ~ 1e-7 in float64, catastrophic cancellation and rounding dominate truncation error. Use h \u2248 1e-6 for central differences.",
+    "common_mistakes": [
+      "Assuming smaller h always yields better numerical derivatives on a computer."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-01",
+    "topic_id": "X025",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.25,
+    "numeric_tolerance": 0.0001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "sigma'(z) = sigma(z)*(1 - sigma(z)). At z = 0, sigma(0) = 0.5, so sigma'(0) = 0.5 * 0.5 = 0.25.",
+    "common_mistakes": [
+      "Answering 0.5 (the value of sigma(0) rather than its derivative)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-02",
+    "topic_id": "X025",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "f'(w) = 6*w - 10. At w = 2: f'(2) = 6(2) - 10 = 12 - 10 = 2.0.",
+    "common_mistakes": [
+      "Forgetting to drop the constant +4 or multiplying by the wrong exponent."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-03",
+    "topic_id": "X025",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Every sigmoid layer scales backpropagated gradients by <= 0.25 (and much less when saturated), causing early-layer gradients to vanish exponentially with depth.",
+    "common_mistakes": [
+      "Thinking vanishing gradients only occur when weights are zero."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X025-04",
+    "topic_id": "X025",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "f(2.5) = 6.25, f(1.5) = 2.25. (6.25 - 2.25) / (2 * 0.5) = 4.0 / 1.0 = 4.0 (exact for any quadratic because O(h^2) term is zero!).",
+    "common_mistakes": [
+      "Dividing by h = 0.5 instead of 2h = 1.0, giving 8.0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X026-01",
+    "topic_id": "X026",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "d/dp [-p * ln(p)] = -(1 * ln(p) + p * (1/p)) = -(ln(p) + 1).",
+    "common_mistakes": [
+      "Multiplying individual derivatives -(1)*(1/p) = -1/p."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X026-02",
+    "topic_id": "X026",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By the product rule, f'(x) = 1*e^x + x*e^x = (1 + x)e^x. At x = 0: f'(0) = (1 + 0)*1 = 1.0.",
+    "common_mistakes": [
+      "Evaluating x*e^x at 0 = 0 instead of differentiating first."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X026-03",
+    "topic_id": "X026",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.5,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "J'(w) = (w - 3) + 1.0*w = 2w - 3 = 0 => w* = 1.5 (L2 regularization shrinks the unregularized optimum 3.0 halfway toward 0).",
+    "common_mistakes": [
+      "Forgetting the derivative of the regularization term."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-01",
+    "topic_id": "X027",
+    "grading_mode": "objective_auto",
+    "correct_answer": 12.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Outer derivative: 2*(2w + 1). Inner derivative: 2. Product: 4*(2w + 1). At w = 1: 4*(3) = 12.0.",
+    "common_mistakes": [
+      "Forgetting the inner derivative factor 2 and answering 6.0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-02",
+    "topic_id": "X027",
+    "grading_mode": "objective_auto",
+    "correct_answer": -8.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "z = 1, a = 1. dL/da = (1 - 3) = -2; da/dz = 2z = 2; dz/dw = x = 2. Product = (-2)*(2)*(2) = -8.0.",
+    "common_mistakes": [
+      "Missing one of the three local factors in the chain product."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-03",
+    "topic_id": "X027",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because x flows into y along two paths (identity path with slope 1 and residual path F(x)), the multivariable chain rule sums both paths: dL/dy * (1 + F'(x)), creating a direct gradient highway.",
+    "common_mistakes": [
+      "Multiplying branch gradients instead of adding them."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X027-04",
+    "topic_id": "X027",
+    "grading_mode": "objective_auto",
+    "correct_answer": 7.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "dL/du * du/dx = 1 * (2x) = 4; dL/dv * dv/dx = 1 * 3 = 3. Total dL/dx = 4 + 3 = 7.0.",
+    "common_mistakes": [
+      "Overwriting x's gradient with the last branch instead of accumulating (`+=`) across fan-out branches."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X028-01",
+    "topic_id": "X028",
+    "grading_mode": "objective_auto",
+    "correct_answer": 60.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Holding y constant: df/dx = 6*x*y + 0. At (2, 5): 6 * 2 * 5 = 60.0.",
+    "common_mistakes": [
+      "Differentiating 4*y as 4 instead of 0 when differentiating with respect to x."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X028-02",
+    "topic_id": "X028",
+    "grading_mode": "objective_auto",
+    "correct_answer": -2.5,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "w0 + 2*w1 - 5 = 1 + 3 - 5 = -1. df/dw1 = 2*(-1)*2 + w1 = -4 + 1.5 = -2.5.",
+    "common_mistakes": [
+      "Omitting the chain-rule factor 2 from 2*w1 inside the square."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X028-03",
+    "topic_id": "X028",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Equality of mixed partials guarantees H = H^T for any smooth loss, enabling symmetric solvers (`eigh`, Cholesky).",
+    "common_mistakes": [
+      "Assuming mixed partials depend on differentiation order for smooth losses."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-01",
+    "topic_id": "X029",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "grad f(x, y) = [2x, 6y]^T. At (2, 1), grad f = [4, 6]^T, so first coordinate is 4.0.",
+    "common_mistakes": [
+      "Evaluating f(2, 1) = 7 instead of its partial derivative."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-02",
+    "topic_id": "X029",
+    "grading_mode": "objective_auto",
+    "correct_answer": 7.2,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "D_u f = 4.0(0.6) + 6.0(0.8) = 2.4 + 4.8 = 7.2.",
+    "common_mistakes": [
+      "Returning the elementwise vector [2.4, 4.8] instead of the scalar dot product."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-03",
+    "topic_id": "X029",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The steepest local descent direction is uniquely opposite to the gradient vector (even though it only points straight at the global minimum on circular bowls!).",
+    "common_mistakes": [
+      "Confusing steepest local descent with pointing directly at the global minimum."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X029-04",
+    "topic_id": "X029",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "High condition number (kappa=100) makes -grad nearly perpendicular to the valley floor; fix via feature standardization (train-only) and momentum / L-BFGS / Adam preconditioning.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Explains that the gradient is dominated by the steep w2 axis, causing zig-zagging across the narrow canyon while moving slowly along w1.",
+      "Recommends train-only feature standardization to make contours more spherical.",
+      "Recommends momentum, Adam, or second-order L-BFGS preconditioning."
+    ],
+    "step_by_step_solution": "When curvature differs by 100x across axes, a step size small enough not to diverge along w2 barely moves along w1. Standardizing features on training folds equalizes scales, and momentum/L-BFGS dampens oscillations.",
+    "common_mistakes": [
+      "Increasing the learning rate to move faster along w1, which causes immediate divergence along w2."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X030-01",
+    "topic_id": "X030",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Entry J_{ij} = dF_i / dx_j has m=16 output rows and n=64 input columns -> shape (16, 64).",
+    "common_mistakes": [
+      "Swapping rows and columns to (64, 16)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X030-02",
+    "topic_id": "X030",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.25,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Softmax Jacobian diagonal entry is p_0*(1 - p_0) = 0.5 * 0.5 = 0.25 (and off-diagonal is -p_0*p_1 = -0.25).",
+    "common_mistakes": [
+      "Reporting p_0 = 0.5 instead of p_0*(1 - p_0)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X030-03",
+    "topic_id": "X030",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Reverse-mode autodiff propagates scalar loss gradients backward via O(K) VJPs, avoiding catastrophic O(K^2) memory.",
+    "common_mistakes": [
+      "Trying to build explicit dense Jacobians inside custom backward functions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-01",
+    "topic_id": "X031",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "df/dx = 4x + 2y; differentiating with respect to y yields d^2 f/(dx dy) = 2.0.",
+    "common_mistakes": [
+      "Confusing the coefficient 2 of x^2 (whose second derivative is 4) with the mixed term 2xy (whose mixed partial is 2)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-02",
+    "topic_id": "X031",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.16,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "dL/dz = p - y; d^2L/dz^2 = dp/dz = p(1 - p) = 0.2 * 0.8 = 0.16.",
+    "common_mistakes": [
+      "Using p_i = 0.2 or (p_i - y_i)^2 instead of p_i(1 - p_i)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-03",
+    "topic_id": "X031",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Mixed positive and negative eigenvalues mean f curves upward along two eigenvectors and downward along the third \u2014 a saddle point.",
+    "common_mistakes": [
+      "Calling it a local minimum because the majority of eigenvalues are positive."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X031-04",
+    "topic_id": "X031",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "f'(0) = -12, f''(0) = 6. x_1 = 0 - (-12)/6 = +2.0 \u2014 landing directly on the exact global minimum in one step.",
+    "common_mistakes": [
+      "Forgetting the minus sign in x_0 - f'/f'' and getting -2.0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X032-01",
+    "topic_id": "X032",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Convexity rules out non-global local minima and saddles, making every stationary point a global minimizer.",
+    "common_mistakes": [
+      "Assuming grad = 0 guarantees a global minimum on non-convex MLPs."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X032-02",
+    "topic_id": "X032",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "f'(x) = 3*x^2 - 12 = 0 => x^2 = 4 => x = +2.0 (where f''(2) = 12 > 0, local minimum) and x = -2.0 (local maximum).",
+    "common_mistakes": [
+      "Solving 3x - 12 = 0 -> x = 4 instead of 3x^2 - 12 = 0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X032-03",
+    "topic_id": "X032",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "On a closed bounded domain, optima can occur at boundary endpoints even when the interior gradient is never zero (critical in probability/weight-simplex constraints).",
+    "common_mistakes": [
+      "Assuming optima only exist where f'(w) = 0."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X033-01",
+    "topic_id": "X033",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.22,
+    "numeric_tolerance": 0.0001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "1 + 0.2 + 0.5*(0.04) = 1.2 + 0.02 = 1.22 (exact e^{0.2} = 1.221403, error only 0.0014).",
+    "common_mistakes": [
+      "Dropping the 0.5 factor and computing 1 + 0.2 + 0.04 = 1.24."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X033-02",
+    "topic_id": "X033",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The 2nd-order Taylor expansion turns arbitrary smooth losses (log-loss, Huber, Poisson) into a unified weighted quadratic problem with closed-form leaf weights and split gains.",
+    "common_mistakes": [
+      "Thinking GBDT only uses 1st-order residuals like basic L2 boosting."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X033-03",
+    "topic_id": "X033",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Damped Newton / line search / L-BFGS / GBDT shrinkage keep steps within the trust region where the quadratic approximation tracks the true loss.",
+    "common_mistakes": [
+      "Applying undamped Newton steps blindly far from convergence."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X034-01",
+    "topic_id": "X034",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A PDF only needs p(x) >= 0 and total area int p(x) dx = 1; narrow distributions routinely have density heights >> 1.",
+    "common_mistakes": [
+      "Confusing density height p(x) with probability P(X = x)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X034-02",
+    "topic_id": "X034",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.65,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Segment 1: 0.5*(0.0 + 0.8)*(0.5 - 0.0) = 0.20. Segment 2: 0.5*(0.8 + 1.0)*(1.0 - 0.5) = 0.45. Total ROC-AUC = 0.20 + 0.45 = 0.65.",
+    "common_mistakes": [
+      "Using rectangle rule instead of trapezoid rule."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X034-03",
+    "topic_id": "X034",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Step-wise Average Precision aggregates ties at unique thresholds without optimistic linear interpolation across precision drops.",
+    "common_mistakes": [
+      "Calling `np.trapezoid(precision, recall)` and over-reporting PR-AUC on sparse thresholds."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X035-01",
+    "topic_id": "X035",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0,
+    "numeric_tolerance": 0.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By the Fundamental Theorem of Calculus, P(X = 3.0) = int_3^3 p(t) dt = F(3) - F(3) = 0.0 for any continuous distribution.",
+    "common_mistakes": [
+      "Confusing P(X = 3.0) with the density height p(3.0)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X035-02",
+    "topic_id": "X035",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.5,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "F(ln 2) = 1 - e^{-ln 2} = 1 - 0.5 = 0.5; F(0) = 0. Therefore P(0 <= X <= ln 2) = 0.5 (so ln 2 \u2248 0.693 is the median!).",
+    "common_mistakes": [
+      "Evaluating e^{ln 2} = 2 instead of e^{-ln 2} = 0.5."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X035-03",
+    "topic_id": "X035",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "P(F^{-1}(U) <= x) = P(U <= F(x)) = F(x), proving X = F^{-1}(U) follows the exact target distribution F.",
+    "common_mistakes": [
+      "Applying F(U) instead of the inverse CDF F^{-1}(U)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X036-01",
+    "topic_id": "X036",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The local volume scaling of the mapping $g$ is $|\\det J_g(u)|$, so $dx = |\\det J_g(u)|\\,du$.",
+    "common_mistakes": [
+      "Omitting the absolute value around the Jacobian determinant."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X036-02",
+    "topic_id": "X036",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Inner integral: $\\int_0^2 x y\\,dy = x [y^2/2]_0^2 = 2x$. Outer integral: $\\int_0^1 2x\\,dx = [x^2]_0^1 = 1.0$.",
+    "common_mistakes": [
+      "Swapping limits of $x$ and $y$ without swapping $dx$ and $dy$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X036-03",
+    "topic_id": "X036",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Tensor-product grids suffer the curse of dimensionality ($m^{30}$ points), whereas Monte Carlo convergence $O(N^{-1/2})$ is dimension-independent.",
+    "common_mistakes": [
+      "Confusing convergence rate in $N$ with dimension scaling."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X037-01",
+    "topic_id": "X037",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "An outcome is not in $A \\cup B$ iff it is neither in $A$ nor in $B$, i.e. $A^c \\cap B^c$.",
+    "common_mistakes": [
+      "Keeping the union operator instead of flipping union to intersection."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X037-02",
+    "topic_id": "X037",
+    "grading_mode": "objective_auto",
+    "correct_answer": 15.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$|A \\cup B| = 60 + 45 - 20 = 85$, so $|(A \\cup B)^c| = 100 - 85 = 15$.",
+    "common_mistakes": [
+      "Forgetting to subtract the overlap of 20 users."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X037-03",
+    "topic_id": "X037",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Mutually exclusive events with positive probabilities satisfy $P(A \\cap B)=0 \\neq P(A)P(B)=0.12$, so they are strongly dependent.",
+    "common_mistakes": [
+      "Equating 'mutually exclusive' with 'independent'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X038-01",
+    "topic_id": "X038",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.7,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By inclusion-exclusion, $P(A \\cup B) = 0.55 + 0.35 - 0.20 = 0.70$.",
+    "common_mistakes": [
+      "Adding $0.55 + 0.35 = 0.90$ without subtracting the intersection."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X038-02",
+    "topic_id": "X038",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.05,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By Boole's union bound, $P(\\bigcup_{i=1}^5 A_i) \\le \\sum_{i=1}^5 P(A_i) = 5 \\times 0.01 = 0.05$.",
+    "common_mistakes": [
+      "Assuming independence and computing $1 - 0.99^5$ when dependence is unknown."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X038-03",
+    "topic_id": "X038",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Multiplication $P(A \\cap B)=P(A)P(B)$ holds only for independent events, not as a general probability axiom.",
+    "common_mistakes": [
+      "Confusing independence with a universal probability axiom."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X039-01",
+    "topic_id": "X039",
+    "grading_mode": "objective_auto",
+    "correct_answer": 120.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\binom{10}{3} = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$.",
+    "common_mistakes": [
+      "Computing permutations $10 \\times 9 \\times 8 = 720$ instead of combinations."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X039-02",
+    "topic_id": "X039",
+    "grading_mode": "objective_auto",
+    "correct_answer": 120.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Order matters, so $P(6, 3) = 6 \\times 5 \\times 4 = 120$.",
+    "common_mistakes": [
+      "Dividing by $3!$ when slate ranking order matters."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X039-03",
+    "topic_id": "X039",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Converting $1000!$ to `float64` overflows to `inf` while $0.5^{1000}$ underflows near zero; log-space addition via `gammaln` avoids both.",
+    "common_mistakes": [
+      "Assuming Python's arbitrary-precision int prevents float64 overflow after division/multiplication."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-01",
+    "topic_id": "X040",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.3,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$P(A \\mid B) = P(A \\cap B) / P(B) = 0.18 / 0.60 = 0.30$.",
+    "common_mistakes": [
+      "Dividing by $P(A)$ instead of $P(B)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-02",
+    "topic_id": "X040",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0376,
+    "numeric_tolerance": 1e-05,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By Law of Total Probability: $0.90(0.02) + 0.02(0.98) = 0.018 + 0.0196 = 0.0376$.",
+    "common_mistakes": [
+      "Forgetting to weight FPR by $P(Y=0)=0.98$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-03",
+    "topic_id": "X040",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.4787,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Precision = $P(Y=1 \\cap \\hat{Y}=1)/P(\\hat{Y}=1) = 0.018 / 0.0376 \\approx 0.4787$.",
+    "common_mistakes": [
+      "Reporting recall (0.90) as precision."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X040-04",
+    "topic_id": "X040",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The chain rule of probability factors any joint distribution sequentially into conditional next-token distributions.",
+    "common_mistakes": [
+      "Assuming tokens are independent, which gives the product of unconditional probabilities."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X041-01",
+    "topic_id": "X041",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Independence means the joint probability factors into the product of marginals: $P(A \\cap B) = P(A)P(B)$.",
+    "common_mistakes": [
+      "Confusing disjointness ($P(A\\cap B)=0$) with independence."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X041-02",
+    "topic_id": "X041",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By symmetry $\\mathbb{E}[X]=0$ and $\\mathbb{E}[X^3]=0$, so $\\text{Cov}(X, X^2)=0$, yet $Y$ is completely determined by $X$.",
+    "common_mistakes": [
+      "Assuming zero covariance implies statistical independence."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X041-03",
+    "topic_id": "X041",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Positive within-user correlation reduces effective sample size; naive i.i.d. variance formulas underestimate true variance and yield overly optimistic $p$-values.",
+    "common_mistakes": [
+      "Assuming more rows always reduce standard error even when rows are correlated repeats."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-01",
+    "topic_id": "X042",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "True positives = 0.96 * 0.005 = 0.0048. False positives = 0.04 * 0.995 = 0.0398. Precision P(Defect | +) = 0.0048 / (0.0048 + 0.0398) = 10.76%. The large negative base rate (99.5%) multiplies the 4% FPR into more than 8x as many false positives as true positives.",
+    "common_mistakes": [
+      "Equating sensitivity P(+ | Defect) with precision P(Defect | +) (base-rate fallacy)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-02",
+    "topic_id": "X042",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.2687,
+    "numeric_tolerance": 0.0005,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Numerator: P(+ | Phish)*P(Phish) = 0.90 * 0.02 = 0.018. False alarms: P(+ | Legit)*P(Legit) = 0.05 * 0.98 = 0.049. Total P(+) = 0.018 + 0.049 = 0.067. Posterior = 0.018 / 0.067 = 0.268657 -> 0.2687.",
+    "common_mistakes": [
+      "Forgetting to multiply FPR by P(Legit)=0.98 and using 0.05 directly in the denominator."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-03",
+    "topic_id": "X042",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.625,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Conjugate update: Beta(alpha + k, beta + n - k) = Beta(2 + 3, 2 + 1) = Beta(5, 3). Posterior mean = 5 / (5 + 3) = 5 / 8 = 0.625 (shrunk from raw 0.75 toward the 0.50 prior).",
+    "common_mistakes": [
+      "Adding n instead of (n - k) to beta, producing Beta(5, 6)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X042-04",
+    "topic_id": "X042",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Prior-odds log-odds offset adjustment under label-shift assumption.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Correctly states log-odds shift: logit(p_prod) = logit(p_train) + ln(pi_prod/(1-pi_prod)) - ln(pi_train/(1-pi_train)).",
+      "Identifies the label-shift assumption: class-conditional distributions P(X | Y) must remain unchanged between train and production.",
+      "Notes that if P(X | Y) also drifted, prior adjustment alone is insufficient."
+    ],
+    "step_by_step_solution": "By Bayes' theorem, posterior odds = likelihood ratio * prior odds. If P(X | Y) is invariant (pure label/prior shift), multiplying predicted odds by [pi_prod/(1-pi_prod)] / [pi_train/(1-pi_train)] yields calibrated production probabilities. In log-odds space this is a constant intercept shift.",
+    "common_mistakes": [
+      "Multiplying probabilities directly by pi_prod / pi_train instead of adjusting odds, which can produce values > 1."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-01",
+    "topic_id": "X043",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.375,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\int_0^2 c x^2\\,dx = c(8/3) = 1 \\implies c = 3/8 = 0.375$.",
+    "common_mistakes": [
+      "Forgetting to divide by $3$ when integrating $x^2$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-02",
+    "topic_id": "X043",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.875,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$F_X(2) - F_X(1) = 2^3/8 - 1^3/8 = 1 - 0.125 = 0.875$.",
+    "common_mistakes": [
+      "Evaluating $f_X(2) - f_X(1)$ instead of $F_X(2) - F_X(1)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-03",
+    "topic_id": "X043",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The density is $1 / (0.25 - 0) = 4.0$ (valid since integral is 1), while any exact single point has probability 0 for a continuous RV.",
+    "common_mistakes": [
+      "Thinking a PDF must be bounded by 1."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X043-04",
+    "topic_id": "X043",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$P(F_X^{-1}(U) \\le x) = P(U \\le F_X(x)) = F_X(x)$, which is the inverse-CDF sampling theorem.",
+    "common_mistakes": [
+      "Applying $F_X(U)$ instead of $F_X^{-1}(U)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-01",
+    "topic_id": "X044",
+    "grading_mode": "objective_auto",
+    "correct_answer": 30.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By linearity of expectation (no independence needed): $2(4) - 5(-3) + 7 = 8 + 15 + 7 = 30$.",
+    "common_mistakes": [
+      "Thinking correlation prevents computing $\\mathbb{E}[2X - 5Y]$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-02",
+    "topic_id": "X044",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.2,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Set $15(1-p) = 60p \\implies 15 = 75p \\implies p^* = 15/75 = 0.20$.",
+    "common_mistakes": [
+      "Computing $C_{\\text{FN}} / (C_{\\text{FP}} + C_{\\text{FN}}) = 0.80$ instead of $C_{\\text{FP}} / (C_{\\text{FP}} + C_{\\text{FN}})$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-03",
+    "topic_id": "X044",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since $\\log$ is strictly concave, $\\mathbb{E}[\\log X] < \\log(\\mathbb{E}[X])$.",
+    "common_mistakes": [
+      "Reversing the inequality direction between convex and concave functions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X044-04",
+    "topic_id": "X044",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Each uniformly sampled item satisfies $\\mathbb{E}[\\nabla \\ell_i] = \\frac{1}{N}\\sum_j \\nabla \\ell_j = \\nabla L$, and averaging $B$ of them preserves expectation by linearity.",
+    "common_mistakes": [
+      "Thinking unbiasedness requires convexity or large batch size."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-01",
+    "topic_id": "X045",
+    "grading_mode": "objective_auto",
+    "correct_answer": 45.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{Var}(3X - 10) = 3^2 \\text{Var}(X) = 9 \\times 5 = 45$ (constant shift $-10$ has zero effect on variance).",
+    "common_mistakes": [
+      "Multiplying by 3 instead of $3^2$, or subtracting 10."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-02",
+    "topic_id": "X045",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.65,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{Var}(\\bar{f}) = \\rho \\sigma^2 + \\frac{1-\\rho}{B}\\sigma^2 = 0.25(2) + \\frac{0.75}{10}(2) = 0.50 + 0.15 = 0.65$.",
+    "common_mistakes": [
+      "Dividing $2.0$ by $10$ and ignoring pairwise correlation $\\rho$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-03",
+    "topic_id": "X045",
+    "grading_mode": "objective_auto",
+    "correct_answer": 7.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Using the sum-of-variance identity $\\text{Var}(X+Y) = \\text{Var}(X) + \\text{Var}(Y) + 2\\text{Cov}(X,Y) = 4 + 9 + 2(-3) = 7$.",
+    "common_mistakes": [
+      "Forgetting the factor of 2 on covariance."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X045-04",
+    "topic_id": "X045",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "When $x = 10^9 + \\epsilon$, both $\\overline{x^2}$ and $\\bar{x}^2$ are $\\approx 10^{18}$, wiping out float64's 15-17 digits of precision on subtraction.",
+    "common_mistakes": [
+      "Assuming algebraically equivalent formulas have identical floating-point accuracy."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-01",
+    "topic_id": "X046",
+    "grading_mode": "objective_auto",
+    "correct_answer": 16.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{Var}(X) = np(1-p) = 100 \\times 0.2 \\times 0.8 = 16.0$.",
+    "common_mistakes": [
+      "Computing $np = 20$ (the mean) instead of $np(1-p)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-02",
+    "topic_id": "X046",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.25,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\hat{p}_{\\text{MLE}} = k / n = 10 / 40 = 0.25$.",
+    "common_mistakes": [
+      "Using $(k+1)/(n+2)$ (which is Laplace/Beta(1,1) posterior mean, not MLE)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-03",
+    "topic_id": "X046",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For one-hot label $y$ and softmax probabilities $p$, $-\\sum_k y_k \\log p_k$ is the exact negative log-likelihood of a Categorical($p$) distribution.",
+    "common_mistakes": [
+      "Thinking softmax maximizes squared error."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X046-04",
+    "topic_id": "X046",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Heterogeneous account click probabilities inflate variance beyond $np(1-p)$; Beta-Binomial explicitly models random $p$ across accounts.",
+    "common_mistakes": [
+      "Ignoring overdispersion and trusting narrow Binomial confidence intervals."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-01",
+    "topic_id": "X047",
+    "grading_mode": "objective_auto",
+    "correct_answer": 13.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For independent RVs, $\\text{Var}(X - Y) = \\text{Var}(X) + (-1)^2\\text{Var}(Y) = 4 + 9 = 13$.",
+    "common_mistakes": [
+      "Subtracting variances $4 - 9 = -5$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-02",
+    "topic_id": "X047",
+    "grading_mode": "objective_auto",
+    "correct_answer": 9.488,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\mathbb{E}[Y] = e^{\\mu + \\sigma^2/2} = e^{2.0 + 0.25} = e^{2.25} \\approx 9.4877$.",
+    "common_mistakes": [
+      "Computing $e^{2.0} \\approx 7.389$ (the median, not the mean)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-03",
+    "topic_id": "X047",
+    "grading_mode": "objective_auto",
+    "correct_answer": 7.389,
+    "numeric_tolerance": 0.01,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since $\\exp$ is strictly monotonic, $\\text{Median}(e^X) = e^{\\text{Median}(X)} = e^{2.0} \\approx 7.3891$.",
+    "common_mistakes": [
+      "Adding $\\sigma^2/2$ when computing the median."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X047-04",
+    "topic_id": "X047",
+    "grading_mode": "rubric_human_review",
+    "correct_answer": "Naive exp(y_hat) estimates conditional medians, underestimating conditional means by factor exp(sigma^2/2); fix via parametric exp(y_hat + sigma^2/2) or Duan's non-parametric smearing.",
+    "numeric_tolerance": null,
+    "evaluation_criteria": [
+      "Identifies that exp(y_hat) estimates the median rather than the mean due to Jensen's inequality / Lognormal skewness.",
+      "Gives the parametric Gaussian-error correction exp(y_hat + 0.5 * sigma_hat^2) (here exp(0.18) ~ 1.197x).",
+      "Gives Duan's non-parametric smearing estimator mean(exp(r_i)) * exp(y_hat) when log-residuals are non-Gaussian."
+    ],
+    "step_by_step_solution": "By Jensen's inequality, $E[e^{\\epsilon}] > e^{E[\\epsilon]} = 1$. Under Gaussian log-residuals $\\epsilon \\sim N(0, \\sigma^2)$, $E[Y|x] = e^{\\hat{y} + \\hat{\\sigma}^2/2}$. If log-residuals are non-normal, multiply $e^{\\hat{y}}$ by Duan's smearing factor $\\frac{1}{n}\\sum_i e^{r_i}$ computed on training residuals.",
+    "common_mistakes": [
+      "Assuming log-transforming back with exp() is unbiased for expected totals."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X048-01",
+    "topic_id": "X048",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.25,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Inter-arrival time is $\\text{Exponential}(\\lambda=4)$, whose mean is $1/\\lambda = 0.25$ minutes.",
+    "common_mistakes": [
+      "Reporting $\\lambda = 4$ instead of $1/\\lambda$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X048-02",
+    "topic_id": "X048",
+    "grading_mode": "objective_auto",
+    "correct_answer": 8.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$K_1 + K_2 \\sim \\text{Poisson}(3 + 5 = 8)$, whose variance equals its rate $\\lambda = 8$.",
+    "common_mistakes": [
+      "Squaring rates ($3^2 + 5^2$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X048-03",
+    "topic_id": "X048",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Having already waited $s$ units without an event does not change the remaining waiting-time distribution.",
+    "common_mistakes": [
+      "Thinking a longer wait makes an arrival 'overdue' under a memoryless process."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X049-01",
+    "topic_id": "X049",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{SE}(\\bar{X}_n) = \\sigma / \\sqrt{n} = 20 / 10 = 2.0$.",
+    "common_mistakes": [
+      "Dividing by $n = 100$ instead of $\\sqrt{n} = 10$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X049-02",
+    "topic_id": "X049",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Width scales as $1/\\sqrt{n}$; halving width requires $\\sqrt{n_{\\text{new}}} = 2\\sqrt{n} \\implies n_{\\text{new}} = 4n$.",
+    "common_mistakes": [
+      "Answering 2x instead of 4x."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X049-03",
+    "topic_id": "X049",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Classical CLT holds for any i.i.d. distribution with finite mean and finite variance, even strongly skewed or discrete ones.",
+    "common_mistakes": [
+      "Thinking raw data must be Gaussian for CLT to apply."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X050-01",
+    "topic_id": "X050",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Estimating $\\bar{x}$ uses 1 degree of freedom and minimizes $\\sum (x_i - c)^2$, making $\\mathbb{E}[\\sum (x_i-\\bar{x})^2] = (n-1)\\sigma^2$.",
+    "common_mistakes": [
+      "Thinking `ddof=1` makes $s$ (std dev) strictly unbiased too (it makes $s^2$ unbiased; $s$ is slightly downward biased by Jensen's inequality)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X050-02",
+    "topic_id": "X050",
+    "grading_mode": "objective_auto",
+    "correct_answer": 6.6667,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Mean is 5. Squared deviations: $(-3)^2 + (-1)^2 + 1^2 + 3^2 = 20$. Dividing by $n-1 = 3$ gives $20/3 \\approx 6.6667$.",
+    "common_mistakes": [
+      "Dividing by $n=4$ to get $5.0$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X050-03",
+    "topic_id": "X050",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "NumPy uses `ddof=0` (population/MLE variance) by default, whereas Pandas uses `ddof=1` (Bessel-corrected sample variance) by default.",
+    "common_mistakes": [
+      "Assuming NumPy and Pandas `.var()` return identical numbers on small arrays."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X051-01",
+    "topic_id": "X051",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The middle (4th of 7) value is $4.0$, completely unaffected by the outlier $1000$.",
+    "common_mistakes": [
+      "Computing the mean ($145.86$) instead of the median."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X051-02",
+    "topic_id": "X051",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Extreme outliers inflate standard deviation and shift the mean, compressing all typical values into a narrow band under `StandardScaler`.",
+    "common_mistakes": [
+      "Thinking `RobustScaler` removes outliers from the dataset."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X051-03",
+    "topic_id": "X051",
+    "grading_mode": "objective_auto",
+    "correct_answer": 13.49,
+    "numeric_tolerance": 0.05,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$q_{0.75} - q_{0.25} = (0.6745 - (-0.6745)) \\times 10 \\approx 13.49$.",
+    "common_mistakes": [
+      "Confusing IQR with $\\pm 1\\sigma$ ($2\\sigma = 20$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X052-01",
+    "topic_id": "X052",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A box plot only displays 5 quantile summaries and outlier points, so a U-shaped bimodal distribution can look identical to a unimodal one.",
+    "common_mistakes": [
+      "Assuming a symmetric box plot implies a bell-shaped unimodal distribution."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X052-02",
+    "topic_id": "X052",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Extreme positive values in the right tail pull the mean upward above the median and yield positive skewness.",
+    "common_mistakes": [
+      "Reversing the direction of skewness relative to the tail."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X052-03",
+    "topic_id": "X052",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$n^{-1/3} = 1000^{-1/3} = 0.1$, so $h = 2 \\times 5.0 \\times 0.1 = 1.0$.",
+    "common_mistakes": [
+      "Using $n^{-1/2}$ instead of $n^{-1/3}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X053-01",
+    "topic_id": "X053",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because approval probability depends on applicant risk, the labeled training set is a non-random selected subset of the scoring population.",
+    "common_mistakes": [
+      "Thinking larger historical approved volume resolves selection bias."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X053-02",
+    "topic_id": "X053",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$w_B = 1 / 0.25 = 4.0$ (each observed group-B unit represents 4 population units).",
+    "common_mistakes": [
+      "Weighting by $e(x) = 0.25$ instead of $1/e(x) = 4.0$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X053-03",
+    "topic_id": "X053",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Near-zero propensities create extreme weights $1/e(x)$, letting a handful of noisy observations dominate the estimate.",
+    "common_mistakes": [
+      "Assuming unbiasedness guarantees low variance."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X054-01",
+    "topic_id": "X054",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because $\\hat{\\theta}_n$ is a function of random data, it is itself a random variable with a distribution across repeated draws.",
+    "common_mistakes": [
+      "Confusing the distribution of raw data $X$ with the distribution of $\\hat{\\theta}_n$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X054-02",
+    "topic_id": "X054",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\mathbb{E}[X_1] = \\mu$ (unbiased), but $\\text{Var}(X_1) = \\sigma^2$ never shrinks as $n \\to \\infty$, so it is NOT consistent.",
+    "common_mistakes": [
+      "Assuming every unbiased estimator is automatically consistent."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X054-03",
+    "topic_id": "X054",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "For Gaussian data, $\\text{Var}(\\text{median}) \\approx \\frac{\\pi}{2}\\frac{\\sigma^2}{n} \\approx 1.57\\,\\text{Var}(\\bar{X})$.",
+    "common_mistakes": [
+      "Assuming robustness always implies lower variance on clean Gaussian data."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-01",
+    "topic_id": "X055",
+    "grading_mode": "objective_auto",
+    "correct_answer": 25.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{MSE} = \\text{Bias}^2 + \\text{Var} = (-3)^2 + 16 = 9 + 16 = 25.0$.",
+    "common_mistakes": [
+      "Adding raw bias ($-3 + 16 = 13$) instead of squared bias."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-02",
+    "topic_id": "X055",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.5,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\text{Bias} = 0.5(3) - 3 = -1.5 \\implies \\text{Bias}^2 = 2.25$. $\\text{Var} = 0.5^2(9) = 2.25$. $\\text{MSE} = 2.25 + 2.25 = 4.5$ (half of the unbiased MSE of 9!).",
+    "common_mistakes": [
+      "Forgetting to square $0.5$ in the variance term."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-03",
+    "topic_id": "X055",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Even the true Bayes-optimal function $f(x)$ suffers expected squared error $\\sigma_\\epsilon^2$ due to inherent target noise.",
+    "common_mistakes": [
+      "Thinking a flexible enough model can drive test MSE to zero on noisy data."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X055-04",
+    "topic_id": "X055",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Collinearity explodes OLS variance $(X^TX)^{-1}$; L2 shrinkage stabilizes small singular values, trading tiny bias for huge variance reduction.",
+    "common_mistakes": [
+      "Assuming unbiased OLS must beat regularized estimators on test error."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X056-01",
+    "topic_id": "X056",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "In frequentist inference, the true parameter is fixed and the 95% confidence level refers to the long-run coverage rate of the interval construction procedure.",
+    "common_mistakes": [
+      "Treating a realized frequentist CI as a Bayesian posterior probability statement about the parameter."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X056-02",
+    "topic_id": "X056",
+    "grading_mode": "objective_auto",
+    "correct_answer": 51.96,
+    "numeric_tolerance": 0.0001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Standard error is $10/\\sqrt{100} = 1.0$. Upper bound is $50.0 + 1.96(1.0) = 51.96$.",
+    "common_mistakes": [
+      "Using $\\sigma$ instead of $\\sigma/\\sqrt{n}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X056-03",
+    "topic_id": "X056",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "When $\\hat{p}=0$, $\\sqrt{\\hat{p}(1-\\hat{p})/n}=0$, collapsing the Wald interval to width zero; Wilson or Clopper-Pearson intervals give valid positive upper bounds.",
+    "common_mistakes": [
+      "Trusting zero-width Wald intervals on rare events."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X057-01",
+    "topic_id": "X057",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Product treatments frequently alter both mean and variance; Welch's $t$-test remains valid under unequal variances and unequal sample sizes.",
+    "common_mistakes": [
+      "Assuming equal variance holds in A/B experiments."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X057-02",
+    "topic_id": "X057",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Repeated peeking gives multiple chances for random noise to cross the $\\alpha=0.05$ threshold, inflating Type I error well above the nominal 5%.",
+    "common_mistakes": [
+      "Treating fixed-horizon $p$-values as valid under continuous monitoring."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X057-03",
+    "topic_id": "X057",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "McNemar's test exploits pairing by testing whether discordant counts ($n_{01}$ vs $n_{10}$) differ significantly, giving much higher power than an unpaired test.",
+    "common_mistakes": [
+      "Using an unpaired test on paired model predictions."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X058-01",
+    "topic_id": "X058",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A $p$-value is strictly $P(|T| \\ge |t_{\\text{obs}}| \\mid H_0)$, a conditional probability of data given $H_0$, never $P(H_0 \\mid \\text{data})$.",
+    "common_mistakes": [
+      "Reading $p=0.04$ as a 4% probability that $H_0$ is true."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X058-02",
+    "topic_id": "X058",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0025,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Bonferroni divides $\\alpha$ by the number of tests $m$: $0.05 / 20 = 0.0025$.",
+    "common_mistakes": [
+      "Multiplying $0.05 \\times 20$ instead of dividing."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X058-03",
+    "topic_id": "X058",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Massive $n$ drives standard errors near zero, making trivial effects statistically significant; decisions require comparing effect size and CI against business costs.",
+    "common_mistakes": [
+      "Conflating small $p$-value with large practical effect size."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X059-01",
+    "topic_id": "X059",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.85,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Statistical power is $1 - \\beta = 1 - 0.15 = 0.85$ (85% chance of detecting the specified effect).",
+    "common_mistakes": [
+      "Confusing power with $1 - \\alpha$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X059-02",
+    "topic_id": "X059",
+    "grading_mode": "objective_auto",
+    "correct_answer": 400.0,
+    "numeric_tolerance": 10.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$n \\approx 16 \\times 5^2 / 1^2 = 16 \\times 25 = 400$ users per arm.",
+    "common_mistakes": [
+      "Forgetting to square $\\sigma$ or $\\Delta$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X059-03",
+    "topic_id": "X059",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because required $n \\propto \\sigma^2$, regressing out pre-experiment variance directly reduces $\\sigma^2$ and increases power for the same sample size.",
+    "common_mistakes": [
+      "Thinking CUPED uses post-treatment features (which would introduce bias!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X060-01",
+    "topic_id": "X060",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.368,
+    "numeric_tolerance": 0.005,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$(1 - 1/n)^n \\to e^{-1} \\approx 0.3679$ of original observations are omitted in each bootstrap sample.",
+    "common_mistakes": [
+      "Answering 0.50 instead of $e^{-1} \\approx 0.368$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X060-02",
+    "topic_id": "X060",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Paired bootstrap preserves positive correlation between the two models on shared examples, cancelling common dataset variance and yielding tighter, valid CIs for the difference.",
+    "common_mistakes": [
+      "Bootstrapping the two models independently and ignoring pairing."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X060-03",
+    "topic_id": "X060",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Independent row resampling breaks serial dependence; block bootstrap resamples contiguous time blocks to preserve autocorrelation structure.",
+    "common_mistakes": [
+      "Using i.i.d. bootstrap on autocorrelated or user-clustered data."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X061-01",
+    "topic_id": "X061",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A common cause $Z$ induces observational association between $X$ and $Y$ even when $X$ has zero causal effect on $Y$; adjusting for $Z$ blocks the backdoor path.",
+    "common_mistakes": [
+      "Confusing a confounder with a collider."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X061-02",
+    "topic_id": "X061",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A collider blocks a path by default, and conditioning on it *unblocks* the path, creating artificial dependence between its independent parents.",
+    "common_mistakes": [
+      "Assuming 'controlling for more variables is always safer'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X061-03",
+    "topic_id": "X061",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Unequal subgroup weights combined with a confounding subgroup variable can flip the aggregate trend relative to every individual stratum.",
+    "common_mistakes": [
+      "Aggregating A/B test results across regions with unequal treatment allocation splits."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X062-01",
+    "topic_id": "X062",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The OLS normal equations $X^T(y - X\\hat{w}) = 0$ guarantee residuals are orthogonal to the column space of $X$ (and sum to 0 when an intercept is included).",
+    "common_mistakes": [
+      "Thinking residuals only sum to zero when errors are Gaussian."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X062-02",
+    "topic_id": "X062",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A funnel shape indicates error variance increases with $\\hat{y}$, violating homoscedasticity and invalidating standard OLS $t$-statistics unless robust (HC3) SEs or a variance-stabilizing transform are used.",
+    "common_mistakes": [
+      "Ignoring heteroscedasticity because OLS slopes remain unbiased."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X062-03",
+    "topic_id": "X062",
+    "grading_mode": "objective_auto",
+    "correct_answer": 6.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The hat matrix $H = X(X^TX)^{-1}X^T$ is an orthogonal projection onto a $p$-dimensional subspace, so $\\text{tr}(H) = p = 6$.",
+    "common_mistakes": [
+      "Answering $n = 200$ or $n - p = 194$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X063-01",
+    "topic_id": "X063",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Non-negative curvature in every direction ($v^T \\nabla^2 f(x) v \\ge 0$) guarantees convexity across $\\mathbb{R}^d$.",
+    "common_mistakes": [
+      "Confusing non-negativity of $f(x)$ with convexity of $f$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X063-02",
+    "topic_id": "X063",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since $\\nabla^2(\\frac{\\lambda}{2}\\|w\\|_2^2) = \\lambda I$, the combined Hessian satisfies $H + \\lambda I \\succeq \\lambda I \\succ 0$, which implies strict/strong convexity and a unique global minimum.",
+    "common_mistakes": [
+      "Thinking ordinary convexity alone always guarantees a unique minimum."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X063-03",
+    "topic_id": "X063",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Hidden-layer weight permutations and nonlinear compositions create multiple local minima and saddle points in multi-layer neural networks.",
+    "common_mistakes": [
+      "Thinking logistic regression is non-convex because the sigmoid function is non-convex (its negative log-likelihood is convex!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-01",
+    "topic_id": "X064",
+    "grading_mode": "objective_auto",
+    "correct_answer": 5.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Stationarity gives $x_1=1, x_2=2$, so $f(1, 2) = 1^2 + 2^2 = 5.0$.",
+    "common_mistakes": [
+      "Reporting $\\sqrt{5}$ instead of $f(x^*) = 5$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-02",
+    "topic_id": "X064",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$x^* = \\frac{b}{\\|a\\|^2}a = \\frac{5}{5}[1, 2] = [1, 2]$, so $x_2^* = 2.0$.",
+    "common_mistakes": [
+      "Solving for $x_1^* = 1$ instead of $x_2^*$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-03",
+    "topic_id": "X064",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "If $g_j(x^*) \\neq 0$, then $\\lambda_j g_j(x^*) = 0$ forces $\\lambda_j = 0$. In SVMs, this is why non-margin points have $\\alpha_i = 0$ and do not become support vectors.",
+    "common_mistakes": [
+      "Thinking every training point has $\\lambda_j > 0$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X064-04",
+    "topic_id": "X064",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Setting $\\nabla_v \\mathcal{L} = 2Sv - 2\\lambda v = 0$ directly derives the PCA eigenvalue equation $Sv = \\lambda v$.",
+    "common_mistakes": [
+      "Dropping the constraint $v^T v = 1$, which makes $v^T S v$ unbounded."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-01",
+    "topic_id": "X065",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.125,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\theta_1 = (1 - \\eta a)\\theta_0 = 0$ when $\\eta = 1/a = 1/8 = 0.125$.",
+    "common_mistakes": [
+      "Using $\\eta = 2/a = 0.25$ (which oscillates $\\pm \\theta_0$ without converging)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-02",
+    "topic_id": "X065",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.25,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$|1 - \\eta a| > 1$ for $\\eta > 2/a = 2/8 = 0.25$, causing exponential divergence.",
+    "common_mistakes": [
+      "Assuming divergence starts at $\\eta > 1/a$ (for $1/a < \\eta < 2/a$, it oscillates in sign but still converges)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-03",
+    "topic_id": "X065",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.4,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$f'(\\theta) = 4\\theta$, so each step multiplies by $(1 - 0.2 \\times 4) = 0.2$. Thus $\\theta_1 = 2.0$ and $\\theta_2 = 0.4$.",
+    "common_mistakes": [
+      "Using $a=2$ instead of $f'(\\theta)=4\\theta$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X065-04",
+    "topic_id": "X065",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "GD convergence rate $(1 - \\mu/L)^t$ depends directly on $\\kappa = L/\\mu$; unscaled features inflate $\\kappa$ by orders of magnitude and cause severe zig-zagging.",
+    "common_mistakes": [
+      "Thinking standardization changes the true prediction surface of unregularized OLS."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X066-01",
+    "topic_id": "X066",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Unbiasedness $\\mathbb{E}[\\hat{g}_t] = \\nabla L(\\theta_t)$ relies on random mini-batch composition; class-sorted batches pull weights sharply toward one class at a time.",
+    "common_mistakes": [
+      "Keeping data sorted by label or timestamp during SGD."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X066-02",
+    "topic_id": "X066",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Gradient variance scales as $1/B$, so standard deviation scales as $1/\\sqrt{B}$; $16\\times$ larger batch cuts std by $\\sqrt{16} = 4.0$.",
+    "common_mistakes": [
+      "Answering $16$ (variance reduction) instead of $4$ (std dev reduction)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X066-03",
+    "topic_id": "X066",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Even at $\\theta^*$, individual mini-batch gradients are non-zero, so a fixed $\\eta$ keeps kicking $\\theta_t$ around $\\theta^*$ unless $\\eta_t \\to 0$.",
+    "common_mistakes": [
+      "Assuming constant-LR SGD converges to exact $\\theta^*$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X067-01",
+    "topic_id": "X067",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.005,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "At $t = T/2$, $\\cos(\\pi/2) = 0$, so $\\eta_{T/2} = 0 + 0.5(0.01)(1 + 0) = 0.005$.",
+    "common_mistakes": [
+      "Evaluating $\\cos(\\pi/2)$ as $1$ instead of $0$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X067-02",
+    "topic_id": "X067",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Momentum dampens high-curvature oscillations and accelerates along low-curvature directions, improving convergence rate from $O(\\kappa)$ to optimal first-order $O(\\sqrt{\\kappa})$.",
+    "common_mistakes": [
+      "Thinking momentum requires second-order Hessian inversion."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X067-03",
+    "topic_id": "X067",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Gradually ramping $\\eta$ lets AdamW's second-moment estimates stabilize before taking full-size steps.",
+    "common_mistakes": [
+      "Skipping warmup on large-batch runs and misdiagnosing early NaNs as a data bug."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-01",
+    "topic_id": "X068",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Setting $(w - 4) + 3w = 0 \\implies 4w = 4 \\implies \\hat{w}_{\\text{L2}} = 4.0 / (1 + 3.0) = 1.0$.",
+    "common_mistakes": [
+      "Computing $4.0 - 3.0 = 1.0$ by soft-thresholding (happens to match here only by coincidence; formula is $z/(1+\\lambda)$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-02",
+    "topic_id": "X068",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By soft-thresholding $\\text{sign}(z)\\max(0, |z| - \\lambda)$, since $|0.7| \\le 1.0$, $\\hat{w}_{\\text{L1}} = 0.0$ exactly.",
+    "common_mistakes": [
+      "Computing $0.7/(1+1) = 0.35$ (Ridge shrinkage instead of Lasso soft-thresholding)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-03",
+    "topic_id": "X068",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since $-\\log p(w) \\propto |w|/b$ for a Laplace prior, MAP maximization adds an exact L1 penalty $\\lambda \\|w\\|_1$.",
+    "common_mistakes": [
+      "Confusing Laplace prior (L1) with Gaussian prior (L2)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X068-04",
+    "topic_id": "X068",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The intercept captures the baseline mean of $y$ and does not control feature-slope complexity; penalizing it introduces unnecessary baseline bias.",
+    "common_mistakes": [
+      "Applying `lam * np.sum(theta**2)` to the full parameter vector including the intercept."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-01",
+    "topic_id": "X069",
+    "grading_mode": "objective_auto",
+    "correct_answer": 1.5,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$H(P) = -(0.5\\log_2(0.5) + 0.25\\log_2(0.25) + 0.25\\log_2(0.25)) = 0.5(1) + 0.25(2) + 0.25(2) = 1.5$ bits.",
+    "common_mistakes": [
+      "Using natural log $\\ln$ instead of $\\log_2$ when bits are requested."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-02",
+    "topic_id": "X069",
+    "grading_mode": "objective_auto",
+    "correct_answer": 4.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Entropy is maximized by the uniform distribution: $H_{\\max} = \\log_2(16) = 4.0$ bits.",
+    "common_mistakes": [
+      "Answering 16 or 1.0 instead of $\\log_2(16) = 4.0$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-03",
+    "topic_id": "X069",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Perplexity matches the base of the logarithm: $2^{H_{\\text{bits}}} = 2^3 = 8.0$ (equivalent to choosing uniformly among 8 equally likely next tokens).",
+    "common_mistakes": [
+      "Applying $e^H$ to entropy measured in bits instead of nats."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X069-04",
+    "topic_id": "X069",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "In IEEE 754 floating point, `0.0 * -inf` evaluates to `nan`, whereas information theory defines $0 \\log 0 = 0$; filtering `p > 0` implements the convention cleanly.",
+    "common_mistakes": [
+      "Adding a large constant like `1e-1` instead of filtering `p > 0`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-01",
+    "topic_id": "X070",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.6931,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$-\\ln(0.5) = \\ln(2) \\approx 0.6931$ nats (the baseline log-loss of an uninformative 50/50 coin-flip classifier).",
+    "common_mistakes": [
+      "Using $\\log_2(0.5) = -1$ when nats are requested."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-02",
+    "topic_id": "X070",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.85,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By exact identity $H(P, Q) = H(P) + D_{\\text{KL}}(P \\| Q) = 0.60 + 0.25 = 0.85$ nats.",
+    "common_mistakes": [
+      "Subtracting $D_{\\text{KL}}$ from $H(P)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-03",
+    "topic_id": "X070",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because $H(P, Q_\\theta) = H(P) + D_{\\text{KL}}(P \\| Q_\\theta)$ and $H(P)$ is constant in $\\theta$, both share identical gradients and minimizers.",
+    "common_mistakes": [
+      "Confusing forward KL $D_{\\text{KL}}(P\\|Q)$ with reverse KL $D_{\\text{KL}}(Q\\|P)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X070-04",
+    "topic_id": "X070",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Evaluating `log(softmax(z))` can underflow tiny probabilities to exact 0.0 and produce `log(0) = -inf`; fused `z - logsumexp(z)` remains finite across extreme logit scales.",
+    "common_mistakes": [
+      "Passing already-softmaxed probabilities into a logits-expecting cross-entropy loss."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X071-01",
+    "topic_id": "X071",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By Gibbs' inequality, KL divergence is always non-negative and zero iff $P=Q$, but it is directed (asymmetric) and not a metric.",
+    "common_mistakes": [
+      "Treating KL divergence as a symmetric distance."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X071-02",
+    "topic_id": "X071",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\frac{1}{2}(1 + 4 - 1 - 0) = \\frac{4}{2} = 2.0$ nats.",
+    "common_mistakes": [
+      "Forgetting the factor of $\\frac{1}{2}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X071-03",
+    "topic_id": "X071",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "The KL tether keeps $\\pi_\\theta$ close to the fluent reference policy $\\pi_{\\text{ref}}$, curbing reward-model over-optimization.",
+    "common_mistakes": [
+      "Removing the KL penalty and observing fluent text collapse into repetitive reward-hacking phrases."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X072-01",
+    "topic_id": "X072",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.4,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Sample mean is $(2+4+1+3)/4 = 2.5$, so $\\hat{\\lambda}_{\\text{MLE}} = 1 / \\bar{x} = 1 / 2.5 = 0.4$.",
+    "common_mistakes": [
+      "Reporting $\\bar{x} = 2.5$ instead of $1 / \\bar{x}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X072-02",
+    "topic_id": "X072",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since Laplace PDF is $\\frac{1}{2b}\\exp(-|y - \\hat{y}|/b)$, negative log-likelihood is proportional to $\\sum |y_i - \\hat{y}_i|$ (MAE).",
+    "common_mistakes": [
+      "Assuming Gaussian noise gives MAE instead of MSE."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X072-03",
+    "topic_id": "X072",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Multiplying $10^5$ probabilities underflows `float64` to exact `0.0`; taking logs preserves $\\arg\\max$ and turns products into clean sums.",
+    "common_mistakes": [
+      "Thinking $\\log$ changes the location of the MLE."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X073-01",
+    "topic_id": "X073",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A bijection pairs every element of $A$ with a unique element of $B$ with no leftovers, guaranteeing a well-defined inverse $f^{-1}: B \\to A$.",
+    "common_mistakes": [
+      "Thinking injectivity alone guarantees surjectivity onto codomain $B$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X073-02",
+    "topic_id": "X073",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Distinct inputs $-2$ and $+2$ collide at $4$, and negative codomain values have no real preimage.",
+    "common_mistakes": [
+      "Forgetting that changing domain/codomain changes whether a formula is bijective."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X073-03",
+    "topic_id": "X073",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By the pigeonhole principle, mapping 100,000 inputs into 1,024 buckets cannot be injective, so hash collisions occur.",
+    "common_mistakes": [
+      "Assuming hash buckets uniquely identify original categorical keys."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X074-01",
+    "topic_id": "X074",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$P \\implies Q$ is false only when $P$ is true and $Q$ is false \u2014 the exact same condition under which $\\neg Q \\implies \\neg P$ is false.",
+    "common_mistakes": [
+      "Confusing the converse $Q \\implies P$ with the contrapositive."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X074-02",
+    "topic_id": "X074",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Negating a universal quantifier flips $\\forall$ to $\\exists$ and negates the inner predicate: one counterexample refutes a universal claim.",
+    "common_mistakes": [
+      "Negating 'all rows are non-null' as 'all rows are null'."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X074-03",
+    "topic_id": "X074",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "By De Morgan's Law, $\\neg(A \\land B) \\equiv (\\neg A) \\lor (\\neg B)$, so `&` flips to `|`.",
+    "common_mistakes": [
+      "Distributing `~` inside parentheses without flipping `&` to `|`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X075-01",
+    "topic_id": "X075",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Without the base case, an inductive step can hold vacuously for a false statement; both base case and step are required.",
+    "common_mistakes": [
+      "Thinking a valid inductive step alone proves the statement."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X075-02",
+    "topic_id": "X075",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because assuming $\\neg Q$ forces an impossible contradiction, $\\neg Q$ must be false, so $Q$ is true.",
+    "common_mistakes": [
+      "Confusing empirical verification on examples with a formal proof."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X075-03",
+    "topic_id": "X075",
+    "grading_mode": "objective_auto",
+    "correct_answer": 31.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A full binary tree with $L$ leaves has $L - 1$ internal nodes and $2L - 1 = 2(16) - 1 = 31$ total nodes.",
+    "common_mistakes": [
+      "Answering $2L = 32$ instead of $2L - 1 = 31$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X076-01",
+    "topic_id": "X076",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Any directed cycle makes it impossible to place all vertices before their successors; conversely, every finite DAG has a source vertex and admits a topological sort.",
+    "common_mistakes": [
+      "Thinking any connected directed graph can be topologically sorted."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X076-02",
+    "topic_id": "X076",
+    "grading_mode": "objective_auto",
+    "correct_answer": 24.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Each undirected edge contributes 1 to the degree of both endpoints, so $\\sum_v \\deg(v) = 2|E| = 2(12) = 24$.",
+    "common_mistakes": [
+      "Reporting $|E| = 12$ instead of $2|E| = 24$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X076-03",
+    "topic_id": "X076",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Vertices in or reachable from a cycle never reach in-degree 0, so Kahn's algorithm terminates with fewer than $|V|$ sorted nodes.",
+    "common_mistakes": [
+      "Assuming Kahn's algorithm enters an infinite loop on cycles (it terminates early with partial output)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X077-01",
+    "topic_id": "X077",
+    "grading_mode": "objective_auto",
+    "correct_answer": 100000000.0,
+    "numeric_tolerance": 100.0,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because singular values of $X^TX$ are $\\sigma_i(X)^2$, $\\kappa_2(X^TX) = (\\sigma_{\\max}/\\sigma_{\\min})^2 = \\kappa_2(X)^2 = (10^4)^2 = 10^8$.",
+    "common_mistakes": [
+      "Assuming $\\kappa_2(X^T X) = \\kappa_2(X)$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X077-02",
+    "topic_id": "X077",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "All singular values of $0.01 I_{20}$ equal $0.01$, so $\\kappa_2(A) = 0.01/0.01 = 1.0$. Determinant is scale-dependent and does NOT measure conditioning.",
+    "common_mistakes": [
+      "Using $|\\det(A)| \\approx 0$ as a proxy for ill-conditioning."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X077-03",
+    "topic_id": "X077",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "QR and SVD operate directly on $X$ with condition number $\\kappa(X)$, avoiding squaring it to $\\kappa(X)^2$ as normal equations do.",
+    "common_mistakes": [
+      "Using explicit `inv(X.T @ X)` on collinear features."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X078-01",
+    "topic_id": "X078",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`bfloat16` trades mantissa bits (7 vs 10) for 8 exponent bits matching `float32`, eliminating `float16`'s narrow $65504$ overflow ceiling.",
+    "common_mistakes": [
+      "Thinking `bfloat16` has higher significand precision than `float16`."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X078-02",
+    "topic_id": "X078",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "`float64` has 53 significand bits ($\\approx 15.95$ decimal digits), so near $10^{16}$ the gap between adjacent representable floats is $2.0$, swallowing $+1.0$.",
+    "common_mistakes": [
+      "Assuming floating-point addition is associative."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X078-03",
+    "topic_id": "X078",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Shifting by `max(z)` leaves softmax mathematically identical while forcing all exponents to be $\\le 0$, eliminating overflow completely.",
+    "common_mistakes": [
+      "Dividing logits by a constant (which changes softmax temperature and output probabilities!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X079-01",
+    "topic_id": "X079",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Subtracting $f(x-h)$ from $f(x+h)$ cancels both $f(x)$ and $\\frac{h^2}{2}f''(x)$, leaving $O(h^2)$ truncation error.",
+    "common_mistakes": [
+      "Thinking forward and central differences have the same $O(h)$ error."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X079-02",
+    "topic_id": "X079",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "In `float64`, $h \\approx \\epsilon_{\\text{mach}}^{1/3} \\approx 10^{-6}$ balances $O(h^2)$ truncation error against $O(\\epsilon_{\\text{mach}}/h)$ rounding cancellation.",
+    "common_mistakes": [
+      "Running gradcheck in `float32` or choosing $h=10^{-15}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X079-03",
+    "topic_id": "X079",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Straddling a kink at $x=0$ averages left slope 0 and right slope 1 to 0.5; test gradcheck on random inputs safely away from kinks.",
+    "common_mistakes": [
+      "Assuming a gradcheck mismatch at an exact kink means the backward pass is buggy."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X080-01",
+    "topic_id": "X080",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Cholesky exploits symmetry and positive definiteness to run ~2x faster than LU with excellent numerical stability and zero pivoting needed.",
+    "common_mistakes": [
+      "Using general `inv` or `eig` on an SPD system."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X080-02",
+    "topic_id": "X080",
+    "grading_mode": "objective_auto",
+    "correct_answer": 7.3863,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\ln\\det(A) = 2(\\ln 2 + \\ln e + \\ln e^2) = 2(0.69315 + 1 + 2) = 2(3.69315) \\approx 7.3863$.",
+    "common_mistakes": [
+      "Forgetting the factor of 2 in $\\ln\\det(L L^T) = 2 \\sum \\ln L_{ii}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X080-03",
+    "topic_id": "X080",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Computing the raw determinant multiplies 500 numbers together, easily exceeding `float64` range; summing log Cholesky diagonals stays in log-space throughout.",
+    "common_mistakes": [
+      "Ignoring `RuntimeWarning: divide by zero encountered in log` from underflowed determinants."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X081-01",
+    "topic_id": "X081",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.4,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Forward Euler gives $y_{n+1} = (1 - 5h)y_n$, which diverges whenever $|1 - 5h| > 1 \\iff h > 2/5 = 0.4$.",
+    "common_mistakes": [
+      "Using $h = 1/5 = 0.2$ instead of $2/5 = 0.4$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X081-02",
+    "topic_id": "X081",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Discretizing $\\frac{\\theta(t+\\eta)-\\theta(t)}{\\eta} = -\\nabla L(\\theta(t))$ yields exact gradient descent.",
+    "common_mistakes": [
+      "Confusing explicit Forward Euler with implicit Backward Euler (proximal point method)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X081-03",
+    "topic_id": "X081",
+    "grading_mode": "objective_auto",
+    "correct_answer": 16.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Because global error scales as $h^4$, halving $h$ reduces error by $2^4 = 16\\times$.",
+    "common_mistakes": [
+      "Answering $4$ instead of $2^4 = 16$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X082-01",
+    "topic_id": "X082",
+    "grading_mode": "objective_auto",
+    "correct_answer": "C",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A stationary distribution is invariant under one transition step: $\\pi P = \\pi$ (a left eigenvector of $P$ with eigenvalue 1).",
+    "common_mistakes": [
+      "Writing $P\\pi = \\pi$ for a row-stochastic matrix (that multiplies rows by columns wrongly unless $P$ is transposed)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X082-02",
+    "topic_id": "X082",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.6,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Balance equation: $0.2\\pi_1 = 0.3\\pi_2 = 0.3(1 - \\pi_1) \\implies 0.5\\pi_1 = 0.3 \\implies \\pi_1 = 0.6$.",
+    "common_mistakes": [
+      "Solving $0.8\\pi_1 = 0.3(1-\\pi_1)$ instead of flow-out = flow-in ($0.2\\pi_1 = 0.3\\pi_2$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X082-03",
+    "topic_id": "X082",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Convergence from any $\\mu_0$ requires both irreducibility and aperiodicity; periodic chains oscillate without mixing.",
+    "common_mistakes": [
+      "Assuming having a unique stationary distribution guarantees $\\mu_0 P^t \\to \\pi$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-01",
+    "topic_id": "X083",
+    "grading_mode": "objective_auto",
+    "correct_answer": 2.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\mu_{1|2} = \\mu_1 + \\Sigma_{12}\\Sigma_{22}^{-1}(x_2 - \\mu_2) = 0 + 2(1/4)(4) = 2.0$.",
+    "common_mistakes": [
+      "Using $\\Sigma_{12} / \\sqrt{\\Sigma_{11}\\Sigma_{22}}$ without scaling by $\\sigma_1/\\sigma_2$ (happens to equal 0.5 here since $\\sigma_1=\\sigma_2=2$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-02",
+    "topic_id": "X083",
+    "grading_mode": "objective_auto",
+    "correct_answer": 3.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\Sigma_{1|2} = \\Sigma_{11} - \\Sigma_{12}\\Sigma_{22}^{-1}\\Sigma_{21} = 4 - 2(1/4)(2) = 3.0$.",
+    "common_mistakes": [
+      "Thinking conditional variance depends on the value $x_2 = 4$ (for a multivariate Gaussian, conditional variance is constant in $x_2$!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-03",
+    "topic_id": "X083",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Constant shift $\\mathbf{b}$ drops out, and $\\mathbb{E}[A(\\mathbf{X}-\\boldsymbol{\\mu})(\\mathbf{X}-\\boldsymbol{\\mu})^T A^T] = A \\Sigma A^T$.",
+    "common_mistakes": [
+      "Writing $A^T \\Sigma A$ instead of $A \\Sigma A^T$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X083-04",
+    "topic_id": "X083",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "With $\\mathbf{x} = \\boldsymbol{\\mu} + L\\mathbf{z}$, $\\text{Cov}(\\mathbf{x}) = L I L^T = L L^T = \\Sigma$; multiplying by $\\Sigma$ directly would produce covariance $\\Sigma^2$.",
+    "common_mistakes": [
+      "Using $\\Sigma \\mathbf{z}$ instead of $L \\mathbf{z}$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-01",
+    "topic_id": "X084",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.2,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Posterior is $\\text{Beta}(2+6, 18+14) = \\text{Beta}(8, 32)$, so posterior mean is $8 / (8+32) = 8/40 = 0.20$.",
+    "common_mistakes": [
+      "Adding $n=20$ instead of failures $n-k=14$ to $\\beta$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-02",
+    "topic_id": "X084",
+    "grading_mode": "objective_auto",
+    "correct_answer": 3.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Prior precision $= 1/4$, data precision $= 3/4$, total precision $= 1.0 \\implies \\tau_n^2 = 1.0$. Posterior mean $\\mu_n = 1.0(0 + 12/4) = 3.0$.",
+    "common_mistakes": [
+      "Averaging prior mean 0 and sample mean 4 equally without weighting by $n=3$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-03",
+    "topic_id": "X084",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Since $p(\\mathcal{D}_1, \\mathcal{D}_2 \\mid \\theta) p(\\theta) = p(\\mathcal{D}_2 \\mid \\theta)[p(\\mathcal{D}_1 \\mid \\theta)p(\\theta)]$, sequential updating is algebraically identical to batch updating.",
+    "common_mistakes": [
+      "Thinking online Bayesian updating is only an approximation."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X084-04",
+    "topic_id": "X084",
+    "grading_mode": "objective_auto",
+    "correct_answer": "B",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Sampling from the posterior pulls each arm with probability equal to its posterior probability of being optimal, exploring uncertain arms and converging onto the best arm.",
+    "common_mistakes": [
+      "Confusing Thompson Sampling with greedy argmax of posterior means (which fails to explore!)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-01",
+    "topic_id": "X085",
+    "grading_mode": "objective_auto",
+    "correct_answer": 0.0455,
+    "numeric_tolerance": 0.001,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "$\\ln(2 \\times 100 / 0.05) = \\ln(4000) \\approx 8.29405$. Dividing by $4000$ gives $0.0020735$, whose square root is $0.04554$.",
+    "common_mistakes": [
+      "Using $\\log_{10}$ instead of natural log $\\ln$, or forgetting the factor of 2 in $2n$."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-02",
+    "topic_id": "X085",
+    "grading_mode": "objective_auto",
+    "correct_answer": 11.0,
+    "numeric_tolerance": 1e-06,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "A linear hyperplane with intercept in $\\mathbb{R}^d$ can shatter at most $d + 1 = 11$ points in general position.",
+    "common_mistakes": [
+      "Answering $d = 10$ (which is only for homogeneous hyperplanes through the origin with $b=0$)."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-03",
+    "topic_id": "X085",
+    "grading_mode": "objective_auto",
+    "correct_answer": "A",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Once you select the best of $M$ models on a set, that set is no longer independent of the chosen hypothesis, requiring a uniform union bound over all $M$ candidates.",
+    "common_mistakes": [
+      "Reporting test-set metrics after tuning thresholds or features on that same test set."
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-X085-04",
+    "topic_id": "X085",
+    "grading_mode": "objective_auto",
+    "correct_answer": "D",
+    "numeric_tolerance": null,
+    "evaluation_criteria": null,
+    "step_by_step_solution": "Sample complexity $n = \\frac{\\ln(2M/\\delta)}{2\\epsilon^2}$ grows only logarithmically in $M$ but inverse-quadratically in $\\epsilon$.",
+    "common_mistakes": [
+      "Thinking model count $M$ scales linearly with required sample size $n$."
+    ]
+  }
+]

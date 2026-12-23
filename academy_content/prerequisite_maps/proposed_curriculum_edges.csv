@@ -1,0 +1,381 @@
+prerequisite_topic_id,dependent_topic_id,edge_status,requires_human_review,rationale
+A002,A003,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A003,A004,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A004,A005,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A005,A006,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A006,A007,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A007,A008,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A008,A009,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A009,A010,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A010,A011,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A011,A012,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A012,A013,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A013,A014,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A014,A015,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A015,A016,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A016,A017,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A017,A018,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A018,A019,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A019,A020,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A020,A021,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A021,A022,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A022,A023,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A023,A024,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A024,A025,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A025,A026,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A026,A027,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A027,A028,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A028,A029,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A029,A030,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A030,A031,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A031,A032,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A032,A033,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A033,A034,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A034,A035,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A035,A036,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A036,A037,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A037,A038,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A038,A039,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A039,A040,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A040,A041,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A041,A042,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A042,A043,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A043,A044,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A044,A045,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A045,A046,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A046,A047,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A047,A048,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A048,A049,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A049,A050,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A050,A051,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A051,A052,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A052,A053,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A053,A054,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A054,A055,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A055,A056,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A056,A057,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A057,A058,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A058,A059,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A059,A060,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A060,A061,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A061,A062,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A062,A063,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A063,A064,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+A064,A065,proposed,True,Sequential curriculum progression within Agentic AI track (relative_order).
+D001,D002,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D003,D004,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D005,D006,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D006,D007,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D007,D008,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D008,D009,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D009,D010,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D012,D013,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D013,D014,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D014,D015,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D015,D016,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D016,D017,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D017,D018,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D018,D019,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D019,D020,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D020,D021,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D021,D022,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D022,D023,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D023,D024,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D024,D025,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D025,D026,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D026,D027,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D027,D028,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D028,D029,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D029,D030,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D030,D031,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D031,D032,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D032,D033,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D033,D034,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D034,D035,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D035,D036,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D036,D037,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D037,D038,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D038,D039,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D039,D040,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D040,D041,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D041,D042,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D042,D043,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D043,D044,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D044,D045,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D045,D046,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D046,D047,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D047,D048,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D048,D049,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D049,D050,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D050,D051,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D051,D052,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D052,D053,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D053,D054,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D054,D055,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D055,D056,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D056,D057,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D057,D058,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D058,D059,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D059,D060,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D060,D061,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D061,D062,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D062,D063,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D063,D064,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D064,D065,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D065,D066,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D066,D067,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D067,D068,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D068,D069,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D069,D070,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D070,D071,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D071,D072,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D072,D073,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D073,D074,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D074,D075,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D075,D076,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D076,D077,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D077,D078,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D078,D079,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D079,D080,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D080,D081,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D081,D082,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D082,D083,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D083,D084,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+D084,D085,proposed,True,Sequential curriculum progression within Deep Learning track (relative_order).
+M001,M002,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M002,M003,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M003,M004,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M004,M005,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M005,M006,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M006,M007,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M007,M008,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M009,M010,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M010,M011,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M011,M012,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M012,M013,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M013,M014,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M014,M015,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M017,M018,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M018,M019,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M019,M020,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M020,M021,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M021,M022,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M022,M023,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M023,M024,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M024,M025,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M025,M026,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M026,M027,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M027,M028,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M028,M029,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M029,M030,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M030,M031,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M031,M032,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M032,M033,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M033,M034,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M034,M035,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M035,M036,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M036,M037,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M038,M039,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M039,M040,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M040,M041,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M041,M042,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M042,M043,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M043,M044,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M044,M045,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M045,M046,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M046,M047,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M047,M048,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M048,M049,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M049,M050,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M050,M051,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M051,M052,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M052,M053,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M053,M054,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M054,M055,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M055,M056,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M056,M057,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M057,M058,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M058,M059,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M059,M060,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M060,M061,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M061,M062,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M062,M063,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M063,M064,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M064,M065,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M065,M066,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M067,M068,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M068,M069,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M069,M070,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M071,M072,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M072,M073,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M073,M074,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M074,M075,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M075,M076,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M076,M077,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M077,M078,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M078,M079,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M079,M080,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M080,M081,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M081,M082,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M082,M083,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M083,M084,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+M084,M085,proposed,True,Sequential curriculum progression within Machine Learning track (relative_order).
+X001,X002,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X002,X003,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X003,X004,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X004,X005,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X005,X006,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X006,X007,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X007,X008,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X008,X009,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X009,X010,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X010,X011,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X011,X012,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X012,X013,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X013,X014,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X014,X015,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X015,X016,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X016,X017,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X018,X019,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X019,X020,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X020,X021,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X021,X022,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X022,X023,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X023,X024,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X024,X025,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X025,X026,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X026,X027,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X027,X028,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X028,X029,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X029,X030,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X030,X031,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X031,X032,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X032,X033,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X033,X034,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X034,X035,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X035,X036,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X036,X037,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X037,X038,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X038,X039,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X039,X040,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X040,X041,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X041,X042,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X042,X043,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X043,X044,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X045,X046,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X046,X047,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X047,X048,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X048,X049,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X049,X050,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X050,X051,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X051,X052,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X052,X053,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X053,X054,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X054,X055,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X055,X056,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X056,X057,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X057,X058,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X058,X059,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X059,X060,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X060,X061,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X061,X062,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X062,X063,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X063,X064,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X064,X065,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X065,X066,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X066,X067,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X067,X068,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X068,X069,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X070,X071,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X071,X072,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X072,X073,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X073,X074,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X074,X075,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X075,X076,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X076,X077,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X077,X078,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X078,X079,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X079,X080,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X080,X081,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X081,X082,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X082,X083,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X083,X084,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+X084,X085,proposed,True,Sequential curriculum progression within Mathematics track (relative_order).
+E001,E002,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E002,E003,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E003,E004,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E004,E005,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E005,E006,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E006,E007,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E007,E008,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E008,E009,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E009,E010,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E010,E011,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E011,E012,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E012,E013,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E013,E014,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E015,E016,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E016,E017,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E017,E018,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E018,E019,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E019,E020,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E020,E021,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E021,E022,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E022,E023,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E023,E024,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E024,E025,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E025,E026,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E026,E027,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E027,E028,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E028,E029,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E029,E030,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E030,E031,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E031,E032,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E032,E033,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E033,E034,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E034,E035,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E035,E036,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E036,E037,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E037,E038,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E038,E039,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E039,E040,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E040,E041,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E041,E042,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E042,E043,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E043,E044,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E044,E045,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E045,E046,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E046,E047,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E047,E048,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E048,E049,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E049,E050,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E050,E051,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E051,E052,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E052,E053,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E053,E054,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E054,E055,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E055,E056,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E056,E057,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E057,E058,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E058,E059,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E059,E060,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E060,E061,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E061,E062,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E062,E063,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E063,E064,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E064,E065,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E065,E066,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E066,E067,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E067,E068,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E068,E069,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E069,E070,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E070,E071,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E071,E072,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E072,E073,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E073,E074,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E074,E075,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E075,E076,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E076,E077,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E077,E078,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E078,E079,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).
+E079,E080,proposed,True,Sequential curriculum progression within Python APIs and ML Systems track (relative_order).

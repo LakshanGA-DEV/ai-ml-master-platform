@@ -1,0 +1,14 @@
+{
+  "format": "mastery-academy/1",
+  "package": "mastery.academy",
+  "version": 1,
+  "resources": [
+    {
+      "id": "stable-resource-001",
+      "topic": "M001",
+      "kind": "lesson",
+      "title": "Integration fixture",
+      "body": "Placeholder for publisher-supplied text."
+    }
+  ]
+}

@@ -1,0 +1,4854 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D001-01",
+    "topic_id": "D001",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which statement distinguishes representation learning from a fixed feature pipeline?",
+    "choices": [
+      "A. Training changes only the final layer",
+      "B. Feature transformations can be learned jointly with the prediction objective",
+      "C. Learned representations must always be interpretable",
+      "D. Hidden layers never use labels"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D001-02",
+    "topic_id": "D001",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A CNN has excellent training accuracy but fails when image backgrounds change. What is the soundest next diagnostic?",
+    "choices": [
+      "A. Assume more depth solves it",
+      "B. Increase epochs indefinitely",
+      "C. Remove the test set",
+      "D. Check background shortcuts with a shifted held-out evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D001-03",
+    "topic_id": "D001",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a dataset-split experiment to distinguish useful shape representations from background shortcuts. State an evaluation metric and failure criterion.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D001"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D002-01",
+    "topic_id": "D002",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which dataset cannot be perfectly separated by a single 2D affine threshold?",
+    "choices": [
+      "A. A linearly separable set",
+      "B. XOR on binary input pairs",
+      "C. Points with y=1 only above y=2",
+      "D. Two clusters separated by x=0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D002",
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D002-02",
+    "topic_id": "D002",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An online perceptron predicts 1 with true target 0. With positive learning rate, how should the weights change?",
+    "choices": [
+      "A. Add eta*x",
+      "B. Divide all weights by zero",
+      "C. Subtract eta*x",
+      "D. Stay unchanged"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D002",
+      "X014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D002-03",
+    "topic_id": "D002",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Explain how you would diagnose whether perceptron failure results from coding mistakes, overlapping classes, or intrinsically nonlinear boundaries.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D003-01",
+    "topic_id": "D003",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens if all nonlinearities are removed from a stack of dense layers?",
+    "choices": [
+      "A. The composition is still affine",
+      "B. XOR becomes exactly linearly separable",
+      "C. All biases vanish",
+      "D. The composition becomes stochastic"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D003",
+      "D002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D003-02",
+    "topic_id": "D003",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many trainable scalars (including biases) does a fully connected network with sizes 3→4→1 contain?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D003",
+      "D002"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D003-03",
+    "topic_id": "D003",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Specify a controlled experiment comparing a linear classifier and an MLP on an XOR-like dataset, including train/validation design and overfitting checks.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D004-01",
+    "topic_id": "D004",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For z=w*x+b, what is the partial derivative of z with respect to b?",
+    "choices": [
+      "A. w",
+      "B. 0 for all inputs",
+      "C. 1",
+      "D. x"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D004-02",
+    "topic_id": "D004",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A ReLU neuron changes output from 0 to 1 when only bias increases. What best explains this?",
+    "choices": [
+      "A. Bias changes the dataset labels",
+      "B. Bias shifts the preactivation across the ReLU threshold",
+      "C. Neurons ignore biases",
+      "D. ReLU multiplies by the batch size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D004-03",
+    "topic_id": "D004",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Sketch a two-layer network with dimensions and biases. Show a forward pass and one derivative with respect to a weight.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D004-04",
+    "topic_id": "D004",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A dense hidden layer has 7 input features and 5 output neurons, each with one bias. Count its trainable scalar parameters.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D004"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D005-01",
+    "topic_id": "D005",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the rank of a tensor with shape (8,3,16,16)?",
+    "choices": [
+      "A. 4",
+      "B. 8",
+      "C. 6144",
+      "D. 16"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D005",
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D005-02",
+    "topic_id": "D005",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many bytes of raw float32 storage are needed for a tensor with shape (8,3,16,16)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D005",
+      "X018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D005-03",
+    "topic_id": "D005",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Describe shape contracts for an image loader, augmentation pipeline and CNN, including how to catch channels-order bugs.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D005"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D006-01",
+    "topic_id": "D006",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What shape results from (B,d) @ (d,h)?",
+    "choices": [
+      "A. (B,d,h)",
+      "B. (h,d)",
+      "C. (d,B)",
+      "D. (B,h)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D006-02",
+    "topic_id": "D006",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For X=[[1,2],[3,4]], W=[[1,0],[0,2]] and b=[1,-1], what is output Z[0][1] after Z=XW+b?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D006-03",
+    "topic_id": "D006",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Derive a shape-safe dense-layer forward function and explain how you would detect an incorrectly transposed weight matrix.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D006-04",
+    "topic_id": "D006",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For X=[[2,-1]], W=[[3,2],[4,-2]] and b=[1,0], compute the second output coordinate of XW+b.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D006"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D007-01",
+    "topic_id": "D007",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the derivative of sigmoid at z=0?",
+    "choices": [
+      "A. 0.5",
+      "B. 1",
+      "C. 0.25",
+      "D. 0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D007-02",
+    "topic_id": "D007",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the derivative of sigmoid(z) at z=0?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D007-03",
+    "topic_id": "D007",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Compare sigmoid, tanh and ReLU on gradient flow for inputs -5, 0 and +5 and suggest when to use each.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D007"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D008-01",
+    "topic_id": "D008",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a modern neural-network feed-forward block, which mathematical formula defines the SiLU (Swish) activation function?",
+    "choices": [
+      "A. tanh(x)",
+      "B. x/(1+exp(-x))",
+      "C. 1[x>0]",
+      "D. max(0,x)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D008-02",
+    "topic_id": "D008",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Evaluate SiLU(-1)=-1/(1+exp(1)), rounded to four decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D008-03",
+    "topic_id": "D008",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Propose a fair experiment comparing ReLU and SiLU in an MLP, including latency and accuracy measurements.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D008"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D009-01",
+    "topic_id": "D009",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which head/loss pairing fits three independent tags?",
+    "choices": [
+      "A. 3 argmax outputs trained with no loss",
+      "B. 3 logits with BCEWithLogits per tag",
+      "C. 1 continuous value with MSE only",
+      "D. 3 logits and softmax CE"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D009-02",
+    "topic_id": "D009",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A team uses softmax for labels that may all be true simultaneously. What is the bug?",
+    "choices": [
+      "A. More data always fixes label semantics",
+      "B. The input tensor must be scalar",
+      "C. BCE works only for regression",
+      "D. Softmax forces competing class probabilities to sum to one"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D009-03",
+    "topic_id": "D009",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Specify output dimensions, target encodings, losses and inference thresholds for regression, binary, multiclass and multilabel tasks.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D009-04",
+    "topic_id": "D009",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a binary target y=1 and predicted positive probability p=0.25, calculate binary cross-entropy with natural logarithms to four decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D009"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D010-01",
+    "topic_id": "D010",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For x=2, w1=3, b1=-1, w2=0.5 and b2=2, what is the scalar network output?",
+    "choices": [
+      "A. 2.5",
+      "B. 7.0",
+      "C. 4.5",
+      "D. 5.0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D010",
+      "D003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D010-02",
+    "topic_id": "D010",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the two-layer output for x=2, h=ReLU(3*x-1), prediction=0.5*h+2.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D010",
+      "D003"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D010-03",
+    "topic_id": "D010",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Trace every intermediate value through a two-layer network, then describe how a shape assertion can prevent silent broadcasting.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D010"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D011-01",
+    "topic_id": "D011",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a 3-class softmax classifier with probabilities p = [0.7, 0.2, 0.1] and one-hot target y = [0, 1, 0], what is the gradient of cross-entropy loss with respect to the logit vector z?",
+    "choices": [
+      "A. [0.0, -5.0, 0.0]",
+      "B. [0.7, -0.8, 0.1]",
+      "C. [-0.7, 0.8, -0.1]",
+      "D. [0.49, 0.04, 0.01]"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D011",
+      "X070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D011-02",
+    "topic_id": "D011",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Compute the categorical cross-entropy loss (natural log) when the model assigns probability 0.25 to the true class, rounded to 4 decimal places.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D011",
+      "X070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D011-03",
+    "topic_id": "D011",
+    "difficulty": "Advanced",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why does training a sigmoid binary classifier with MSE loss converge much more slowly than BCE when initialized confidently wrong (e.g., z = -5, y = 1)?",
+    "choices": [
+      "A. MSE is non-differentiable at z = -5.",
+      "B. BCE has a larger learning rate by default.",
+      "C. MSE gradient w.r.t. z includes the saturating sigmoid derivative p(1 - p), which vanishes near 0 or 1, whereas BCE cancels it.",
+      "D. MSE cannot be used with backpropagation."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D011",
+      "X027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D011-04",
+    "topic_id": "D011",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A developer writes `probs = softmax(logits); loss = CrossEntropyLoss()(probs, targets)` and notices training accuracy stalls below random guessing. What is the defect?",
+    "choices": [
+      "A. Logits must be positive.",
+      "B. Softmax should be applied twice.",
+      "C. CrossEntropyLoss already applies log-softmax internally; passing probabilities applies softmax twice and flattens gradients.",
+      "D. Targets must be float64."
+    ],
+    "code_context": "probs = softmax(logits, dim=-1)\nloss = CrossEntropyLoss()(probs, targets)",
+    "estimated_required_knowledge": [
+      "D011",
+      "D027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D012-01",
+    "topic_id": "D012",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With x=2,w1=1,w2=3,y=4 and L=0.5*(w2*ReLU(w1*x)-y)^2, what is dL/dw1?",
+    "choices": [
+      "A. 12",
+      "B. 4",
+      "C. 6",
+      "D. 2"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D012",
+      "D011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D012-02",
+    "topic_id": "D012",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For x=2,w1=1,w2=3,y=4, loss=0.5*(w2*ReLU(w1*x)-y)^2, what is dLoss/dw1?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D012",
+      "D011"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D012-03",
+    "topic_id": "D012",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Derive gradients for a two-layer scalar model with and without an active ReLU, then use finite differences to verify one weight.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D012-04",
+    "topic_id": "D012",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let a=ReLU(w*x), z=v*a and L=(z-y)^2/2. At w=-1, x=2, v=3, y=1, compute dL/dw, using the usual ReLU derivative away from zero.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D013-01",
+    "topic_id": "D013",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For v=3*x²+1 and L=v²/2, what is dL/dx at x=2?",
+    "choices": [
+      "A. 78",
+      "B. 39",
+      "C. 156",
+      "D. 13"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D013-02",
+    "topic_id": "D013",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For L=(3*x^2+1)^2/2, calculate dL/dx at x=2.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D013-03",
+    "topic_id": "D013",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Draw a branched computation graph with a reused intermediate and demonstrate why its gradients must be summed.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D013-04",
+    "topic_id": "D013",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Let u=x^2, a=3u, b=u^2, L=a+b. Calculate dL/dx at x=2, accounting for both branches that reuse u.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D013"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D014-01",
+    "topic_id": "D014",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which method computes gradients using a recorded operation graph and local derivative rules?",
+    "choices": [
+      "A. Tokenization",
+      "B. Reverse-mode automatic differentiation",
+      "C. Manual train/test splitting",
+      "D. Principal component analysis"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D014-02",
+    "topic_id": "D014",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(x)=x^2+3x, compute the exact derivative at x=2.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D014-03",
+    "topic_id": "D014",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Describe a minimal autodiff graph for f(x)=x²+3x, including gradient accumulation and a numerical validation test.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D014"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D015-01",
+    "topic_id": "D015",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For L(w)=(w-3)^2 at w=0, what is the result of one gradient step with eta=0.1?",
+    "choices": [
+      "A. 0.6",
+      "B. 0.3",
+      "C. 3.0",
+      "D. -0.6"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D015",
+      "D012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D015-02",
+    "topic_id": "D015",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For L(w)=(w-3)^2 starting at w=0, what is w after one gradient step with eta=0.1?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D015",
+      "D012"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D015-03",
+    "topic_id": "D015",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Compare full-batch and minibatch updates on a small convex function, controlling the sample order and learning rate.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D015-04",
+    "topic_id": "D015",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Two examples have losses (w-1)^2 and (w-5)^2. At w=2, compute w after one full-batch gradient step on their mean loss with learning rate 0.25.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D016-01",
+    "topic_id": "D016",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With mu=0.9, v_prev=2 and new gradient 3, what is v_new?",
+    "choices": [
+      "A. 5.0",
+      "B. 1.2",
+      "C. 4.8",
+      "D. 3.0"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D016-02",
+    "topic_id": "D016",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For momentum mu=0.9, v_previous=2 and gradient g=3, calculate new velocity.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D016-03",
+    "topic_id": "D016",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Implement SGD and momentum for a two-dimensional quadratic valley; compare oscillation and explain any instability.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D016-04",
+    "topic_id": "D016",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Use momentum v_t=0.8*v_previous+g_t and w_t=w_previous-0.1*v_t. For v_previous=2, g_t=-1 and w_previous=4, calculate w_t.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D016"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D017-01",
+    "topic_id": "D017",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What distinguishes AdamW from naive L2-regularized Adam?",
+    "choices": [
+      "A. AdamW requires batch size one",
+      "B. AdamW removes the first moment",
+      "C. AdamW decouples weight decay from the adaptive gradient update",
+      "D. AdamW never uses gradients"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D017-02",
+    "topic_id": "D017",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For Adam at t=1, gradient g=2 and beta1=0.9, what is the bias-corrected first moment?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D017-03",
+    "topic_id": "D017",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Derive one AdamW update with nonzero weight decay and explain which comparisons are necessary to claim a generalization benefit.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D017-04",
+    "topic_id": "D017",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a simplified AdamW update, w_new=(1-lr*decay)*w-lr*adaptive_gradient. For w=2, lr=0.1, decay=0.2 and adaptive_gradient=0.5, find w_new.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D017"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D018-01",
+    "topic_id": "D018",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under 100-step linear warm-up to 0.001, what is the learning rate at step 25?",
+    "choices": [
+      "A. 0.00025",
+      "B. 0.004",
+      "C. 0.000025",
+      "D. 0.001"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D018-02",
+    "topic_id": "D018",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With linear 100-step warm-up to peak learning rate 0.001, what is the learning rate at step 25?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D018-03",
+    "topic_id": "D018",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a warm-up plus decay schedule that can resume reliably from checkpoint step 300, and specify tests for continuity.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D018"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D019-01",
+    "topic_id": "D019",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For 1000 examples, microbatch=10 and accumulation factor=5, approximately how many optimizer steps per epoch?",
+    "choices": [
+      "A. 20",
+      "B. 100",
+      "C. 1000",
+      "D. 5"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D019-02",
+    "topic_id": "D019",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With N=1000 examples, microbatch=10 and accumulation factor=5, how many optimizer steps per epoch (assume equal batches)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D019-03",
+    "topic_id": "D019",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Write pseudocode for gradient accumulation with a variable-sized final microbatch, handling gradient weighting and clipping correctly.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D019-04",
+    "topic_id": "D019",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Gradient accumulation combines a microbatch of 3 examples with mean gradient 2 and a final microbatch of 1 example with mean gradient 8. Compute the overall mean gradient.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D019"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D020-01",
+    "topic_id": "D020",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the He-normal standard deviation for fan_in=100?",
+    "choices": [
+      "A. 0.01",
+      "B. About 0.1414",
+      "C. 2.0",
+      "D. 0.1"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D020-02",
+    "topic_id": "D020",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With ReLU and fan_in=100, what is He-normal standard deviation rounded to five decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D020-03",
+    "topic_id": "D020",
+    "difficulty": "Engineering",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Compare Xavier and He initialization empirically in a 5-layer MLP and report layerwise activation and gradient variances.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D020"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D021-01",
+    "topic_id": "D021",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is true of inverted dropout at training time?",
+    "choices": [
+      "A. Surviving activations are scaled by 1 divided by retention probability",
+      "B. Dropout directly multiplies every weight by 1 minus learning rate",
+      "C. Dropout is normally active during final deterministic inference",
+      "D. Every activation is always reduced by p"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D021-02",
+    "topic_id": "D021",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For dropout probability 0.5, what is the kept training-time activation after inverted dropout when the original activation equals 6?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D021-03",
+    "topic_id": "D021",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for dropout and weight decay in this setting: Regularize a small MLP trained on limited labeled examples. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D021"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D022-01",
+    "topic_id": "D022",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does global-norm clipping preserve when the gradient exceeds the threshold?",
+    "choices": [
+      "A. Every individual gradient component unchanged",
+      "B. The optimizer's accumulated moments unchanged",
+      "C. The loss value exactly",
+      "D. Its direction, while shrinking its magnitude"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D022-02",
+    "topic_id": "D022",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A gradient has coordinates (3,4), with L2 threshold 2. What is its clipped first coordinate?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D022-03",
+    "topic_id": "D022",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for gradient clipping and exploding gradients in this setting: Stabilize recurrent and deep networks while diagnosing rare training spikes. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D022-04",
+    "topic_id": "D022",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A gradient vector is (6,8). Global L2 clipping uses maximum norm 5. What is the second coordinate after clipping?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D022"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D023-01",
+    "topic_id": "D023",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For torch.matmul on a batch of shape (4,3) and weights of shape (3,2), what is the result shape?",
+    "choices": [
+      "A. (4,2)",
+      "B. (3,4)",
+      "C. (2,3)",
+      "D. (12,6)"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D023-02",
+    "topic_id": "D023",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For A shape (4,3) and W shape (3,2), how many scalar entries are in matrix product A@W?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D023-03",
+    "topic_id": "D023",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for pytorch tensor operations in this setting: Batch inference in image or tabular pipelines where the final batch may have a different size. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D023"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D024-01",
+    "topic_id": "D024",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why use central differences when checking a custom gradient?",
+    "choices": [
+      "A. They exactly compute subgradients at every nondifferentiable kink",
+      "B. They replace all optimization experiments",
+      "C. They require the same autograd graph as the implementation",
+      "D. They provide an implementation-independent local derivative approximation at smooth points"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D024-02",
+    "topic_id": "D024",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For f(x)=x^3+2*x, evaluate the derivative at x=2.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D024-03",
+    "topic_id": "D024",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for autograd practice with custom expressions in this setting: Validate custom activation/loss implementations before training expensive models. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D024"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D025-01",
+    "topic_id": "D025",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which PyTorch container correctly registers a dynamic list of submodules?",
+    "choices": [
+      "A. A string containing layer names",
+      "B. A NumPy matrix",
+      "C. nn.ModuleList",
+      "D. An ordinary Python list by itself"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D025-02",
+    "topic_id": "D025",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many trainable scalar parameters are in PyTorch Linear(3,5) including bias?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D025-03",
+    "topic_id": "D025",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for building models with nn.module in this setting: Reusable encoders that can be trained, saved and loaded consistently. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D025"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D026-01",
+    "topic_id": "D026",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How should input normalization statistics be obtained for a validation dataset?",
+    "choices": [
+      "A. Refit them using validation labels",
+      "B. Recompute them randomly on each access",
+      "C. Fit them on training data and apply unchanged to validation",
+      "D. Compute them using both train and test before splitting"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D026-02",
+    "topic_id": "D026",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Dataset size 10 with batch size 4 and drop_last=False: how many batches are produced?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D026-03",
+    "topic_id": "D026",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for custom datasets and dataloaders in this setting: Streaming images, text batches and variable-length examples into a model without loading everything into memory. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D026"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D027-01",
+    "topic_id": "D027",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What operation should usually happen before loss.backward for a fresh mini-batch?",
+    "choices": [
+      "A. model.eval with no switch back",
+      "B. optimizer.zero_grad",
+      "C. Save the final holdout score",
+      "D. optimizer.step"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D027-02",
+    "topic_id": "D027",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A batch of 4 has mean loss 2, and batch of 2 has mean loss 4. What is mean loss per example across all 6?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D027-03",
+    "topic_id": "D027",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for training and validation loops in this setting: Train classifiers with reproducible checkpoints and unbiased validation summaries. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D027",
+      "D015"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D027-04",
+    "topic_id": "D027",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Two validation batches contain 5 and 3 examples, with 4 and 1 correct predictions respectively. Compute the total validation accuracy as a fraction.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D027"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D028-01",
+    "topic_id": "D028",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does rising validation loss while training loss falls most often suggest?",
+    "choices": [
+      "A. Guaranteed convergence to the best model",
+      "B. That train and validation loss must be identical",
+      "C. Overfitting or a train–validation distribution mismatch",
+      "D. A perfect calibration score"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D028-02",
+    "topic_id": "D028",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Validation loss=0.45 and training loss=0.20 at an epoch. What is the generalization gap?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D028-03",
+    "topic_id": "D028",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for loss curves and training diagnostics in this setting: Diagnose learning-rate instability and data leakage before launching expensive architecture searches. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D028"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D029-01",
+    "topic_id": "D029",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What must usually be saved to resume Adam training reproducibly?",
+    "choices": [
+      "A. Model weights, optimizer state, scheduler and randomness states",
+      "B. Only class names",
+      "C. Only the final validation accuracy",
+      "D. Only the output layer's bias"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D029-02",
+    "topic_id": "D029",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A model has 1000 float32 parameters. Approximately how many bytes are the raw parameter values alone?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D029-03",
+    "topic_id": "D029",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for checkpointing and model state dictionaries in this setting: Reliable long-running experiments where interruptions or power loss are plausible. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D029"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D030-01",
+    "topic_id": "D030",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which combination is appropriate for typical deterministic PyTorch inference?",
+    "choices": [
+      "A. model.eval() together with torch.no_grad() or inference_mode()",
+      "B. model.train() with graph tracking",
+      "C. torch.no_grad() without considering train/eval mode",
+      "D. model.eval() plus optimizer.step()"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D030-02",
+    "topic_id": "D030",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For activation 8 with dropout p=0.25, what is the kept inverted-dropout activation during training?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D030-03",
+    "topic_id": "D030",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for evaluation mode and no_grad in this setting: Reproducible offline evaluation and lower-memory inference in local applications. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D030"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D031-01",
+    "topic_id": "D031",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What should an Apple Silicon training script do when MPS is not available?",
+    "choices": [
+      "A. Fall back to CPU and move both model and tensors consistently",
+      "B. Move labels only and leave the model unchanged",
+      "C. Silently skip every validation batch",
+      "D. Force CUDA regardless of availability"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D031-02",
+    "topic_id": "D031",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "While applying gpu / mps / cuda device placement, you observe: Hardcoding CUDA in a script intended for Apple Silicon prevents it from running even if the machine supports accelerated MPS. Which response is the most defensible?",
+    "choices": [
+      "A. Use unseen test labels to tune the method until it appears to pass.",
+      "B. Report a perfect deployment without an independent test.",
+      "C. Ignore the failure because the original example executed.",
+      "D. Investigate the stated failure with this action: Detect backend availability, transfer model and batch together, and validate numerical parity on a small deterministic subset."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D031-03",
+    "topic_id": "D031",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for gpu / mps / cuda device placement in this setting: Train small vision models on MacBook Air using CPU fallback when an operator lacks MPS support. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D031"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D032-01",
+    "topic_id": "D032",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why can float16 training fail with overflow when float32 does not?",
+    "choices": [
+      "A. float16 has a smaller finite exponent range",
+      "B. float16 is guaranteed numerically identical to float32",
+      "C. float16 always uses more memory",
+      "D. float16 removes all optimizer states"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D032-02",
+    "topic_id": "D032",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Approximately how many megabytes (decimal) are needed for one million float16 activation values alone?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D032-03",
+    "topic_id": "D032",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for mixed precision and memory basics in this setting: Larger batch training on limited VRAM/MPS memory while respecting optimizer stability. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D032-04",
+    "topic_id": "D032",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Changing a tensor of 2,000,000 scalar parameters from float32 to float16 saves how many decimal megabytes, ignoring allocator overhead?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D032"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D033-01",
+    "topic_id": "D033",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which tensor ordering is common for convolution input in PyTorch?",
+    "choices": [
+      "A. NHWC exclusively",
+      "B. Only one-dimensional flattened vectors",
+      "C. NCHW: batch, channels, height, width",
+      "D. HWCN exclusively"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D033-02",
+    "topic_id": "D033",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How many scalar channel values are in a 32 by 32 RGB image?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D033-03",
+    "topic_id": "D033",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for images as tensors and colour channels in this setting: Visual inspection and stable preprocessing for medical images, defects, and document classification. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D033"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D034-01",
+    "topic_id": "D034",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do CNNs use fewer weights than a separate dense weight for each pixel location?",
+    "choices": [
+      "A. They never use nonlinearities",
+      "B. Each image pixel gets its own independent classifier",
+      "C. They reuse convolution kernels across spatial locations",
+      "D. Pooling eliminates every parameter in the network"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D034-02",
+    "topic_id": "D034",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A 5x5 input is convolved with a 3x3 valid kernel at stride 1. What is the output width?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D034-03",
+    "topic_id": "D034",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for convolution kernels and receptive fields in this setting: Local edge/texture filters in vision models that share weights across image locations. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D034-04",
+    "topic_id": "D034",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A 1D convolution receives length 12, kernel size 3, padding 1 on both sides, stride 2 and dilation 1. Count the output positions.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D034"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D035-01",
+    "topic_id": "D035",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What happens to output resolution as stride increases for fixed input, kernel and padding?",
+    "choices": [
+      "A. It must equal input height",
+      "B. It becomes independent of kernel size",
+      "C. It always doubles",
+      "D. It generally decreases"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D035-02",
+    "topic_id": "D035",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For L=7, kernel K=3, padding P=1, dilation=1, stride=2, what is convolution output length?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D035-03",
+    "topic_id": "D035",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for stride, padding and pooling in this setting: Design CNNs for high-resolution defect inspection without losing crucial small features. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D035"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D036-01",
+    "topic_id": "D036",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does a receptive field describe?",
+    "choices": [
+      "A. The number of classes in a dataset",
+      "B. Only the number of trainable biases",
+      "C. The probability that the classifier is correct",
+      "D. Which input positions can affect one feature value"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D036-02",
+    "topic_id": "D036",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the one-dimensional receptive-field size after two stride-1 3-wide convolution layers, starting from one input pixel?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D036-03",
+    "topic_id": "D036",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for cnn blocks and feature hierarchies in this setting: Hierarchical feature extraction for product-defect classification. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D036"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D037-01",
+    "topic_id": "D037",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How should label preservation be assessed for image augmentation?",
+    "choices": [
+      "A. By whether an online example used the same transform",
+      "B. By the semantics of each task and label",
+      "C. By whether the transform improves training accuracy",
+      "D. By whether the image still has three channels"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D037-02",
+    "topic_id": "D037",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "While applying image augmentation, you observe: Applying random augmentation during validation makes metrics noisy and prevents a clean comparison of models. Which response is the most defensible?",
+    "choices": [
+      "A. Report a perfect deployment without an independent test.",
+      "B. Use unseen test labels to tune the method until it appears to pass.",
+      "C. Ignore the failure because the original example executed.",
+      "D. Investigate the stated failure with this action: Define an augmentation policy from label semantics, run ablations, and keep evaluation preprocessing deterministic."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D037-03",
+    "topic_id": "D037",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for image augmentation in this setting: Adapt limited defect-image datasets to changes in lighting and orientation without inventing labels. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D037"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D038-01",
+    "topic_id": "D038",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When can a frozen pretrained backbone be useful?",
+    "choices": [
+      "A. Because it guarantees zero domain shift",
+      "B. Only when all earlier weights are randomly reinitialized",
+      "C. Only when inference is impossible",
+      "D. When labeled data is limited and existing features transfer reasonably well"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D038-02",
+    "topic_id": "D038",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A frozen backbone contains 2 million parameters and trainable new head 5000. How many trainable parameters are left?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D038-03",
+    "topic_id": "D038",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for transfer learning and pretrained vision backbones in this setting: Fine-tune an image classifier for a small defect dataset with a limited annotation budget. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D038"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D039-01",
+    "topic_id": "D039",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the function of an identity shortcut in a residual block?",
+    "choices": [
+      "A. It adds x to a learned transformation F(x)",
+      "B. It requires every activation to be positive",
+      "C. It changes any tensor shape automatically",
+      "D. It removes all gradients"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D039-02",
+    "topic_id": "D039",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A residual block receives scalar x=2 and the residual branch gives -0.3. What is the output?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D039-03",
+    "topic_id": "D039",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for resnet and residual connections in this setting: Build deeper vision networks that train more reliably than equally deep plain stacks. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D039"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D040-01",
+    "topic_id": "D040",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the attention-score matrix size for a ViT with N patch tokens, per head?",
+    "choices": [
+      "A. Only one scalar",
+      "B. N by N",
+      "C. N by 3",
+      "D. H by W regardless of patch size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D040-02",
+    "topic_id": "D040",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A 224 by 224 image uses nonoverlapping 16 by 16 patches. How many patch tokens are there (no class token)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D040-03",
+    "topic_id": "D040",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design and justify a small, reproducible experiment for vision transformers overview in this setting: Global image classification when long-range relationships matter and enough training data or pretraining exists. Identify a baseline, an important failure mode, evaluation evidence, and an acceptance criterion. Explain what evidence would disconfirm your initial choice.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D040"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D041-01",
+    "topic_id": "D041",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which prediction differentiates an object detector from a whole-image classifier?",
+    "choices": [
+      "A. Only one label describing the entire image.",
+      "B. A segmentation mask without instance positions.",
+      "C. A single image embedding with no coordinates.",
+      "D. A category and localization for each detected instance."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D041-02",
+    "topic_id": "D041",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in object detection fundamentals: Confusing image-level accuracy with detection quality overlooks missed objects, duplicate detections and localization error. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Apply this targeted check: Check coordinate conventions and IoU on toy boxes; evaluate per-class precision/recall and mean average precision on independent images.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D041-03",
+    "topic_id": "D041",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for object detection fundamentals in the setting: Inventory counting and object localization in inspection photographs. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Confusing image-level accuracy with detection quality overlooks missed objects, duplicate detections and localization error.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D041-04",
+    "topic_id": "D041",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Two 2×2 detection boxes overlap in a 1×1 square. What is their intersection-over-union, rounded only after computing the exact ratio?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D041"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D042-01",
+    "topic_id": "D042",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which metric directly measures overlap between predicted and true foreground masks?",
+    "choices": [
+      "A. Perplexity of a language sequence.",
+      "B. A clustering silhouette score.",
+      "C. Global classification accuracy across images.",
+      "D. Intersection-over-union computed from mask pixels."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D042-02",
+    "topic_id": "D042",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in image segmentation fundamentals: Pixel accuracy can be misleading when the background dominates and tiny relevant structures are missed. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Validate mask shapes and class mappings, then compare per-class IoU, Dice and boundary failure cases.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D042-03",
+    "topic_id": "D042",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for image segmentation fundamentals in the setting: Medical-image research and satellite-land-cover mapping, with expert review for high-stakes use. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Pixel accuracy can be misleading when the background dominates and tiny relevant structures are missed.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D042-04",
+    "topic_id": "D042",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Two binary segmentation masks each contain three foreground pixels and overlap on two pixels. What is the Dice coefficient?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D042"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D043-01",
+    "topic_id": "D043",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When batching sequences of unequal lengths, how should padded elements affect sequence loss?",
+    "choices": [
+      "A. Exclude padding using a true-length mask.",
+      "B. Shuffle padded positions into earlier timestamps.",
+      "C. Divide only by the largest sequence length.",
+      "D. Treat padding as genuine targets with equal weight."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D043-02",
+    "topic_id": "D043",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in sequence data and variable lengths: Averaging over padded positions biases gradients toward shorter examples and may teach the model to predict padding. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Carry true lengths with batches; assert masks match lengths and test a padded and unpadded calculation for equivalence."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D043-03",
+    "topic_id": "D043",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for sequence data and variable lengths in the setting: Speech recognition and time-series forecasting with variable recording lengths. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Averaging over padded positions biases gradients toward shorter examples and may teach the model to predict padding.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D043-04",
+    "topic_id": "D043",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A batch contains two sequences of actual lengths three and five, both padded to length five. How many token positions should contribute to masked loss?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D043"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D044-01",
+    "topic_id": "D044",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What information allows an RNN to incorporate earlier inputs at a later step?",
+    "choices": [
+      "A. A different independent weight matrix at every time step.",
+      "B. The previous hidden state combined with the current input.",
+      "C. The next input value from the future.",
+      "D. An image-level bounding-box prediction."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D044-02",
+    "topic_id": "D044",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in rnn computation and hidden states: Using an RNN over shuffled sequence positions destroys the temporal interpretation even if the tensor shapes still fit. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Apply this targeted check: Preserve temporal order, define initial states, test recurrence by hand and monitor gradient norms over longer sequences.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D044-03",
+    "topic_id": "D044",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for rnn computation and hidden states in the setting: Sequence classification and event-stream modeling with order-sensitive observations. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Using an RNN over shuffled sequence positions destroys the temporal interpretation even if the tensor shapes still fit.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D044-04",
+    "topic_id": "D044",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In the scalar recurrence h_t=x_t+0.5h_(t−1), with h_0=0 and inputs x_1=2, x_2=4, what is h_2?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D044"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D045-01",
+    "topic_id": "D045",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why do gradients often vanish in long unrolled recurrent networks?",
+    "choices": [
+      "A. Repeated Jacobian products can have magnitudes below one.",
+      "B. Clipping always sets all gradients to zero.",
+      "C. Every recurrent model uses zero biases.",
+      "D. The output vocabulary contains too few tokens."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D045-02",
+    "topic_id": "D045",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in vanishing and exploding gradients in rnns: Treating clipping as a cure for vanishing gradients ignores the need for gated architectures, skip paths or shorter dependencies. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Apply this targeted check: Measure gradient norms by sequence depth, compare gated cells, and clip exploding gradients using a documented threshold."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D045-03",
+    "topic_id": "D045",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for vanishing and exploding gradients in rnns in the setting: Training long sequence models where early events should influence late predictions. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Treating clipping as a cure for vanishing gradients ignores the need for gated architectures, skip paths or shorter dependencies.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D045-04",
+    "topic_id": "D045",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A recurrent Jacobian has magnitude 0.5 at each of six successive steps. What is the product magnitude?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D045"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D046-01",
+    "topic_id": "D046",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which LSTM component explicitly stores gated information across time?",
+    "choices": [
+      "A. A static dataset split mask.",
+      "B. Only the final softmax output.",
+      "C. The cell state updated by forget and input gates.",
+      "D. The optimizer learning-rate schedule."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D046-02",
+    "topic_id": "D046",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in lstm gates and memory cells: A forget gate near zero repeatedly discards context even if the output shape is correct. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Visualize gate activations over time, verify gate bounds and compare with a simple RNN on delayed-dependency tasks."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D046-03",
+    "topic_id": "D046",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for lstm gates and memory cells in the setting: Remembering an earlier sensor event while processing a long sequence of intermediate measurements. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “A forget gate near zero repeatedly discards context even if the output shape is correct.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D046-04",
+    "topic_id": "D046",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An LSTM cell has previous cell value four, forget gate 0.75, input gate 0.5, and candidate value two. Compute the new cell value.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D046"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D047-01",
+    "topic_id": "D047",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In a GRU, what does the update gate control?",
+    "choices": [
+      "A. The mixture of previous hidden state and new candidate.",
+      "B. The training/test split proportions.",
+      "C. The number of dataset categories.",
+      "D. The size of convolution kernels."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D047-02",
+    "topic_id": "D047",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in gru architecture: Confusing GRU update-gate conventions can reverse the interpretation of retain versus replace across implementations. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Apply this targeted check: Read the library's exact equations, test a scalar gated example and compare parameter count under identical hidden sizes.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D047-03",
+    "topic_id": "D047",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for gru architecture in the setting: Lightweight sequence models for constrained hardware and short-to-medium sequences. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Confusing GRU update-gate conventions can reverse the interpretation of retain versus replace across implementations.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D047-04",
+    "topic_id": "D047",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A GRU uses h_t=(1−z)n+z h_prev. For z=0.75, n=10, h_prev=4, what is h_t?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D047"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D048-01",
+    "topic_id": "D048",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What must be shifted when training an autoregressive encoder-decoder target sequence?",
+    "choices": [
+      "A. Validation rows into the training split.",
+      "B. Every input token by a random position.",
+      "C. Source labels into embedding vector dimensions.",
+      "D. Decoder inputs and next-token targets by one position."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D048-02",
+    "topic_id": "D048",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in seq2seq encoder-decoder models: Training decoder inputs and targets without shifting by one allows trivial copying instead of next-token prediction. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Apply this targeted check: Test BOS/EOS shifting, mask padding and evaluate full generated sequences rather than only teacher-forced token loss.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D048-03",
+    "topic_id": "D048",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for seq2seq encoder-decoder models in the setting: Translation, summarization and structured sequence transformation. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Training decoder inputs and targets without shifting by one allows trivial copying instead of next-token prediction.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D048-04",
+    "topic_id": "D048",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "The target sequence contains four tokens including BOS and EOS. How many shifted next-token predictions are supervised?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D048"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D049-01",
+    "topic_id": "D049",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the main training-inference mismatch introduced by teacher forcing?",
+    "choices": [
+      "A. Inference always knows the future true token.",
+      "B. Training never uses target tokens.",
+      "C. Training sees gold previous tokens, inference sees generated previous tokens.",
+      "D. The encoder cannot process a batch."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D049-02",
+    "topic_id": "D049",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in teacher forcing: Excellent teacher-forced likelihood need not translate into reliable free-running generation. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Compare teacher-forced evaluation with actual autoregressive decoding and record error propagation under controlled prompts.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D049-03",
+    "topic_id": "D049",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for teacher forcing in the setting: Sequence decoders, predictive maintenance event generation and text modeling. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Excellent teacher-forced likelihood need not translate into reliable free-running generation.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D049-04",
+    "topic_id": "D049",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "All five training decoder steps use ground-truth previous tokens. What is the teacher-forcing fraction?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D049"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D050-01",
+    "topic_id": "D050",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does sequence attention produce from encoder values?",
+    "choices": [
+      "A. Only the final unweighted encoder state.",
+      "B. A categorical class ID independent of source positions.",
+      "C. A permanent replacement for evaluation data.",
+      "D. A weighted combination based on query-key relevance scores."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D050-02",
+    "topic_id": "D050",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in attention before transformers: Attention weights alone are not proof of causal explanation, and masking the wrong axis can attend to padded tokens. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Apply this targeted check: Check score dimensions, normalized weights, padding masks and attention ablations on controlled examples.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D050-03",
+    "topic_id": "D050",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for attention before transformers in the setting: Alignment between text snippets and generated responses or source-target sequences. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Attention weights alone are not proof of causal explanation, and masking the wrong axis can attend to padded tokens.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D050-04",
+    "topic_id": "D050",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Normalized attention weights are 0.25, 0.5 and 0.25, with scalar values 2,8,4. What is the resulting context value?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D050"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D051-01",
+    "topic_id": "D051",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which rule prevents future information from leaking into a temporal forecast?",
+    "choices": [
+      "A. Fit normalization using the final test period.",
+      "B. Permit every query to see all later observations.",
+      "C. Restrict features and fitted transforms to data available at prediction time.",
+      "D. Randomly shuffle all timestamps before each split."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D051-02",
+    "topic_id": "D051",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in temporal evaluation and sequence masking: Randomly mixing future observations into training or fitting scalers on the full series creates temporal leakage. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Apply this targeted check: Record forecast horizon and information availability, fit transforms on training only, and test an explicit no-future-dependency invariant.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Ignore the observed failure because the algorithm has a familiar name."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D051-03",
+    "topic_id": "D051",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for temporal evaluation and sequence masking in the setting: Demand prediction and streaming sequence classification under changing conditions. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Randomly mixing future observations into training or fitting scalers on the full series creates temporal leakage.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D051-04",
+    "topic_id": "D051",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With causal self-attention and sequence length four, counting each token's ability to attend to itself, how many query-key positions are allowed?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D051"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D052-01",
+    "topic_id": "D052",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why should token IDs and vocabulary mapping be frozen at inference?",
+    "choices": [
+      "A. Unknown tokens should create new parameters without retraining.",
+      "B. Changing the mapping changes the meaning of trained embedding rows.",
+      "C. The vocabulary is irrelevant to embedding lookup.",
+      "D. Higher token IDs always represent more similar words."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D052-02",
+    "topic_id": "D052",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in text preprocessing and token ids: Rebuilding the vocabulary on validation data leaks information and makes previously trained embedding rows mean something different. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Apply this targeted check: Freeze tokenizer and vocab versions, test unknowns and ensure identical preprocessing in training and inference."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D052-03",
+    "topic_id": "D052",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for text preprocessing and token ids in the setting: Reliable text classification and language-model input pipelines. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Rebuilding the vocabulary on validation data leaks information and makes previously trained embedding rows mean something different.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D052-04",
+    "topic_id": "D052",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A frozen vocabulary maps '<unk>' to zero and 'cat' to one. What ID should the unknown word 'jumped' receive under unknown-token fallback?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D052"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D053-01",
+    "topic_id": "D053",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is a defining mechanism of byte-pair encoding?",
+    "choices": [
+      "A. Iteratively merge frequent adjacent symbols using learned merge order.",
+      "B. Force every word to have exactly one character.",
+      "C. Choose random words at every inference step.",
+      "D. Sort subwords only by Unicode code point."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D053-02",
+    "topic_id": "D053",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in tokenization: bpe, wordpiece and sentencepiece: Applying a different Unicode normalization or a different merge-order list at inference silently changes token IDs. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Apply this targeted check: Test deterministic encode/decode round trips for spaces, unknown Unicode, punctuation and repeated subwords."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D053-03",
+    "topic_id": "D053",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for tokenization: bpe, wordpiece and sentencepiece in the setting: Constructing stable vocabularies for small language models and document indexing. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Applying a different Unicode normalization or a different merge-order list at inference silently changes token IDs.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D053-04",
+    "topic_id": "D053",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Starting with three symbols ['l','o','w'], suppose one merge joins l and o, and a second joins lo and w. How many merge operations were applied?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D053"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D054-01",
+    "topic_id": "D054",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the tensor shape of an embedding lookup for batch B, sequence T and width d?",
+    "choices": [
+      "A. d by d regardless of the input.",
+      "B. B by T by d.",
+      "C. T by d by number of labels.",
+      "D. B by vocabulary size only."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D054-02",
+    "topic_id": "D054",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in embeddings and embedding lookup: Sending unrecognized token IDs beyond the vocabulary size causes index errors; mixing tokenizers changes what rows mean. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Apply this targeted check: Assert token-ID ranges, preserve vocabulary versions and inspect learned representations on held-out tasks.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D054-03",
+    "topic_id": "D054",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for embeddings and embedding lookup in the setting: Language models, recommendation embeddings and categorical features. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Sending unrecognized token IDs beyond the vocabulary size causes index errors; mixing tokenizers changes what rows mean.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D054-04",
+    "topic_id": "D054",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An embedding table has ten entries and four dimensions per entry. How many scalar parameters are stored?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D054"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D055-01",
+    "topic_id": "D055",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why add positional information to a content-only Transformer input?",
+    "choices": [
+      "A. It replaces all learned token embeddings.",
+      "B. It guarantees extrapolation to any length.",
+      "C. It always reduces quadratic attention cost to linear.",
+      "D. Self-attention alone lacks an explicit ordering signal."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D055-02",
+    "topic_id": "D055",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in positional encodings and position embeddings: Assuming learned absolute positions generalize to lengths never seen during training can lead to extrapolation failures. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Check positional vectors' shape, collisions and behavior beyond training lengths; compare alternatives by held-out context length.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D055-03",
+    "topic_id": "D055",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for positional encodings and position embeddings in the setting: Maintaining order information in Transformer-based sequence models. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Assuming learned absolute positions generalize to lengths never seen during training can lead to extrapolation failures.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D055-04",
+    "topic_id": "D055",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What is the cosine component of the two-dimensional sinusoidal positional encoding at position zero?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D055"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D056-01",
+    "topic_id": "D056",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What are queries, keys and values in standard Transformer attention?",
+    "choices": [
+      "A. Learned projections used to score and aggregate contextual information.",
+      "B. An automatic replacement for the tokenizer.",
+      "C. Labels for training, validation and test subsets.",
+      "D. Three copies of the final accuracy metric."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D056-02",
+    "topic_id": "D056",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in attention query, key and value projections: Swapping sequence and feature dimensions can produce mathematically valid but semantically incorrect attention. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Assert all projected shapes, test attention score symmetry expectations carefully (scores need not be symmetric), and inspect masked logits.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D056-03",
+    "topic_id": "D056",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for attention query, key and value projections in the setting: Analyzing Transformer attention heads and debugging tensor dimension mismatches. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Swapping sequence and feature dimensions can produce mathematically valid but semantically incorrect attention.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D056-04",
+    "topic_id": "D056",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For five query positions and five key positions, how many scalar attention compatibility scores are produced by QK-transpose for one head?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D056"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D057-01",
+    "topic_id": "D057",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Why divide attention logits by the square root of key dimension?",
+    "choices": [
+      "A. To limit score variance growth and softmax saturation under common assumptions.",
+      "B. To replace softmax with thresholding.",
+      "C. To guarantee attention weights are uniform.",
+      "D. To remove the need for causal masking."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D057-02",
+    "topic_id": "D057",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in scaled dot-product attention: Using an additive zero for a forbidden position does not mask it; the forbidden logit must be excluded before softmax. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Check scale, masked positions, probability sums and output shapes in an independent miniature implementation."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D057-03",
+    "topic_id": "D057",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for scaled dot-product attention in the setting: Foundation of Transformer encoders, decoders and causal language models. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Using an additive zero for a forbidden position does not mask it; the forbidden logit must be excluded before softmax.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D057-04",
+    "topic_id": "D057",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a query-key dot product of six and key width four, what is its square-root-scaled attention logit?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D057"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D058-01",
+    "topic_id": "D058",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "When is splitting d_model into h equal attention heads valid?",
+    "choices": [
+      "A. Only when the batch contains exactly h examples.",
+      "B. When d_model is divisible by h.",
+      "C. Only when sequence length equals model width.",
+      "D. When h is strictly larger than d_model."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D058-02",
+    "topic_id": "D058",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in multi-head attention: Choosing a head count that does not divide the model width breaks reshape assumptions; more heads do not automatically improve accuracy. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Assert d_model modulo n_heads equals zero, verify split/merge inverses and compare equal-compute baselines."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D058-03",
+    "topic_id": "D058",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for multi-head attention in the setting: Designing efficient Transformer blocks under memory constraints. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Choosing a head count that does not divide the model width breaks reshape assumptions; more heads do not automatically improve accuracy.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D058-04",
+    "topic_id": "D058",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A multi-head attention module has model width twelve and three equal heads. What is the width of one head?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D058"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D059-01",
+    "topic_id": "D059",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What distinguishes cross-attention from decoder self-attention?",
+    "choices": [
+      "A. Cross-attention cannot use padding masks.",
+      "B. Queries and key/value states may come from different sequences.",
+      "C. Cross-attention never uses learned projections.",
+      "D. Decoder self-attention always has distinct source and target lengths."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D059-02",
+    "topic_id": "D059",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in self-attention versus cross-attention: Assuming the two sequence lengths are equal can create subtle broadcasting or mask errors. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Apply this targeted check: Write tensor-shape contracts explicitly and test unequal source/target lengths with padding masks.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D059-03",
+    "topic_id": "D059",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for self-attention versus cross-attention in the setting: Machine translation and multimodal fusion between text and images. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Assuming the two sequence lengths are equal can create subtle broadcasting or mask errors.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D059-04",
+    "topic_id": "D059",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A cross-attention layer has three decoder query positions and seven encoder key positions. How many scores per head?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D059"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D060-01",
+    "topic_id": "D060",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What must a causal attention mask prevent?",
+    "choices": [
+      "A. A position attending to later positions in the sequence.",
+      "B. The model from applying a softmax.",
+      "C. Every token attending to any previous token.",
+      "D. A position attending to its own representation."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D060-02",
+    "topic_id": "D060",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in causal masking and padding masks: Applying a mask after softmax without renormalization produces incorrect probability mass and may leak future tokens during training. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Construct masks from position and true length; assert every future entry has zero attention probability."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D060-03",
+    "topic_id": "D060",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for causal masking and padding masks in the setting: Causal text generation and packed variable-length training batches. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Applying a mask after softmax without renormalization produces incorrect probability mass and may leak future tokens during training.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D060-04",
+    "topic_id": "D060",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A causal mask for four tokens permits each query to see earlier tokens and itself. How many mask entries are permitted?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D060"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D061-01",
+    "topic_id": "D061",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What are the central sublayers of a Transformer encoder block?",
+    "choices": [
+      "A. A mandatory encoder-decoder cross-attention stage.",
+      "B. Only a data loader and training optimizer.",
+      "C. Self-attention and positionwise feed-forward processing with residual/norm paths.",
+      "D. Only a recurrent cell and beam search."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D061-02",
+    "topic_id": "D061",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in transformer encoder block: Assuming normalization and residual ordering are interchangeable with pretrained weights changes model behavior. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Keep consistent pre-norm/post-norm order, test input/output shapes and record attention mask semantics.",
+      "B. Silently rewrite the evaluation labels until the output appears correct.",
+      "C. Ignore the observed failure because the algorithm has a familiar name.",
+      "D. Accept the original tiny example as complete proof and skip negative tests."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D061-03",
+    "topic_id": "D061",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for transformer encoder block in the setting: Text encoders and contextual embeddings for classification and retrieval. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Assuming normalization and residual ordering are interchangeable with pretrained weights changes model behavior.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D061-04",
+    "topic_id": "D061",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A Transformer feed-forward network has dimension eight, intermediate dimension 32, and no biases. How many matrix weight scalars are there in 8→32→8?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D061"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D062-01",
+    "topic_id": "D062",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which attention operation is required for a decoder-only causal language model?",
+    "choices": [
+      "A. Mandatory cross-attention to a separate source encoder.",
+      "B. Unmasked access to future target tokens.",
+      "C. Masked self-attention over previous and current tokens.",
+      "D. Only convolution over image patches."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D062-02",
+    "topic_id": "D062",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in transformer decoder block: Unmasked decoder self-attention during training lets it peek at future targets and produces misleadingly good loss. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Ignore the observed failure because the algorithm has a familiar name.",
+      "B. Accept the original tiny example as complete proof and skip negative tests.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Test causal invariance: changing future tokens must not alter logits at earlier positions."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D062-03",
+    "topic_id": "D062",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for transformer decoder block in the setting: Translation decoders and text-only autoregressive Transformers. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Unmasked decoder self-attention during training lets it peek at future targets and produces misleadingly good loss.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D062"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D063-01",
+    "topic_id": "D063",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "How does LayerNorm differ from BatchNorm in a typical Transformer?",
+    "choices": [
+      "A. It normalizes features within each example rather than across batch examples.",
+      "B. It eliminates all need for residual connections.",
+      "C. It requires a minimum batch size of 128.",
+      "D. It must recompute global batch statistics during inference."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D063-02",
+    "topic_id": "D063",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in layer normalization and residual connections: Applying a training/evaluation batch-statistics interpretation to LayerNorm confuses it with BatchNorm, and mismatched residual shapes prevent addition. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Apply this targeted check: Test normalization at batch size one and verify residual operands have equal shapes.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Silently rewrite the evaluation labels until the output appears correct."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D063-03",
+    "topic_id": "D063",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for layer normalization and residual connections in the setting: Stable deep Transformer training on variable batch sizes. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Applying a training/evaluation batch-statistics interpretation to LayerNorm confuses it with BatchNorm, and mismatched residual shapes prevent addition.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D063-04",
+    "topic_id": "D063",
+    "difficulty": "Application",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Layer-normalize a single vector (1,3) with population variance, gamma=1, beta=0 and epsilon omitted because variance is positive. Find the second component.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D063"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D064-01",
+    "topic_id": "D064",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What are the supervised targets for next-token modeling?",
+    "choices": [
+      "A. Only the final document category.",
+      "B. The same input token at the same position without shifting.",
+      "C. The first token repeated at every step.",
+      "D. The next tokens in the sequence, shifted relative to inputs."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D064-02",
+    "topic_id": "D064",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in next-token prediction and language-model pretraining: Evaluating on training text or failing to shift labels inflates apparent performance and may let the model merely copy tokens. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Accept the original tiny example as complete proof and skip negative tests.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Silently rewrite the evaluation labels until the output appears correct.",
+      "D. Apply this targeted check: Check target shift, random-seed reproducibility, document split boundaries and generation on unseen prompts."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D064-03",
+    "topic_id": "D064",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for next-token prediction and language-model pretraining in the setting: Pretraining a tiny causal text model with transparent loss computation. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Evaluating on training text or failing to shift labels inflates apparent performance and may let the model merely copy tokens.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D064"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D065-01",
+    "topic_id": "D065",
+    "difficulty": "Foundation",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "What does top-p decoding restrict?",
+    "choices": [
+      "A. The number of training epochs.",
+      "B. Only words present in the original prompt.",
+      "C. The smallest ranked token set whose cumulative probability reaches a threshold.",
+      "D. Exactly p tokens independent of their probability."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D065-02",
+    "topic_id": "D065",
+    "difficulty": "Engineering",
+    "modality": "debugging",
+    "grading_mode": "objective_auto",
+    "problem_statement": "You encounter this failure in decoding: greedy, temperature, top-k and top-p: Top-p and top-k are not interchangeable generally; sampling can yield invalid claims even if next-token likelihood is high. Which engineering action is justified by the evidence?",
+    "choices": [
+      "A. Silently rewrite the evaluation labels until the output appears correct.",
+      "B. Ignore the observed failure because the algorithm has a familiar name.",
+      "C. Accept the original tiny example as complete proof and skip negative tests.",
+      "D. Apply this targeted check: Record decoding parameters and random seeds, validate outputs against task constraints, and compare factuality under multiple policies."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D065-03",
+    "topic_id": "D065",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Plan a reproducible engineering evaluation for decoding: greedy, temperature, top-k and top-p in the setting: Controlling language-model generation for structured outputs and safe assistant responses. Specify an appropriate baseline, a counterexample, a metric and a stopping or acceptance rule. How would the specific failure “Top-p and top-k are not interchangeable generally; sampling can yield invalid claims even if next-token likelihood is high.” show up in your results?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D065"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D066-01",
+    "topic_id": "D066",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "An autoencoder maps a $784$-dim image to a $32$-dim bottleneck latent code. What is the compression ratio $d_{\\text{in}} / d_{\\text{latent}}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D066-02",
+    "topic_id": "D066",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Autoencoders** (D066)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Assuming an overcomplete autoencoder ($k \\ge d$) without noise/sparsity learns useful features (it trivially learns the identity function!).",
+      "C) Enforcing deterministic seeds and explicit unit tests on Autoencoders",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D066-03",
+    "topic_id": "D066",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Autoencoders** (D066) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming an overcomplete autoencoder ($k \\ge d$) without noise/sparsity learns useful feat`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D066"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D067-01",
+    "topic_id": "D067",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "For a 1D standard-normal prior $N(0,1)$ and posterior $q(z|x) = N(\\mu=2, \\sigma^2=1)$, what is $D_{\\text{KL}}(q \\| p) = \\frac{1}{2}(\\mu^2 + \\sigma^2 - 1 - \\ln \\sigma^2)$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D067-02",
+    "topic_id": "D067",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Variational autoencoders** (D067)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Enforcing deterministic seeds and explicit unit tests on Variational autoencoders",
+      "C) Backpropagating directly through a stochastic `sample(mu, sigma)` node (the reparameterization trick isolates randomness in $\\epsilon$ so gradients flow smoothly through $\\mu$ and $\\sigma$!).",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D067-03",
+    "topic_id": "D067",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Variational autoencoders** (D067) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Backpropagating directly through a stochastic `sample(mu, sigma)` node (the reparameteriza`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D067"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D068-01",
+    "topic_id": "D068",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "At the global Nash equilibrium of a vanilla GAN where $p_g = p_{\\text{data}}$, what probability $D^*(x)$ does the optimal discriminator output everywhere?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D068-02",
+    "topic_id": "D068",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Generative adversarial networks** (D068)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Assuming lower generator loss monotonically indicates better sample quality (in minimax games, $G$ and $D$ losses oscillate and cannot track quality alone!).",
+      "D) Enforcing deterministic seeds and explicit unit tests on Generative adversarial networks"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D068-03",
+    "topic_id": "D068",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Generative adversarial networks** (D068) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming lower generator loss monotonically indicates better sample quality (in minimax ga`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D068"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D069-01",
+    "topic_id": "D069",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In DDPM forward diffusion $x_t = \\sqrt{\\bar{\\alpha}_t} x_0 + \\sqrt{1 - \\bar{\\alpha}_t}\\epsilon$, if $\\bar{\\alpha}_t = 0.36$, what is the noise coefficient $\\sqrt{1 - \\bar{\\alpha}_t}$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D069-02",
+    "topic_id": "D069",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Diffusion models and denoising** (D069)?",
+    "choices": [
+      "A) Thinking training requires simulating all $t=1..1000$ forward steps sequentially (the closed-form $\\sqrt{\\bar{\\alpha}_t}$ jump samples any $x_t$ in $O(1)$!).",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on Diffusion models and denoising",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D069-03",
+    "topic_id": "D069",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Diffusion models and denoising** (D069) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Thinking training requires simulating all $t=1..1000$ forward steps sequentially (the clos`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D069"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D070-01",
+    "topic_id": "D070",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In InfoNCE contrastive loss with batch size $B = 64$ pairs (1 positive + 63 negatives per anchor), what is the uniform-random baseline loss $\\ln(64)$ rounded to 2 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D070-02",
+    "topic_id": "D070",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Contrastive and self-supervised representation learning** (D070)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Neglecting representation collapse diagnostics (monitor embedding rank / effective singular values!).",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Enforcing deterministic seeds and explicit unit tests on Contrastive and self-supervised representation learning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D070-03",
+    "topic_id": "D070",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Contrastive and self-supervised representation learning** (D070) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Neglecting representation collapse diagnostics (monitor embedding rank / effective singula`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D070"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D071-01",
+    "topic_id": "D071",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A pretrained network has 100M total parameters; freezing the backbone leaves only a $1024 \\times 10$ linear head (with bias) trainable. How many trainable parameters are there?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D071-02",
+    "topic_id": "D071",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Fine-tuning pretrained networks** (D071)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Enforcing deterministic seeds and explicit unit tests on Fine-tuning pretrained networks",
+      "D) Using pretraining learning rates ($10^{-3}$) for full fine-tuning, destroying pretrained representations in epoch 1 (catastrophic forgetting!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D071-03",
+    "topic_id": "D071",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Fine-tuning pretrained networks** (D071) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Using pretraining learning rates ($10^{-3}$) for full fine-tuning, destroying pretrained r`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D071-04",
+    "topic_id": "D071",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Fine-tuning pretrained networks** (D071), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Fine-tuning pretrained networks requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Always benchmark a frozen linear probe first; use smaller LR ($10\\text{--}100\\times$ lower than pretraining) and monitor both target task va",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D071"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D072-01",
+    "topic_id": "D072",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A $1024 \\times 1024$ weight matrix is adapted with LoRA rank $r = 8$. How many trainable adapter parameters $r(d_{\\text{in}} + d_{\\text{out}})$ does LoRA add?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D072-02",
+    "topic_id": "D072",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **LoRA and parameter-efficient fine-tuning** (D072)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Initializing both $A$ and $B$ to zero (kills all gradients — $A$ must be random Gaussian and $B$ zero!).",
+      "C) Enforcing deterministic seeds and explicit unit tests on LoRA and parameter-efficient fine-tuning",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D072-03",
+    "topic_id": "D072",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **LoRA and parameter-efficient fine-tuning** (D072) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Initializing both $A$ and $B$ to zero (kills all gradients — $A$ must be random Gaussian a`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D072-04",
+    "topic_id": "D072",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **LoRA and parameter-efficient fine-tuning** (D072), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Holdout data should be merged into training before fitting parameters",
+      "C) Apply LoRA to attention projections (`q, k, v, o`) AND MLP projections (`gate, up, down`) for best quality; use $r \\in \\{8, 16, 32\\}$ and ve",
+      "D) LoRA and parameter-efficient fine-tuning requires zero validation data or baseline comparison because its outputs are self-verifying"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D072"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D073-01",
+    "topic_id": "D073",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Quantizing a 7-billion-parameter model from `fp16` (2 bytes/param) to `int4` (0.5 bytes/param) reduces raw weight memory by what factor?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D073-02",
+    "topic_id": "D073",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Quantization and model compression** (D073)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Assuming per-tensor `int4` quantization works cleanly without group-wise scaling (a single outlier weight ruins the scale for millions of small weights!).",
+      "C) Enforcing deterministic seeds and explicit unit tests on Quantization and model compression",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D073-03",
+    "topic_id": "D073",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Quantization and model compression** (D073) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming per-tensor `int4` quantization works cleanly without group-wise scaling (a single`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D073"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D074-01",
+    "topic_id": "D074",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Fine-tuning costs $500 upfront and saves $0.005 per request compared to a long-prompt RAG setup. At how many requests $N$ does fine-tuning break even?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D074-02",
+    "topic_id": "D074",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Prompting versus fine-tuning versus RAG** (D074)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Trying to 'teach' a model daily-changing inventory or user-specific private records via fine-tuning instead of RAG (causes stale hallucinations and privacy leaks!).",
+      "D) Enforcing deterministic seeds and explicit unit tests on Prompting versus fine-tuning versus RAG"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D074-03",
+    "topic_id": "D074",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Prompting versus fine-tuning versus RAG** (D074) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Trying to 'teach' a model daily-changing inventory or user-specific private records via fi`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D074-04",
+    "topic_id": "D074",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Prompting versus fine-tuning versus RAG** (D074), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Always establish a strong prompted baseline and controlled evaluation harness BEFORE investing in RAG or fine-tuning; combine RAG + fine-tun",
+      "B) Holdout data should be merged into training before fitting parameters",
+      "C) Prompting versus fine-tuning versus RAG requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "D) Asymptotic memory and latency are always O(1) independent of input or context size"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D074"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D075-01",
+    "topic_id": "D075",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Data-parallel training runs across 8 GPUs with per-GPU micro-batch size 4 and 4 gradient accumulation steps. What is the effective global batch size?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D075-02",
+    "topic_id": "D075",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Distributed-training concepts** (D075)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Distributed-training concepts",
+      "D) Assuming 8 GPUs always give an exact $8\\times$ wall-clock speedup (communication overhead, stragglers, and global batch-size scaling limits create sublinear scaling!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D075-03",
+    "topic_id": "D075",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Distributed-training concepts** (D075) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming 8 GPUs always give an exact $8\\times$ wall-clock speedup (communication overhead,`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D075"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D076-01",
+    "topic_id": "D076",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "With $L=32$ layers, $n_{\\text{kv}}=8$ KV heads, $d_h=128$, $T=1024$ tokens, batch $B=1$, and `fp16` (2 bytes), how many MB ($1024^2$ bytes) is the KV cache $2 L n_{\\text{kv}} d_h T B \\cdot 2$?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D076-02",
+    "topic_id": "D076",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Attention complexity and KV caching** (D076)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Attention complexity and KV caching",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Assuming FlashAttention is an approximation (it computes *exact* attention using online tiled softmax rescaling!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D076-03",
+    "topic_id": "D076",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Attention complexity and KV caching** (D076) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming FlashAttention is an approximation (it computes *exact* attention using online ti`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D076-04",
+    "topic_id": "D076",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Attention complexity and KV caching** (D076), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Use FlashAttention (`scaled_dot_product_attention`), GQA, PagedAttention (eliminating KV fragmentation), and KV quantization for long-contex",
+      "B) Attention complexity and KV caching requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D076"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D077-01",
+    "topic_id": "D077",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A benchmark has 500 questions; 100 leaked into training where the model scores 100%, while on the 400 clean questions it scores 60%. What is the inflated reported accuracy (%)?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D077-02",
+    "topic_id": "D077",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Benchmarks, ablations and evaluation leakage** (D077)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Enforcing deterministic seeds and explicit unit tests on Benchmarks, ablations and evaluation leakage",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Comparing a heavily tuned new model against an untuned default baseline and claiming a breakthrough."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D077-03",
+    "topic_id": "D077",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Benchmarks, ablations and evaluation leakage** (D077) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Comparing a heavily tuned new model against an untuned default baseline and claiming a bre`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D077-04",
+    "topic_id": "D077",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Benchmarks, ablations and evaluation leakage** (D077), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Audit public benchmark leakage, use dynamic/private held-out test suites, report multi-seed mean $\\pm$ std, and verify baseline hyperparamet",
+      "C) Benchmarks, ablations and evaluation leakage requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D077"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D078-01",
+    "topic_id": "D078",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under an $L_\\infty$ FGSM perturbation $x' = x + \\epsilon \\operatorname{sign}(\\nabla_x L)$ with $\\epsilon = 0.03$, what is the maximum absolute change to any single input pixel?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D078-02",
+    "topic_id": "D078",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Robustness, adversarial inputs and distribution shift** (D078)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Assuming high i.i.d. test accuracy implies robustness to tiny adversarial or covariate shifts.",
+      "C) Enforcing deterministic seeds and explicit unit tests on Robustness, adversarial inputs and distribution shift",
+      "D) Logging exact versioned artifacts and measuring slice-level metrics"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D078-03",
+    "topic_id": "D078",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Robustness, adversarial inputs and distribution shift** (D078) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming high i.i.d. test accuracy implies robustness to tiny adversarial or covariate shi`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D078-04",
+    "topic_id": "D078",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Robustness, adversarial inputs and distribution shift** (D078), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Holdout data should be merged into training before fitting parameters",
+      "B) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "C) Test models on synthetic corruption stress tests (noise, missingness, domain shift) and OOD inputs before deployment; never rely on gradient",
+      "D) Robustness, adversarial inputs and distribution shift requires zero validation data or baseline comparison because its outputs are self-verifying"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D078"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D079-01",
+    "topic_id": "D079",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In Hinton knowledge distillation with temperature $T = 2$, the soft-target KL term is multiplied by $T^2$ to preserve gradient scale. What is that multiplier?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D079-02",
+    "topic_id": "D079",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Knowledge distillation** (D079)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Enforcing deterministic seeds and explicit unit tests on Knowledge distillation",
+      "D) Forgetting the $\\tau^2$ multiplier on the soft KL term (causes soft-target gradients to shrink by $1/\\tau^2$ as $\\tau$ increases!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D079-03",
+    "topic_id": "D079",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Knowledge distillation** (D079) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Forgetting the $\\tau^2$ multiplier on the soft KL term (causes soft-target gradients to sh`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D079"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D080-01",
+    "topic_id": "D080",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Under Chinchilla compute-optimal scaling ($D \\approx 20 P$), approximately how many billion training tokens $D$ are optimal for a $P = 7$B parameter model?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D080-02",
+    "topic_id": "D080",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Scaling laws and compute-data trade-offs** (D080)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on Scaling laws and compute-data trade-offs",
+      "B) Logging exact versioned artifacts and measuring slice-level metrics",
+      "C) Treating power-law pretraining loss as guaranteed downstream task mastery (downstream metrics can exhibit sharp thresholds or saturate under data quality bottlenecks).",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D080-03",
+    "topic_id": "D080",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Scaling laws and compute-data trade-offs** (D080) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Treating power-law pretraining loss as guaranteed downstream task mastery (downstream metr`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D080"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D081-01",
+    "topic_id": "D081",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In DPO with $\\beta = 0.1$, if the log-probability ratio difference $\\Delta = (\\log \\frac{\\pi(y_w)}{\\pi_{\\text{ref}}(y_w)} - \\log \\frac{\\pi(y_l)}{\\pi_{\\text{ref}}(y_l)}) = 0$, what is the DPO loss $-\\ln \\sigma(0)$ rounded to 3 decimals?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D081-02",
+    "topic_id": "D081",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **RLHF and preference optimization overview** (D081)?",
+    "choices": [
+      "A) Enforcing deterministic seeds and explicit unit tests on RLHF and preference optimization overview",
+      "B) Separating training/calibration folds from final holdout evaluation",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Assuming DPO is strictly superior to online RL everywhere (offline DPO suffers distribution shift when $\\pi_\\theta$ moves away from the static preference dataset!)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D081-03",
+    "topic_id": "D081",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **RLHF and preference optimization overview** (D081) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming DPO is strictly superior to online RL everywhere (offline DPO suffers distributio`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D081-04",
+    "topic_id": "D081",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **RLHF and preference optimization overview** (D081), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) RLHF and preference optimization overview requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "B) Always run SFT first to initialize $\\pi_{\\text{ref}}$, audit preference data for verbosity/sycophancy bias, and evaluate with held-out blind",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D081"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D082-01",
+    "topic_id": "D082",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In CLIP symmetric contrastive pretraining with batch size $N = 32$ image-text pairs, how many entries are in the $N \\times N$ cosine similarity matrix?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D082-02",
+    "topic_id": "D082",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Multimodal representation learning** (D082)?",
+    "choices": [
+      "A) Separating training/calibration folds from final holdout evaluation",
+      "B) Assuming CLIP-style bag-of-concepts embeddings reliably distinguish compositional relations ('dog chasing cat' vs 'cat chasing dog').",
+      "C) Logging exact versioned artifacts and measuring slice-level metrics",
+      "D) Enforcing deterministic seeds and explicit unit tests on Multimodal representation learning"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D082-03",
+    "topic_id": "D082",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Multimodal representation learning** (D082) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Assuming CLIP-style bag-of-concepts embeddings reliably distinguish compositional relation`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D082"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D083-01",
+    "topic_id": "D083",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Dynamic batching serves 16 requests together in 40 ms instead of 10 ms each sequentially. What is the throughput speedup factor?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D083-02",
+    "topic_id": "D083",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Model serving and inference batching** (D083)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Enforcing deterministic seeds and explicit unit tests on Model serving and inference batching",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Benchmarking serving throughput only at batch size 1 (completely misses continuous-batching scalability)."
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D083-03",
+    "topic_id": "D083",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Model serving and inference batching** (D083) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Benchmarking serving throughput only at batch size 1 (completely misses continuous-batchin`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D083-04",
+    "topic_id": "D083",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Model serving and inference batching** (D083), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Holdout data should be merged into training before fitting parameters",
+      "B) Measure TTFT, ITL, and throughput under realistic skewed prompt/output length distributions (never just fixed synthetic lengths!), and set s",
+      "C) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "D) Model serving and inference batching requires zero validation data or baseline comparison because its outputs are self-verifying"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D083"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D084-01",
+    "topic_id": "D084",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "A GPU has 100 TFLOP/s peak compute and 2 TB/s memory bandwidth. What is its ridge-point arithmetic intensity (FLOPs/byte) separating memory-bound from compute-bound kernels?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D084-02",
+    "topic_id": "D084",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Profiling FLOPs, memory and latency** (D084)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Enforcing deterministic seeds and explicit unit tests on Profiling FLOPs, memory and latency",
+      "C) Counting FLOPs alone to predict wall-clock latency (memory-bandwidth-bound ops with few FLOPs often dominate runtime!).",
+      "D) Separating training/calibration folds from final holdout evaluation"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D084-03",
+    "topic_id": "D084",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Profiling FLOPs, memory and latency** (D084) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Counting FLOPs alone to predict wall-clock latency (memory-bandwidth-bound ops with few FL`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D084-04",
+    "topic_id": "D084",
+    "difficulty": "Engineering",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Regarding the computational and operational envelope of **Profiling FLOPs, memory and latency** (D084), which statement accurately characterizes its implementation requirements?",
+    "choices": [
+      "A) Asymptotic memory and latency are always O(1) independent of input or context size",
+      "B) Always warm up before timing, synchronize GPU streams (`torch.cuda.synchronize()`) around timers, and optimize the largest measured bottlene",
+      "C) Profiling FLOPs, memory and latency requires zero validation data or baseline comparison because its outputs are self-verifying",
+      "D) Holdout data should be merged into training before fitting parameters"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D084"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D085-01",
+    "topic_id": "D085",
+    "difficulty": "Foundation",
+    "modality": "numerical",
+    "grading_mode": "objective_auto",
+    "problem_statement": "In activation patching of a 12-layer Transformer, patching Layer 8 restores 0.72 of a 0.80 logit difference. What fraction of the logit difference is recovered?",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D085-02",
+    "topic_id": "D085",
+    "difficulty": "Application",
+    "modality": "conceptual_mcq",
+    "grading_mode": "objective_auto",
+    "problem_statement": "Which engineering or mathematical failure mode is a documented pitfall when deploying **Neural interpretability and mechanistic analysis** (D085)?",
+    "choices": [
+      "A) Logging exact versioned artifacts and measuring slice-level metrics",
+      "B) Treating raw attention weights as faithful causal feature explanations (Jain & Wallace, 2019 showed attention weights often fail to match causal importance!).",
+      "C) Separating training/calibration folds from final holdout evaluation",
+      "D) Enforcing deterministic seeds and explicit unit tests on Neural interpretability and mechanistic analysis"
+    ],
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D085"
+    ]
+  },
+  {
+    "schema_version": "1.0.0",
+    "question_id": "Q-D085-03",
+    "topic_id": "D085",
+    "difficulty": "Advanced",
+    "modality": "design_analysis",
+    "grading_mode": "rubric_human_review",
+    "problem_statement": "Design a controlled validation and failure-mode audit for **Neural interpretability and mechanistic analysis** (D085) in a production Deep Learning system. Specify the exact baseline, mathematical/operational invariant to test, and mitigation for `Treating raw attention weights as faithful causal feature explanations (Jain & Wallace, 20`.",
+    "choices": null,
+    "code_context": null,
+    "estimated_required_knowledge": [
+      "D085"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+CREATE TABLE run(id TEXT PRIMARY KEY,at TEXT NOT NULL,status TEXT NOT NULL CHECK(status IN('running','interrupted','failed','finished')),result TEXT NOT NULL);
+CREATE TABLE academy(package TEXT NOT NULL, version INTEGER NOT NULL CHECK(version>0), digest TEXT NOT NULL,PRIMARY KEY(package,version));
+CREATE TABLE resource(package TEXT NOT NULL,version INTEGER NOT NULL,id TEXT NOT NULL,topic TEXT NOT NULL REFERENCES topic,kind TEXT NOT NULL CHECK(kind IN('lesson','assessment','coding-lab','capstone')),title TEXT NOT NULL,body TEXT NOT NULL,PRIMARY KEY(package,version,id),FOREIGN KEY(package,version) REFERENCES academy);
