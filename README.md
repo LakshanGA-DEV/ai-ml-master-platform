@@ -7,6 +7,8 @@ I started this project with a simple idea: instead of keeping my AI/ML notes, pr
 
 My goal is to learn concepts, apply them through code, understand where I need more practice, and track my progress over time. Everything runs on your own computer, and your learning history stays there.
 
+**[See it in action](docs/media)**: screenshots of the main pages.
+
 ![Dashboard](docs/media/dashboard.png)
 
 ## What's inside
