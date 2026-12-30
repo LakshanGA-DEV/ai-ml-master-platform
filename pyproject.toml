@@ -27,7 +27,7 @@ adaptive-workspace = "adaptive_ml_lab.personal.server:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-"adaptive_ml_lab.personal" = ["static/*","migrations/*.sql"]
+"adaptive_ml_lab.personal" = ["static/*","static/landing-fonts/*","migrations/*.sql"]
 
 [tool.setuptools.data-files]
 "share/adaptive-ml-lab/data" = ["data/*.csv","data/DATA_DICTIONARY.md"]

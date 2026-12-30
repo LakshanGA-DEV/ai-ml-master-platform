@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light"/>
+<title>ai-ml-master-platform — 400 Topics. One Workspace.</title>
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<div id="progress"></div>
+<nav><div class="nav-in">
+  <a class="logo" href="#top"><b>§</b> AI·ML&nbsp;MASTER</a>
+  <div class="nav-links"><a href="#map">Curriculum</a><a href="#features">Features</a><a href="#lab">The Lab</a><a href="#offline">Offline</a></div>
+  <a class="pill" href="/">Start learning →</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="eyebrow mono"><span class="dot"></span> The AI / ML Master Platform · Local-first · No account</div>
+  <h1><span class="thin"><span class="num">400</span> topics.</span> One <em>workspace.</em></h1>
+  <div class="hero-sub">
+    <p>Maths, Python, machine learning, deep learning and agentic AI — one curriculum, one progress record, one quiet place to study. <b>Lessons, quizzes, coding labs and capstones</b>, all running on your machine, all yours.</p>
+    <div class="hero-cta"><a class="pill" href="#map">Explore the map ↓</a><a class="pill light" href="#features">What's inside</a></div>
+  </div>
+
+  <div class="map-panel" id="map">
+    <div class="map-head">
+      <span class="mono">Fig. 01 — The curriculum constellation · 400 topics</span>
+      <span class="mono" id="readout">Hover a star · click a cluster</span>
+    </div>
+    <canvas id="sky" aria-label="Interactive map of 400 curriculum topics grouped into five clusters"></canvas>
+    <div id="tip"></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<section><div class="wrap">
+  <p class="manifesto" id="manifesto">Most courses scatter your progress across tabs, streaks and subscriptions. This one keeps it in a single ledger — every lesson read, every quiz answered, every model built from scratch — so the map above slowly, honestly, <em>lights up.</em></p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><div class="big"><span data-count="400">400</span></div><p>Topics across maths, Python, ML, deep learning &amp; agentic AI</p></div>
+    <div class="stat"><div class="big"><span data-count="1310">1,310</span></div><p>Quiz questions that test recall, not recognition</p></div>
+    <div class="stat"><div class="big"><span data-count="40">40</span></div><p>Coding labs — write it, run it, break it, fix it</p></div>
+    <div class="stat"><div class="big"><span data-count="12">12</span></div><p>Capstone projects that pull a whole domain together</p></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="sec-head reveal"><span class="no">01 /</span><h2>Everything, <em>in one place</em></h2></div>
+  <div id="rows"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head reveal"><span class="no">02 /</span><h2>Honest numbers, <em>explained picks</em></h2></div>
+  <div class="grid2">
+    <div class="panel reveal">
+      <span class="mono">Progress · Mastery with uncertainty</span>
+      <h3>“82% mastered” — based on what?</h3>
+      <p>A score from four questions is a guess; a score from forty is evidence. Drag the sliders: the band is the 95% Wilson interval around your quiz record, so thin evidence <i>looks</i> thin.</p>
+      <div class="slider-row"><label>Questions attempted <output id="att-out">24</output></label>
+        <input type="range" id="att" min="2" max="120" value="24"></div>
+      <div class="slider-row"><label>Answered correctly <output id="cor-out">19</output></label>
+        <input type="range" id="cor" min="0" max="120" value="19"></div>
+      <div class="band"><div class="ci" id="ci"></div><div class="pt" id="pt"></div></div>
+      <div class="band-labels"><span>0%</span><span id="ci-label"></span><span>100%</span></div>
+      <p id="mastery-out"></p>
+    </div>
+    <div class="panel reveal">
+      <span class="mono">Study plans · Reasons attached</span>
+      <h3>A plan that shows its working</h3>
+      <p>Pick a goal. Every suggestion arrives with the reason it was chosen — due revision, a weak prerequisite, a capstone deadline — never a black-box list.</p>
+      <div class="plan-btns" id="plan-btns"></div>
+      <ul class="plan-list" id="plan-list"></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="lab"><div class="wrap">
+  <div class="sec-head reveal"><span class="no">03 /</span><h2>The ML Engineering <em>Lab</em></h2></div>
+  <div class="panel reveal">
+    <span class="mono">NumPy only · No frameworks to hide behind</span>
+    <h3>Build the model before you import it</h3>
+    <p>Gradient descent, backpropagation, attention — written by hand in NumPy until the maths is muscle memory. Then the frameworks become conveniences, not magic.</p>
+    <div class="tabs" id="tabs"></div>
+    <pre id="code"></pre>
+    <div class="lab-note"><span>40 coding labs</span><span>12 capstones</span><span>Runs locally</span></div>
+  </div>
+</div></section>
+
+<section id="offline"><div class="wrap">
+  <div class="offline reveal">
+    <span class="mono">04 / Offline &amp; local-only</span>
+    <h3>Your progress lives on <em>your machine.</em> Full stop.</h3>
+    <p>No account, no cloud sync, no telemetry phoning home. The whole platform runs offline, and backups &amp; export are first-class: take your ledger with you as a file, restore it anywhere, own it outright.</p>
+  </div>
+</div></section>
+
+<div class="cta wrap" id="begin">
+  <span class="mono">Topic 001 is waiting</span>
+  <h2>Begin with<br><em>topic one.</em></h2>
+  <a class="pill" href="/">Open the workspace →</a>
+</div>
+
+<footer><div class="wrap">
+  <div class="foot-in"><span class="mono">ai-ml-master-platform</span><span class="mono">400 topics · 1,310 questions · 40 labs · 12 capstones</span><span class="mono">Offline · Local-only</span></div>
+  <div class="wordmark">Mast<em>e</em>r</div>
+</div></footer>
+
+<script src="landing.js"></script>
+</body>
+</html>
