@@ -11,6 +11,19 @@ My goal is to learn concepts, apply them through code, understand where I need m
 
 ![Dashboard](docs/media/dashboard.png)
 
+## Landing page
+
+Open `/landing.html` in the running app. Everything on it moves and can be tried out.
+
+![AI/ML Mastery Platform landing page](docs/media/landing-page.webp)
+
+<details>
+<summary>On a phone</summary>
+
+<img src="docs/media/landing-page-phone.webp" alt="AI/ML Mastery Platform landing page on a phone" width="300">
+
+</details>
+
 ## What's inside
 
 | Learning resources | Count |

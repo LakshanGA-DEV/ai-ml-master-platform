@@ -98,8 +98,12 @@ def make_server(home, port=0):
 
     @app.get("/<name>")
     def asset(name):
-        require(name in ("app.js", "app.css", "lesson_renderer.js", "mathjax-config.js", "dashboard-art.png", "workspace-art.png"), "Unknown asset")
+        require(name in ("app.js", "app.css", "lesson_renderer.js", "mathjax-config.js", "dashboard-art.png", "workspace-art.png", "landing.html", "landing.css", "landing.js"), "Unknown asset")
         return send_from_directory(STATIC, name)
+
+    @app.get("/landing-fonts/<name>")
+    def landing_font(name):
+        return send_from_directory(STATIC / "landing-fonts", name)
 
     @app.get("/vendor/tex-svg.js")
     def mathjax_bundle():
